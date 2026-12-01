@@ -16,6 +16,6 @@ def source_spans(sources, limit=700):
             quote=text[offset:end]
             anchors[key]=dict(citation=source['citation'],quote=quote)
             spans.append(dict(id=key,text=quote));offset=end
-        item={k:source.get(k) for k in ('citation','document_id','title','circular_number','issue_date','issuer','document_type','listed_update_date','applicability')}
+        item={k:source.get(k) for k in ('citation','document_id','title','circular_number','issue_date','issuer','document_type','listed_update_date','applicability','page','section_heading')}
         item['excerpts']=spans;evidence.append(item)
     return anchors,evidence

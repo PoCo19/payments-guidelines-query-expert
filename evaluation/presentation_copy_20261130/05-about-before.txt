@@ -1,0 +1,83 @@
+Browser tab: 2, Title: "NPCI Circular Intelligence", URL: "http://127.0.0.1:8765/?view=about".
+1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=about
+	2 container product-navigation
+		3 link Description: NPCI Circular Intelligence home, Value: 127.0.0.1:8765/
+		4 text YOUR WORKSPACE
+		5 container Main navigation
+			6 button Ask a question
+			7 link Description: Understand a change, Value: 127.0.0.1:8765/work?kind=impact
+			8 link Description: Saved work, Value: 127.0.0.1:8765/work
+			9 button Document library
+			10 button Source updates
+			11 button (collapsed) Manage library & tools, Secondary Actions: Expand
+				12 text Manage library & tools
+			13 button About this project
+		14 text  Runs on your computer
+		15 text Research backed by circulars
+	16 container
+		17 container
+			18 text WORKSPACE /
+			19 text About this project
+		20 text  Local AI assistant
+		21 container about
+			22 text ABOUT THE PROJECT
+			23 heading About this project, Value: 1
+				24 text About this project
+			25 container
+				26 text NPCI Circular Intelligence helps payments product, operations and compliance teams find and understand documented requirements.  Current sources: NPCI.
+			27 text Graph-assisted retrieval: active. 55 maintained anchors; links await independent review. Other eligible documents remain searchable.
+			28 container stats
+				29 text 1562
+				30 container
+					31 text Searchable documents
+					32 text Text indexed for search
+				33 text 4826
+				34 container
+					35 text Indexed pages
+					36 text Linked to their circulars
+				37 text 359
+				38 container
+					39 text Unavailable documents
+					40 text Listed; text not indexed
+			41 heading Purpose, Value: 3
+				42 text Purpose
+			43 text Help payments teams research NPCI requirements and trace each answer to its source. The assistant supports research; it does not make compliance decisions.
+			44 heading Three ways to work, Value: 3
+				45 text Three ways to work
+			46 content list
+				47 container
+					48 AXListMarker • 
+					49 text Ask a question:  get a cited answer and ask follow-ups within the same conversation.
+				50 container
+					51 AXListMarker • 
+					52 text Understand a change:  compare selected circulars and save a summary of changes, conditions and unresolved questions.
+				53 container
+					54 AXListMarker • 
+					55 text Source updates:  check official NPCI listings and review documents before adding them to the library.
+			56 heading How it works, Value: 3
+				57 text How it works
+			58 content list
+				59 container
+					60 AXListMarker 1. 
+					61 text Prepare sources.  Extract text into Markdown and split it into passages that retain their document and page references. Store metadata in SQLite and embeddings in Chroma.
+				62 container
+					63 AXListMarker 2. 
+					64 text Find evidence.  Combine keyword and semantic search. Reranking and maintained graph links help select relevant passages within the chosen scope.
+				65 container
+					66 AXListMarker 3. 
+					67 text Answer with citations.  A local language model uses the selected evidence to answer the question. Automated checks flag unsupported claims and possible omissions.
+				68 container
+					69 AXListMarker 4. 
+					70 text Inspect and save.  Open source citations, continue the conversation, or save an answer for editing and export. Human sign-off is optional.
+			71 heading Coverage and limitations, Value: 3
+				72 text Coverage and limitations
+			73 text The searchable library contains imported documents, not every document on the NPCI website. Monitoring identifies listing changes; it does not automatically add documents. Extracted text and dates may be incomplete, and linked circulars do not automatically replace one another. Automated checks do not guarantee accuracy.
+			74 text NPCI source snapshots; consult individual acquisition dates. 2023-01-01 to 2026-09-22, plus one older reference
+			75 heading Validation priorities, Value: 3
+				76 text Validation priorities
+			77 text Independent review of sources and answers, assessment of missed evidence, and testing with payments professionals.
+			78 button (collapsed) Model and index details, Secondary Actions: Expand
+				79 text Model and index details
+		80 text NPCI CIRCULAR INTELLIGENCE Capstone project ·  Current sources: NPCI.
+
+The focused UI element is 1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=about

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "lite_paraphrase",
+    "kind": "query",
+    "group": "existing",
+    "seconds": 19.688,
+    "citation_ids_resolve": true,
+    "answer_characters": 505
+  },
+  {
+    "id": "ipo_control",
+    "kind": "query",
+    "group": "existing",
+    "seconds": 25.781,
+    "citation_ids_resolve": true,
+    "answer_characters": 473
+  },
+  {
+    "id": "change_revised",
+    "kind": "impact",
+    "group": "existing",
+    "seconds": 25.782,
+    "citation_ids_resolve": true,
+    "answer_characters": 394
+  },
+  {
+    "id": "synthetic_date",
+    "kind": "checker",
+    "group": "synthetic",
+    "seconds": 1.187,
+    "citation_ids_resolve": null,
+    "answer_characters": null
+  },
+  {
+    "id": "synthetic_table_valid",
+    "kind": "checker",
+    "group": "synthetic",
+    "seconds": 4.313,
+    "citation_ids_resolve": null,
+    "answer_characters": null
+  },
+  {
+    "id": "synthetic_conflict",
+    "kind": "checker",
+    "group": "synthetic",
+    "seconds": 3.593,
+    "citation_ids_resolve": null,
+    "answer_characters": null
+  }
+]

@@ -1,0 +1,1563 @@
+{
+  "checked_on": "2026-11-30",
+  "matched_local_records": 95,
+  "unique_withdrawn_listings": 95,
+  "confirmed_live": 95,
+  "not_confirmed": [],
+  "products": [
+    {
+      "product": "imps",
+      "withdrawn_count": 45,
+      "matched_keys_confirmed": [
+        "imps:4132"
+      ]
+    },
+    {
+      "product": "netc",
+      "withdrawn_count": 4,
+      "matched_keys_confirmed": [
+        "netc:4085",
+        "netc:4088"
+      ]
+    },
+    {
+      "product": "nfs",
+      "withdrawn_count": 288,
+      "matched_keys_confirmed": [
+        "nfs:4165",
+        "nfs:4168",
+        "nfs:4175",
+        "nfs:4193",
+        "nfs:4205",
+        "nfs:4212",
+        "nfs:4240",
+        "nfs:4257",
+        "nfs:4264",
+        "nfs:4279",
+        "nfs:4283",
+        "nfs:4285",
+        "nfs:4330",
+        "nfs:4334",
+        "nfs:4335",
+        "nfs:4336",
+        "nfs:4341",
+        "nfs:4352",
+        "nfs:4361",
+        "nfs:4362",
+        "nfs:4370",
+        "nfs:4387",
+        "nfs:4403",
+        "nfs:4412",
+        "nfs:4418",
+        "nfs:4421",
+        "nfs:4422",
+        "nfs:4429",
+        "nfs:4430",
+        "nfs:4439",
+        "nfs:4440",
+        "nfs:4449",
+        "nfs:4450",
+        "nfs:4453",
+        "nfs:4457",
+        "nfs:4458",
+        "nfs:4460",
+        "nfs:4465",
+        "nfs:4470"
+      ]
+    },
+    {
+      "product": "rupay",
+      "withdrawn_count": 47,
+      "matched_keys_confirmed": [
+        "rupay:3979",
+        "rupay:3980",
+        "rupay:3982",
+        "rupay:3983",
+        "rupay:3984",
+        "rupay:3985",
+        "rupay:3986",
+        "rupay:3987",
+        "rupay:3988",
+        "rupay:3989",
+        "rupay:3990",
+        "rupay:3991",
+        "rupay:3992",
+        "rupay:3994",
+        "rupay:3995",
+        "rupay:3998",
+        "rupay:4002"
+      ]
+    },
+    {
+      "product": "upi",
+      "withdrawn_count": 43,
+      "matched_keys_confirmed": [
+        "upi:4019",
+        "upi:4020",
+        "upi:4021",
+        "upi:4022",
+        "upi:4023",
+        "upi:4024",
+        "upi:4025",
+        "upi:4026",
+        "upi:4029",
+        "upi:4030",
+        "upi:4031",
+        "upi:4032",
+        "upi:4033",
+        "upi:4034",
+        "upi:4035",
+        "upi:4036",
+        "upi:4037",
+        "upi:4038",
+        "upi:4039",
+        "upi:4040",
+        "upi:4041",
+        "upi:4042",
+        "upi:4043",
+        "upi:4044",
+        "upi:4045",
+        "upi:4047",
+        "upi:4049",
+        "upi:4050",
+        "upi:4051",
+        "upi:4054",
+        "upi:4055",
+        "upi:4056",
+        "upi:4058",
+        "upi:4059",
+        "upi:4060",
+        "upi:4061"
+      ]
+    }
+  ],
+  "matched_website_rows": {
+    "imps:4132": {
+      "id": 4132,
+      "fileName": "IMPS | OC 85 | FY 18-19 | Migration from RGCS to Bharat Clearing  Settlement",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/IMPS_Circular_85_IMPS_Migration_from_RGCS_to_Bharat_Clearing_Settlement_fe9f8afba8.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "netc:4085": {
+      "id": 4085,
+      "fileName": "NETC | OC 001 | FY 24-25 | Guidelines for Customer Onboarding and Re-Know Your Vehicle (KYV) (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 24-25",
+      "media": {
+        "url": "/uploads/20_June_2024_NETC_OC_001_FY_24_25_Guidelines_for_Customer_Onboarding_and_Re_Know_Your_Vehicle_KYV_e301379f0a.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "netc:4088": {
+      "id": 4088,
+      "fileName": "NETC I OC004 I FY2022-23 I Implementation of Net Debit Cap (NDC) for NETC Sub-members (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/15_September_2022_NETC_I_OC_004_I_FY_2022_23_I_Implementation_of_Net_Debit_Cap_NDC_for_NETC_Sub_members_2ac600124c.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4165": {
+      "id": 4165,
+      "fileName": "NFS | OC2 | FY 09-10 | Takeover of NFS by NPCI (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 09-10",
+      "media": {
+        "url": "/uploads/NFS_OC_2_Takeover_of_NFS_by_NPCI_403c64e7b0.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4168": {
+      "id": 4168,
+      "fileName": "NFS | OC5 | FY 09-10 | Calendar of Steering Committee & User Group Meeting 2010 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 09-10",
+      "media": {
+        "url": "/uploads/NFS_OC_5_Calendar_of_Steering_Committee_and_User_Group_Meeting_2010_0a6fadbac5.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4175": {
+      "id": 4175,
+      "fileName": "NFS | OC25 |  FY 11-12 | Usage of RuPay Logo on reverse of cards issued in association with other card Schemes (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 11-12",
+      "media": {
+        "url": "/uploads/NFS_OC_25_Usage_of_Ru_Pay_Logo_on_reverse_of_cards_issued_in_association_with_other_card_Schemes_ccfb965707.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4193": {
+      "id": 4193,
+      "fileName": "NFS | OC46 | FY 11-12 | Letter of authority for executing NFS Settlements through NPCI (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 11-12",
+      "media": {
+        "url": "/uploads/NFS_OC_46_Letter_of_authority_for_executing_NFS_Settlements_through_NPCI_2a0f8f5122.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4212": {
+      "id": 4212,
+      "fileName": "NFS | OC18 | FY 10-11 | Successful Completion of NFS DR Drill (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 10-11",
+      "media": {
+        "url": "/uploads/NFS_OC_18_Successful_Completion_of_NFS_DR_Drill_ee5d3120ee.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4205": {
+      "id": 4205,
+      "fileName": "NFS | OC67 | FY 12-13 | Disablement of cash retraction at ATMs (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 12-13",
+      "media": {
+        "url": "/uploads/NFS_OC_67_Disablement_of_cash_retraction_at_AT_Ms_1d7dadb81f.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4240": {
+      "id": 4240,
+      "fileName": "NFS | OC86 | FY 13-14 | NFS Operational Excellence Awards - 2013 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 13-14",
+      "media": {
+        "url": "/uploads/NFS_OC_86_NFS_Operational_Excellence_Awards_2013_a0387580b2.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4283": {
+      "id": 4283,
+      "fileName": "NFS | OC 403 | FY 21-22 | NFS ATM Network - Revision of Interchange Fee (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 21-22",
+      "media": {
+        "url": "/uploads/NFS_OC_403_NFS_ATM_Network_Revision_of_Interchange_Fee_c77ca46aa8.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4285": {
+      "id": 4285,
+      "fileName": "NFS | OC 407 | FY 21-22 | NFS Mandatory Implementation of MACing for card transactions routed through NPCI (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 21-22",
+      "media": {
+        "url": "/uploads/NFS_OC_407_NFS_members_to_implement_MA_Cing_before_30_Sep_21_755ef02c1c.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4257": {
+      "id": 4257,
+      "fileName": "NFS | OC164 | FY 15-16 | Submission of documents by Acquirer for  cases referred to Arbitration (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 15-16",
+      "media": {
+        "url": "/uploads/NFS_OC_164_Submission_of_documents_by_Acquirer_for_cases_referred_to_Arbitration_9f2c31310a.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4264": {
+      "id": 4264,
+      "fileName": "NFS | OC172 | FY 15-16 | NFS ATM Network - Process for handling transactions not settled in case of loss of data due to Disaster (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 15-16",
+      "media": {
+        "url": "/uploads/NFS_OC_172_NFS_ATM_Network_Process_for_handling_transactions_not_settled_in_case_of_loss_of_data_due_to_Disaster_47f5b28869.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4279": {
+      "id": 4279,
+      "fileName": "NFS | OC176 | FY 15-16 | Settlement Holidays for NFS and AEPS (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 15-16",
+      "media": {
+        "url": "/uploads/NFS_OC_176_Settlement_Holidays_for_NFS_and_AEPS_350b7b5462.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4330": {
+      "id": 4330,
+      "fileName": "NFS | OC 339 | FY 19-20 | NFS Service Availablity Report (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 19-20",
+      "media": {
+        "url": "/uploads/NFS_OC_339_NFS_Service_Availablity_Report_5d0c6a16c7.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4334": {
+      "id": 4334,
+      "fileName": "NFS | OC 345 | FY 19-20 | Training Schedule - Oct'19 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 19-20",
+      "media": {
+        "url": "/uploads/NFS_OC_345_Training_Schedule_Oct_19_5ba905fafe.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4335": {
+      "id": 4335,
+      "fileName": "NFS | OC 347 | FY 19-20 | Settlement Posting of NPCI Online Products through RTGS (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 19-20",
+      "media": {
+        "url": "/uploads/NFS_OC_347_Settlement_posting_of_NPCI_Online_products_through_RTGS_6daeb3a85b.PDF"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4336": {
+      "id": 4336,
+      "fileName": "NFS | OC 348 | FY 19-20 | Training Schedule - Nov'19 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 19-20",
+      "media": {
+        "url": "/uploads/NFS_OC_348_Training_Schedule_Nov_19_3f48231c7f.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4341": {
+      "id": 4341,
+      "fileName": "NFS | OC 358 | FY 19-20 | Settlement Holiday List 2020 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 19-20",
+      "media": {
+        "url": "/uploads/NFS_OC_358_Settlement_Holiday_list_2020_ef6827eb93.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4352": {
+      "id": 4352,
+      "fileName": "NFS | OC 296 | FY 18-19 | NFS - Migration from Existing Switching Solution to Bharat Switch (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/NFS_OC_296_NFS_Migration_from_existing_switching_solution_to_Bharat_Switch_106c29a777.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4361": {
+      "id": 4361,
+      "fileName": "NFS | OC 308 | FY 18-19 | National Payments Excellence Awards 2018 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/NFS_OC_308_National_Payments_Excellence_Awards_2018_1_9e5f693ea8.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4362": {
+      "id": 4362,
+      "fileName": "NFS | OC 309 | FY 18-19 | Reduction in NFS ATM Switching Fees (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/NFS_OC_309_Reduction_in_NFS_ATM_switching_fees_1_6eeec43228.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4370": {
+      "id": 4370,
+      "fileName": "NFS | OC 320 | FY 18-19 | Training Schedule - January'19 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/NFS_OC_320_Training_Schedule_January_19_3f74e7105d.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4387": {
+      "id": 4387,
+      "fileName": "NFS | OC 258 | FY 17-18 | National Payments Excellence Awards 2017 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/NFS_OC_258_National_Payments_Excellence_Awards_2017_e794655ebd.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4403": {
+      "id": 4403,
+      "fileName": "NFS | OC 278 | FY 17-18 | 2018 Settlement Holiday List (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/NFS_OC_278_2018_Settlement_Holiday_list_f52f03a6a2.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4449": {
+      "id": 4449,
+      "fileName": "NFS | OC 117 | FY 14-15 | National Payments Excellence Awards 2014 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 14-15",
+      "media": {
+        "url": "/uploads/NFS_OC_117_National_Payments_Excellence_Awards_2014_51320d9d1f.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4450": {
+      "id": 4450,
+      "fileName": "NFS | OC 119 | FY 14-15 | NFS - BIN Maintenance (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 14-15",
+      "media": {
+        "url": "/uploads/NFS_OC_119_NFS_Bin_Maintenance_175a0fff09.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4453": {
+      "id": 4453,
+      "fileName": "NFS | OC 122 | FY 14-15 | National Payments Excellence Awards 2014 (Revised) (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 14-15",
+      "media": {
+        "url": "/uploads/NFS_OC_122_National_Payments_Excellence_Awards_2014_Revised_4e4e4ed9c6.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4457": {
+      "id": 4457,
+      "fileName": "NFS | OC 126 | FY 14-15 | ATM Cash Retraction & Original Equipment Manufacturer (OEM) Responses (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 14-15",
+      "media": {
+        "url": "/uploads/NFS_OC_126_ATM_Cash_Retraction_and_Original_Equipment_Manufacturer_OEM_responses_29514270d4.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4458": {
+      "id": 4458,
+      "fileName": "NFS | OC 127 | FY 14-15 | New Format of the NFS Monthly Letter (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 14-15",
+      "media": {
+        "url": "/uploads/NFS_OC_127_New_format_of_the_NFS_Monthly_Letter_e226ca3b3f.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4460": {
+      "id": 4460,
+      "fileName": "NFS | OC 129 | FY 14-15 | Separate DSR for Sub-Members (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 14-15",
+      "media": {
+        "url": "/uploads/NFS_OC_129_Separate_DSR_for_Sub_Members_9e3f85d98f.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4465": {
+      "id": 4465,
+      "fileName": "NFS | OC 137 | FY 14-15 | NFS ATM National Payments Excellence Awards 2014 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 14-15",
+      "media": {
+        "url": "/uploads/NFS_OC_137_NFS_ATM_National_Payments_Excellence_Awards_2014_c74c79e6b8.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4470": {
+      "id": 4470,
+      "fileName": "NFS | OC 144 | FY 14-15 | Revision of Timelines for Representment (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 14-15",
+      "media": {
+        "url": "/uploads/NFS_OC_144_Revision_of_timelines_for_representment_1_11517ada4e.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4412": {
+      "id": 4412,
+      "fileName": "NFS | OC202 | FY 16-17 | NFS - Bin Maintenance (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/NFS_OC_202_NFS_Bin_Maintenance_2a6a1f6b6b.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4418": {
+      "id": 4418,
+      "fileName": "NFS | OC209 | FY 16-17 | RE. Migration from NFS specifications to RuPay specifications (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/NFS_OC_209_RE_Migration_from_NFS_specifications_to_Ru_Pay_specifications_d6545e1e38.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4421": {
+      "id": 4421,
+      "fileName": "NFS | OC212 | FY 16-17 | National Payments Excellence Awards 2016 (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/NFS_OC_212_National_Payments_Excellence_Awards_2016_2_5e4e660a76.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4422": {
+      "id": 4422,
+      "fileName": "NFS | OC213 | FY 16-17 | NFS ATM Network - Dispute management guidelines (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/NFS_OC_213_NFS_ATM_Network_Dispute_management_guidelines_2_726445f8ef.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4429": {
+      "id": 4429,
+      "fileName": "NFS | OC224 | FY 16-17 | Aadhaar-based Authentication for Card Present Transactions (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/NFS_OC_224_Aadhaar_based_Authentication_for_Card_Present_Transactions_pdf_369da0c3b1.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4430": {
+      "id": 4430,
+      "fileName": "NFS | OC226 | FY 16-17 | National Payment Excellence Award (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/NFS_OC_226_National_Payment_Excellence_Award_f2b4327706.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4439": {
+      "id": 4439,
+      "fileName": "NFS | OC236 | FY 16-17 | Settlement entries_Digi Dhan (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/NFS_OC_236_Settlement_entries_Digi_Dhan_c322ef0cf7.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "nfs:4440": {
+      "id": 4440,
+      "fileName": "NFS | OC237 | FY 16-17 | Settlement Holiday list (withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/NFS_OC_237_Settlement_Holiday_list_58b4cc7d16.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3979": {
+      "id": 3979,
+      "fileName": "RuPay I OC061 I FY 20-21 I Circular RuPay Insurance Program_PMJDY_FY 21-22 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 20-21",
+      "media": {
+        "url": "/uploads/15_Mar_2021_NPCI_2020_21_Ru_Pay_061_Circular_Ru_Pay_Insurance_Program_PMJDY_FY_21_22_92812c267e.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3980": {
+      "id": 3980,
+      "fileName": "RuPay I OC065 I FY 20-21 I RuPay Insurance Program FY 2021-22 - RuPay Premium Cards (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 20-21",
+      "media": {
+        "url": "/uploads/24_Mar_2021_NPCI_2020_21_Ru_Pay_065_Ru_Pay_Insurance_Program_FY_2021_22_Ru_Pay_Premium_Cards_b69585529c.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3982": {
+      "id": 3982,
+      "fileName": "RuPay I OC040 I FY 21-22 I Extension of New rebate structure for RuPay PoS and E-Comm domestic transactions till March-22 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 21-22",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_040_I_FY_21_22_I_Extension_of_New_rebate_structure_for_Ru_Pay_Po_S_and_E_Comm_domestic_transactions_till_March_22_f8ba9f8db4.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3983": {
+      "id": 3983,
+      "fileName": "RuPay I OC044 I FY 21-22 I RuPay Insurance Program FY 2022-23 - RuPay Premium Cards (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 21-22",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_044_I_FY_21_22_I_Ru_Pay_Insurance_Program_FY_2022_23_Ru_Pay_Premium_Cards_406545bd34.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3984": {
+      "id": 3984,
+      "fileName": "RuPay I OC009 I FY 22-23 I Vendor List 2. 30 April 2022 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_009_I_FY_22_23_I_Vendor_List_2_30_April_2022_4f7ff63f1c.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3985": {
+      "id": 3985,
+      "fileName": "RuPay I OC012 I FY 22-23 I Circular - Reminder for Issuers to comply with Card on File Tokenization (CoFT) Guidelines (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_012_I_FY_22_23_I_Circular_Reminder_for_Issuers_to_comply_with_Card_on_File_Tokenization_Co_FT_Guidelines_21b6940779.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3986": {
+      "id": 3986,
+      "fileName": "RuPay I OC016 I FY 22-23 I Vendor List 2 June 2022 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_016_I_FY_22_23_I_Vendor_List_2_June_2022_5b046bdf01.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3987": {
+      "id": 3987,
+      "fileName": "RuPay I OC020 I FY 22-23 I Vendor List 02 Aug 2022 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_020_I_FY_22_23_I_Vendor_List_02_Aug_2022_dbd7b7420c.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3988": {
+      "id": 3988,
+      "fileName": "RuPay I OC022 I FY 22-23 I Vendor List Aug 22 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_022_I_FY_22_23_I_Vendor_List_Aug_22_4389f8f165.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3989": {
+      "id": 3989,
+      "fileName": "RuPay I OC025 I FY 22-23 I List of Vendors Approved for RuPay Card Manufacturing and Personalisation - Oct-22 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_025_I_FY_22_23_I_List_of_Vendors_Approved_for_Ru_Pay_Card_Manufacturing_and_Personalisation_Oct_22_7f892d0d7a.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3990": {
+      "id": 3990,
+      "fileName": "RuPay I OC033 I FY 22-23 I List of Vendors Approved for RuPay Card Manufacturing and Personalisation - Dec-22 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_033_I_FY_22_23_I_List_of_Vendors_Approved_for_Ru_Pay_Card_Manufacturing_and_Personalisation_Dec_22_1944bdbcfc.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3991": {
+      "id": 3991,
+      "fileName": "RuPay I OC001 I FY 23-24 I Circular FY 2023 - 24 PMJDY (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 23-24",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_001_I_FY_23_24_I_Circular_FY_2023_24_PMJDY_a3617da7c8.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3992": {
+      "id": 3992,
+      "fileName": "RuPay I OC002 I FY 23-24 I Circular FY 2023-24 Premium (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 23-24",
+      "media": {
+        "url": "/uploads/Ru_Pay_I_OC_002_I_FY_23_24_I_Circular_FY_2023_24_Premium_083a49cda4.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3994": {
+      "id": 3994,
+      "fileName": "RuPay | OC003 | FY 24-25 | List of Vendors Approved for RuPay Card Manufacturing and Personalisation May 24 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 24-25",
+      "media": {
+        "url": "/uploads/Ru_Pay_OC_003_FY_24_25_List_of_Vendors_Approved_for_Ru_Pay_Card_Manufacturing_and_Personalisation_May_24_55ff742ecb.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3995": {
+      "id": 3995,
+      "fileName": "RuPay | OC013 | FY 24-25 | List of Card Bureau Approved for RuPay Card Manufacturing and Personalization Aug-24 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 24-25",
+      "media": {
+        "url": "/uploads/Ru_Pay_OC_013_FY_24_25_List_of_Card_Bureau_Approved_for_Ru_Pay_Card_Manufacturing_and_Personalization_Aug_24_1a4a20cc70.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:3998": {
+      "id": 3998,
+      "fileName": "RuPay | OC024 | FY-24-25 | List of Card Bureau Approved for RuPay Card Manufacturing and Personalization Feb’25 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 24-25",
+      "media": {
+        "url": "/uploads/Ru_Pay_OC_024_FY_24_25_List_of_Card_Bureau_Approved_for_Ru_Pay_Card_Manufacturing_and_Personalization_Feb_25_07b4209c6b.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "rupay:4002": {
+      "id": 4002,
+      "fileName": "RuPay | OC007 | FY 17-18 | Migration of RuPay Switch (Issuer & Acquirer) Online Transactions to New Switch (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/12_Apr_2017_NPCI_2017_18_Ru_Pay_OC_No_007_Migration_of_Ru_Pay_Switch_Issuer_and_Acquirer_Online_Transactions_to_New_Switch_af2f0c13fb.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4025": {
+      "id": 4025,
+      "fileName": "Circular 13 - UPI - Compliance to Merchant Onboarding and SDK guidelines checklist (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/Circular_13_UPI_Compliance_to_Merchant_Onboarding_and_SDK_guidelines_checklist_cfdf0937ae.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4024": {
+      "id": 4024,
+      "fileName": "Circular 12 - Revision in benchmarking criteria of UPI system, interface of member banks (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/Circular_12_Revision_in_benchmarking_criteria_of_UPI_system_interface_of_member_banks_f62996bcfd.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4023": {
+      "id": 4023,
+      "fileName": "Circular 11 - Urgent enablement of reading, generating dynamic QR code by 20th December 2016 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/Circular_11_Urgent_enablement_of_reading_generating_dynamic_QR_code_by_20th_December_2016_6a04a101b4.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4022": {
+      "id": 4022,
+      "fileName": "Circular 08 - Addendum to Circular for implementing UPI 1.5 changes (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/Circular_08_Addendum_to_Circular_for_implementing_UPI_1_5_changes_f83cac9d8a.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4021": {
+      "id": 4021,
+      "fileName": "Circular 04 - Compliance with the NPCI Circulars and Procedural Guidelines of UPI (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/Circular_04_Compliance_with_the_NPCI_Circulars_and_Procedural_Guidelines_of_UPI_5e734d6db1.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4020": {
+      "id": 4020,
+      "fileName": "Circular 02 - Prerequisites for UPI customer launch (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/Circular_02_Prerequisites_for_UPI_customer_launch_84e33eb34b.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4019": {
+      "id": 4019,
+      "fileName": "Circular 01 - Enablement of UPI for thousand employees (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/Circular_01_Enablement_of_UPI_for_thousand_employees_1_a8ebe39838.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4035": {
+      "id": 4035,
+      "fileName": "Circular 42 - Enhanced penalty for not updating TCC, RET, DRC and RRC (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/Circular_42_Enhanced_penalty_for_not_updating_TCC_RET_DRC_and_RRC_4008871429.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4034": {
+      "id": 4034,
+      "fileName": "Circular 37 - Bank PSP apps and third party apps Compliance to UPI Deep Linking Specs 1.5.1 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/Circular_37_Bank_PSP_apps_and_third_party_apps_Compliance_to_UPI_Deep_Linking_Specs_1_5_1_763a7a2175.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4033": {
+      "id": 4033,
+      "fileName": "Circular 35 - Positioning-UPI-BHIM at Merchant checkout (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/Circular_35_Positioning_UPI_BHIM_at_Merchant_checkout_c442b52704.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4032": {
+      "id": 4032,
+      "fileName": "Circular 27- UPI – Inclusion of UPI Banks in BHIM Merchant Cashback and Referral Bonus Scheme (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/Circular_27_UPI_Inclusion_of_UPI_Banks_in_BHIM_Merchant_Cashback_and_Referral_Bonus_Scheme_69443bfd58.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4031": {
+      "id": 4031,
+      "fileName": "Circular 25 - Discontinuing services on USSD 1.0 system (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/Circular_25_Discontinuing_services_on_USSD_1_0_system_cc2fe5a69b.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4030": {
+      "id": 4030,
+      "fileName": "Circular 22 - BHIM Merchant Cashback and Referral Bonus scheme (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/Circular_22_BHIM_Merchant_Cashback_and_Referral_Bonus_scheme_611ffb1401.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4029": {
+      "id": 4029,
+      "fileName": "Circular 21 – Usage of BHIM by bank’s UPI PSP App (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/Circular_21_Usage_of_BHIM_by_bank_s_UPI_PSP_App_4ac6393a6c.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4026": {
+      "id": 4026,
+      "fileName": "Circular 15 - UPI Merchant SDK - Specific requirements & Compliance (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 16-17",
+      "media": {
+        "url": "/uploads/Circular_15_UPI_Merchant_SDK_Specific_requirements_and_Compliance_1581d631bc.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4042": {
+      "id": 4042,
+      "fileName": "Circular 61- UPI transaction frequency limit revised to 10 transactions for P2P w.e.f October 21, 2018 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/Circular_61_UPI_transaction_frequency_limit_revised_to_10_transactions_for_P2_P_w_e_f_October_21_2018_ea3f7ad7f2.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4041": {
+      "id": 4041,
+      "fileName": "Circular 59 – Change in Production IP of RGCS in UPI (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/Circular_59_Change_in_Production_IP_of_RGCS_in_UPI_1fba4438c6.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4040": {
+      "id": 4040,
+      "fileName": "Circular 54 - Removal of Pay to Aadhaar Functionality (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/Circular_54_Removal_of_Pay_to_Aadhaar_Functionality_63c16885c3.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4039": {
+      "id": 4039,
+      "fileName": "Circular 53 - Compliance to the Sec 43A, Rule 3 & 7 of Information Technology Act, 2000 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/Circular_53_Compliance_to_the_Sec_43_A_Rule_3_and_7_of_Information_Technology_Act_2000_036ce5b8ac.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4038": {
+      "id": 4038,
+      "fileName": "Circular 52 - Modification of BHIM Scheme (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/Circular_52_Modification_of_BHIM_Scheme_47775c84b2.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4037": {
+      "id": 4037,
+      "fileName": "Circular 50 - Introduction of Bill Pay functionality (BBPS) on BHIM APP (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/Circular_50_Introduction_of_Bill_Pay_functionality_BBPS_on_BHIM_APP_cc900f7a51.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4036": {
+      "id": 4036,
+      "fileName": "Circular 46 - BHIM UPI branding at all UPI enabled Apps and merchants (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 17-18",
+      "media": {
+        "url": "/uploads/Circular_46_BHIM_UPI_branding_at_all_UPI_enabled_Apps_and_merchants_9f62b404f9.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4045": {
+      "id": 4045,
+      "fileName": "Circular 74 - UPI Compliance guidelines",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 19-20",
+      "media": {
+        "url": "/uploads/Circular_74_UPI_Compliance_guidelines_42c8af670c.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4044": {
+      "id": 4044,
+      "fileName": "Circular 71 - Enhancement of per transaction limit to Rs 2.Lakhs for UPI based ASBA (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 19-20",
+      "media": {
+        "url": "/uploads/Circular_71_Enhancement_of_per_transaction_limit_to_Rs_2_Lakhs_for_UPI_based_ASBA_1_204d252c61.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4043": {
+      "id": 4043,
+      "fileName": "Circular 63 – Migration from UPI 1.0 to 2.0 by 31st March 2019 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 18-19",
+      "media": {
+        "url": "/uploads/Circular_63_Migration_from_UPI_1_0_to_2_0_by_31st_March_2019_f3629f10a0.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4051": {
+      "id": 4051,
+      "fileName": "UPI OC 132 - Safeguarding UPI ecosystem & revision of transaction limits (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 21-22",
+      "media": {
+        "url": "/uploads/UPI_OC_132_Safeguarding_UPI_ecosystem_and_revision_of_transaction_limits_9dad228c4f.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4050": {
+      "id": 4050,
+      "fileName": "UPI OC 116A - Addendum to UPI OC 116_Aadhaar OTP Authentication in lieu of Debit card for customer onboarding on UPI on revised timeline (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 21-22",
+      "media": {
+        "url": "/uploads/UPI_OC_116_A_Addendum_to_UPI_OC_116_Aadhaar_OTP_Authentication_in_lieu_of_Debit_card_for_customer_onboarding_on_UPI_on_revised_timeline_a9b14c578c.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4049": {
+      "id": 4049,
+      "fileName": "UPI OC 126 - Introduction of additional settlement cycles for UPI from 6 to 8 (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 21-22",
+      "media": {
+        "url": "/uploads/UPI_OC_126_Introduction_of_additional_settlement_cycles_for_UPI_from_6_to_8_56baf45770.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4047": {
+      "id": 4047,
+      "fileName": "UPI Circular 121 - Changes in UPI RAW data file (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 21-22",
+      "media": {
+        "url": "/uploads/UPI_Circular_121_Changes_in_UPI_RAW_data_file_c31a7371a6.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4058": {
+      "id": 4058,
+      "fileName": "UPI OC 159 - Guidelines on volume cap for Third Party App Providers (TPAPs) in UPI (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/UPI_OC_159_Guidelines_on_volume_cap_for_Third_Party_App_Providers_TPA_Ps_in_UPI_94a848fc2a.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4056": {
+      "id": 4056,
+      "fileName": "NPCI UPI OC 115D - Addendum to Numeric UPI ID Mapper on Revised Timeline (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/NPCI_UPI_OC_115_D_Addendum_to_Numeric_UPI_ID_Mapper_on_Revised_Timeline_bb9414739f.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4055": {
+      "id": 4055,
+      "fileName": "UPI OC 152 - Revised timelines on Changes in UPI raw file (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/OC_152_Revised_timelines_on_Changes_in_UPI_raw_file_3dbc36e3ca.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4054": {
+      "id": 4054,
+      "fileName": "UPI OC 137 - Revised timeline for enablement of customer onboarding on UPI through Aadhaar OTP Authentication (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 21-22",
+      "media": {
+        "url": "/uploads/UPI_OC_137_Revised_timeline_for_enablement_of_customer_onboarding_on_UPI_through_Aadhaar_OTP_Authentication_e866b76226.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4061": {
+      "id": 4061,
+      "fileName": "UPI | OC 187 | FY 23-24 | UPI reporting requirements (Acquiring entities & UPI Apps) (Updated as on 23rd February 2026) (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 23-24",
+      "media": {
+        "url": "/uploads/UPI_OC_187_FY_23_24_UPI_reporting_requirements_Acquiring_entities_and_UPI_Apps_Updated_as_on_23rd_February_2026_17a76e97d3.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4060": {
+      "id": 4060,
+      "fileName": "UPI | OC 185 | FY 23-24 | Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": " FY 23-24",
+      "media": {
+        "url": "/uploads/UPI_OC_185_FY_23_24_Implementation_of_Rs_5_Lakh_limit_per_transaction_for_specific_categories_in_UPI_03f9e234e9.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    },
+    "upi:4059": {
+      "id": 4059,
+      "fileName": "NPCI UPI OC 133A - Addendum to OC 133 - Addition of Initiation Mode and Channel identifiers for new use cases (Withdrawn)",
+      "mediaType": "pdf",
+      "isDownloadable": true,
+      "isViewable": true,
+      "yearLabel": "FY 22-23",
+      "media": {
+        "url": "/uploads/NPCI_UPI_OC_133_A_Addendum_to_OC_133_Addition_of_Initiation_Mode_and_Channel_identifiers_for_new_use_cases_9db5856898.pdf"
+      },
+      "sections": [
+        "circulars",
+        "cancelled"
+      ]
+    }
+  },
+  "pending_pairs": 119,
+  "pending_distinct_local_records": 112
+}

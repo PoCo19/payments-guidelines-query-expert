@@ -1,0 +1,12 @@
+{
+  "documents": 1921,
+  "pages": 4826,
+  "chunks": 14060,
+  "corpus_fingerprint": "52c2486192075b9af67384f2e31982f00606af225bdecd1af006162fbdb1e96b",
+  "registry_fingerprint": "35d93649e11117af0aa1ced8019d6ebb3a3fe8571f44d92f25ae97e6e0776034",
+  "mixed_source_cases_validated": 0,
+  "model_calls": 0,
+  "status": "passed",
+  "isolated_restoration": true,
+  "environment": "Existing project Python environment; not a new dependency install"
+}

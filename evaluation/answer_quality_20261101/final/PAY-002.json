@@ -1,0 +1,1714 @@
+{
+  "id": "PAY-002",
+  "kind": "query",
+  "group": "additional_real",
+  "request": {
+    "mode": "generate",
+    "method": "hybrid",
+    "rerank": true,
+    "answer_style": "auto",
+    "query": "What net-worth milestones do RBI Payment Aggregator Directions 2025 specify for a non-bank entity seeking authorisation?"
+  },
+  "result": {
+    "answer_blocks": [
+      {
+        "type": "paragraph",
+        "claims": [
+          {
+            "text": "RBI Payment Aggregator Directions 2025 specify that an entity seeking authorisation to commence or carry on PA business shall have a minimum net-worth of ₹15 crore at the time of tendering application for authorisation.",
+            "sources": [
+              "S1"
+            ],
+            "draft_index": 1,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "The same directions require the entity to attain a minimum net-worth of ₹25 crore by the end of the third financial year of grant of authorisation.",
+            "sources": [
+              "S1"
+            ],
+            "draft_index": 2,
+            "support_status": "automated_supported"
+          }
+        ]
+      }
+    ],
+    "answer_style": "auto",
+    "formatting_source": "model_layout",
+    "flagged_claims": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S1",
+            "quote": "## 6. Capital Requirements a. An entity seeking authorisation to commence or carry on PA business shall have a minimum net-worth of ₹15 crore at the time of tendering application for authorisation; and shall attain a minimum net-worth of ₹25 crore by the end of third financial year of grant of authorisation."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 1,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S1",
+            "quote": "## 6. Capital Requirements a. An entity seeking authorisation to commence or carry on PA business shall have a minimum net-worth of ₹15 crore at the time of tendering application for authorisation; and shall attain a minimum net-worth of ₹25 crore by the end of third financial year of grant of authorisation."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      }
+    ],
+    "mode": "generate",
+    "retrieval_trace": {
+      "route": "clause",
+      "scope": "related",
+      "seed_chunk_ids": [
+        "rbi:payment-aggregators:2025-09-15:p1:v3c31",
+        "rbi:ppi:2026-09-30:p1:v3c11",
+        "rbi:ppi:2026-09-30:p1:v3c12",
+        "npci-source-9260836695c95639afeca085:p2:v3c2",
+        "rbi:ppi:2026-09-30:p1:v3c15",
+        "rbi:payment-aggregators:2025-09-15:p1:v3c35",
+        "rbi:access-criteria:2021-07-28:p1:v3c15"
+      ],
+      "included_chunk_ids": [
+        "rbi:payment-aggregators:2025-09-15:p1:v3c31",
+        "rbi:ppi:2026-09-30:p1:v3c11",
+        "rbi:ppi:2026-09-30:p1:v3c12",
+        "npci-source-9260836695c95639afeca085:p2:v3c2",
+        "rbi:ppi:2026-09-30:p1:v3c15",
+        "rbi:payment-aggregators:2025-09-15:p1:v3c35",
+        "rbi:access-criteria:2021-07-28:p1:v3c15",
+        "rbi:payment-aggregators:2025-09-15:p1:v3c32",
+        "rbi:ppi:2026-09-30:p1:v3c10",
+        "rbi:ppi:2026-09-30:p1:v3c13",
+        "npci-source-9260836695c95639afeca085:p3:v3c1",
+        "npci-source-9260836695c95639afeca085:p2:v3c1",
+        "rbi:payment-aggregators:2025-09-15:p1:v3c9"
+      ],
+      "evidence_characters": 17997,
+      "character_budget": 18000,
+      "max_reference_hops": 1,
+      "notes": [
+        "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+        "Official RBI HTML converted to Markdown. One logical page; physical PDF pagination is unavailable. The linked PDF did not return a PDF during acquisition.",
+        "The official HTML body, including its embedded annex/repeal tables and footnotes, is retained. Separate linked documents and downloadable forms are not included; follow their original source links.",
+        "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+        "Issue date uses the body date 17 January 2017; the RBI catalogue lists 19 January 2017. Neither is an inferred effective date.",
+        "Research entity was not specified. Source-specific applicability must remain explicit in the answer."
+      ],
+      "document_coverage": {},
+      "requested_circulars": [],
+      "reranker": {
+        "enabled": true,
+        "model": "Xenova/ms-marco-MiniLM-L-6-v2@a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+        "candidate_count": 64,
+        "elapsed_ms": 1754
+      },
+      "candidate_stages": {
+        "before_rerank": [
+          "rbi:ppi:2026-09-30:p1:v3c11",
+          "rbi:ppi:2026-09-30:p1:v3c12",
+          "npci-source-9260836695c95639afeca085:p2:v3c2",
+          "rbi:authorisation:2026-06-15:p1:v3c14",
+          "rbi:access-criteria:2021-07-28:p1:v3c15",
+          "rbi:ppi:2026-09-30:p1:v3c15",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c26",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c31",
+          "rbi:ppi:2026-09-30:p1:v3c13",
+          "rbi:ppi:2026-09-30:p1:v3c14",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c35",
+          "rbi:authorisation:2026-06-15:p1:v3c38",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c8",
+          "rbi:authentication:2025-09-25:p1:v3c1",
+          "rbi:bbps:2024-02-29:p1:v3c10",
+          "rbi:authorisation:2026-06-15:p1:v3c20",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c9",
+          "rbi:ppi:2026-09-30:p1:v3c16",
+          "rbi:access-criteria:2021-07-28:p1:v3c16",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c29",
+          "rbi:authorisation:2026-06-15:p1:v3c37",
+          "rbi:authorisation:2026-06-15:p1:v3c13",
+          "npci-source-9260836695c95639afeca085:p5:v3c1",
+          "rbi:ppi:2026-09-30:p1:v3c6",
+          "rbi:authentication:2025-09-25:p1:v3c17",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c1",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c40",
+          "rbi:authorisation:2026-06-15:p1:v3c2",
+          "rbi:authentication:2025-09-25:p1:v3c4",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c3",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c27",
+          "rbi:access-criteria:2021-07-28:p1:v3c14",
+          "rbi:authentication:2025-09-25:p1:v3c6",
+          "rbi:authentication:2025-09-25:p1:v3c5",
+          "rbi:authorisation:2026-06-15:p1:v3c16",
+          "rbi:bbps:2024-02-29:p1:v3c18",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c50",
+          "rbi:bbps:2024-02-29:p1:v3c22",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c24",
+          "rbi:ppi:2026-09-30:p1:v3c10",
+          "rbi:authentication:2025-09-25:p1:v3c3",
+          "rbi:access-criteria:2021-07-28:p1:v3c19",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c2",
+          "rbi:authentication:2025-09-25:p1:v3c2",
+          "rbi:bbps:2024-02-29:p1:v3c30",
+          "rbi:ppi:2026-09-30:p1:v3c5",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c2",
+          "rbi:authentication:2025-09-25:p1:v3c19",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c33",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c127",
+          "npci-source-9260836695c95639afeca085:p2:v3c1",
+          "rbi:bbps:2024-02-29:p1:v3c12",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c7",
+          "rbi:authentication:2025-09-25:p1:v3c10",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c5",
+          "rbi:authorisation:2026-06-15:p1:v3c33",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c41",
+          "rbi:ppi:2026-09-30:p1:v3c7",
+          "rbi:bbps:2024-02-29:p1:v3c3",
+          "rbi:authentication:2025-09-25:p1:v3c21",
+          "rbi:ppi:2026-09-30:p1:v3c8",
+          "rbi:bbps:2024-02-29:p1:v3c9",
+          "rbi:authorisation:2026-06-15:p1:v3c24",
+          "rbi:bbps:2024-02-29:p1:v3c2"
+        ],
+        "after_rerank": [
+          "rbi:ppi:2026-09-30:p1:v3c15",
+          "rbi:ppi:2026-09-30:p1:v3c12",
+          "rbi:ppi:2026-09-30:p1:v3c11",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c35",
+          "npci-source-9260836695c95639afeca085:p2:v3c2",
+          "rbi:ppi:2026-09-30:p1:v3c14",
+          "rbi:ppi:2026-09-30:p1:v3c16",
+          "rbi:access-criteria:2021-07-28:p1:v3c15",
+          "rbi:authorisation:2026-06-15:p1:v3c14",
+          "rbi:ppi:2026-09-30:p1:v3c13",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c31",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c26",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c41",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c33",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c29",
+          "rbi:ppi:2026-09-30:p1:v3c6",
+          "rbi:ppi:2026-09-30:p1:v3c8",
+          "rbi:authorisation:2026-06-15:p1:v3c38",
+          "rbi:bbps:2024-02-29:p1:v3c22",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c9",
+          "rbi:authentication:2025-09-25:p1:v3c5",
+          "rbi:authorisation:2026-06-15:p1:v3c37",
+          "rbi:access-criteria:2021-07-28:p1:v3c16",
+          "rbi:access-criteria:2021-07-28:p1:v3c19",
+          "rbi:ppi:2026-09-30:p1:v3c5",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c27",
+          "rbi:ppi:2026-09-30:p1:v3c7",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c50",
+          "npci-source-9260836695c95639afeca085:p5:v3c1",
+          "rbi:authorisation:2026-06-15:p1:v3c20",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c8",
+          "rbi:authentication:2025-09-25:p1:v3c2",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c127",
+          "rbi:bbps:2024-02-29:p1:v3c10",
+          "rbi:authorisation:2026-06-15:p1:v3c24",
+          "rbi:bbps:2024-02-29:p1:v3c30",
+          "rbi:authentication:2025-09-25:p1:v3c6",
+          "npci-source-9260836695c95639afeca085:p2:v3c1",
+          "rbi:authentication:2025-09-25:p1:v3c3",
+          "rbi:authorisation:2026-06-15:p1:v3c13",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c3",
+          "rbi:authorisation:2026-06-15:p1:v3c2",
+          "rbi:authorisation:2026-06-15:p1:v3c33",
+          "rbi:authentication:2025-09-25:p1:v3c17",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c2",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c1",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c2",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c40",
+          "rbi:authorisation:2026-06-15:p1:v3c16",
+          "rbi:authentication:2025-09-25:p1:v3c1",
+          "rbi:authentication:2025-09-25:p1:v3c21",
+          "rbi:authentication:2025-09-25:p1:v3c10",
+          "rbi:bbps:2024-02-29:p1:v3c3",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c5",
+          "rbi:bbps:2024-02-29:p1:v3c18",
+          "rbi:authentication:2025-09-25:p1:v3c4",
+          "rbi:authentication:2025-09-25:p1:v3c19",
+          "rbi:access-criteria:2021-07-28:p1:v3c14",
+          "rbi:ppi:2026-09-30:p1:v3c10",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c7",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c24",
+          "rbi:bbps:2024-02-29:p1:v3c2",
+          "rbi:bbps:2024-02-29:p1:v3c9",
+          "rbi:bbps:2024-02-29:p1:v3c12"
+        ],
+        "protected_seed_ids": [
+          "rbi:payment-aggregators:2025-09-15:p1:v3c31",
+          "rbi:ppi:2026-09-30:p1:v3c11",
+          "rbi:ppi:2026-09-30:p1:v3c12",
+          "npci-source-9260836695c95639afeca085:p2:v3c2"
+        ],
+        "topic_query": "What net-worth milestones do RBI Payment Aggregator Directions 2025 specify for a non-bank entity seeking authorisation?",
+        "table_focus_ids": [],
+        "phase_focus_ids": [],
+        "overview_change_ids": [],
+        "phase_companion_ids": []
+      },
+      "retrieval_seed_policy": "balanced",
+      "research_policy": "publisher_neutral_v2",
+      "followup_query": null,
+      "query_plan": {
+        "query": "What net-worth milestones do RBI Payment Aggregator Directions 2025 specify for a non-bank entity seeking authorisation?",
+        "entity": "",
+        "entity_basis": "unspecified",
+        "requested_aspects": [
+          "requirements"
+        ],
+        "product_filter": null,
+        "issue_date_cutoff": null,
+        "selected_document_ids": [],
+        "focus_terms": [
+          "2025",
+          "aggregator",
+          "authorisation",
+          "directions",
+          "entity",
+          "milestones",
+          "net-worth",
+          "non-bank",
+          "payment",
+          "rbi",
+          "seeking",
+          "specify"
+        ],
+        "note": "Entity is research context, not an automatic legal-applicability decision. Unknown metadata stays eligible."
+      },
+      "evidence_map": [
+        {
+          "citation": "S1",
+          "document_id": "rbi:payment-aggregators:2025-09-15",
+          "title": "Master Direction on Regulation of Payment Aggregator (PA)",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "6. Capital Requirements",
+          "aspects": [
+            "requirements",
+            "limits",
+            "timing"
+          ],
+          "applicability": {
+            "entities": [
+              "payment aggregators",
+              "authorised dealer banks",
+              "scheduled commercial banks"
+            ],
+            "page": 1,
+            "quote": "a. These Directions shall apply to all bank and non-bank entities undertaking the business of Payment Aggregator (PA) as defined herein. These Directions shall also apply to all Authorised Dealer banks as well as Scheduled Commercial Banks which engage with entities undertaking PA business, to the extent hereinafter specified.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2025-09-15",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S2",
+          "document_id": "rbi:ppi:2026-09-30",
+          "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)",
+          "source_group": "rbi",
+          "document_type": "Master Directions",
+          "page": 1,
+          "section": "4. Capital and other eligibility requirements for issuance of PPIs by non-banks",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits",
+            "timing"
+          ],
+          "applicability": {
+            "entities": [
+              "PPI issuers",
+              "system participants"
+            ],
+            "page": 1,
+            "quote": "1.3 Applicability: The provisions of MD-PPIs shall apply to all Prepaid Payment Instrument (PPI) Issuers and System Participants.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2021-08-27",
+          "updated_on": "2026-09-30",
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S3",
+          "document_id": "rbi:ppi:2026-09-30",
+          "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)",
+          "source_group": "rbi",
+          "document_type": "Master Directions",
+          "page": 1,
+          "section": "4. Capital and other eligibility requirements for issuance of PPIs by non-banks",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits"
+          ],
+          "applicability": {
+            "entities": [
+              "PPI issuers",
+              "system participants"
+            ],
+            "page": 1,
+            "quote": "1.3 Applicability: The provisions of MD-PPIs shall apply to all Prepaid Payment Instrument (PPI) Issuers and System Participants.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2021-08-27",
+          "updated_on": "2026-09-30",
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S4",
+          "document_id": "npci-source-9260836695c95639afeca085",
+          "title": "Annexure A - Guidelines on Regulation of Payment aggregators and Payment Gateways",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Annex",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S5",
+          "document_id": "rbi:ppi:2026-09-30",
+          "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)",
+          "source_group": "rbi",
+          "document_type": "Master Directions",
+          "page": 1,
+          "section": "5. Authorisation process for non-banks",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits",
+            "timing"
+          ],
+          "applicability": {
+            "entities": [
+              "PPI issuers",
+              "system participants"
+            ],
+            "page": 1,
+            "quote": "1.3 Applicability: The provisions of MD-PPIs shall apply to all Prepaid Payment Instrument (PPI) Issuers and System Participants.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2021-08-27",
+          "updated_on": "2026-09-30",
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S6",
+          "document_id": "rbi:payment-aggregators:2025-09-15",
+          "title": "Master Direction on Regulation of Payment Aggregator (PA)",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "6. Capital Requirements",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {
+            "entities": [
+              "payment aggregators",
+              "authorised dealer banks",
+              "scheduled commercial banks"
+            ],
+            "page": 1,
+            "quote": "a. These Directions shall apply to all bank and non-bank entities undertaking the business of Payment Aggregator (PA) as defined herein. These Directions shall also apply to all Authorised Dealer banks as well as Scheduled Commercial Banks which engage with entities undertaking PA business, to the extent hereinafter specified.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2025-09-15",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S7",
+          "document_id": "rbi:access-criteria:2021-07-28",
+          "title": "Master Directions on Access Criteria for Payment Systems (Updated as on July 28, 2021)",
+          "source_group": "rbi",
+          "document_type": "Master Directions",
+          "page": 1,
+          "section": "B. Authorised non-bank PSPs:",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits"
+          ],
+          "applicability": {
+            "entities": [
+              "scheduled banks",
+              "licensed banks",
+              "authorised payment system providers"
+            ],
+            "page": 1,
+            "quote": "The provisions of these directions shall apply to all scheduled/ licensed banks operating in India and authorised payment system providers (PSPs) who are desirous of participation in payment systems in India.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2017-01-17",
+          "updated_on": "2021-07-28",
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S8",
+          "document_id": "rbi:payment-aggregators:2025-09-15",
+          "title": "Master Direction on Regulation of Payment Aggregator (PA)",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "6. Capital Requirements",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits"
+          ],
+          "applicability": {
+            "entities": [
+              "payment aggregators",
+              "authorised dealer banks",
+              "scheduled commercial banks"
+            ],
+            "page": 1,
+            "quote": "a. These Directions shall apply to all bank and non-bank entities undertaking the business of Payment Aggregator (PA) as defined herein. These Directions shall also apply to all Authorised Dealer banks as well as Scheduled Commercial Banks which engage with entities undertaking PA business, to the extent hereinafter specified.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2025-09-15",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S9",
+          "document_id": "rbi:ppi:2026-09-30",
+          "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)",
+          "source_group": "rbi",
+          "document_type": "Master Directions",
+          "page": 1,
+          "section": "3. Eligibility requirements for issuance of PPIs by banks",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "timing"
+          ],
+          "applicability": {
+            "entities": [
+              "PPI issuers",
+              "system participants"
+            ],
+            "page": 1,
+            "quote": "1.3 Applicability: The provisions of MD-PPIs shall apply to all Prepaid Payment Instrument (PPI) Issuers and System Participants.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2021-08-27",
+          "updated_on": "2026-09-30",
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S10",
+          "document_id": "rbi:ppi:2026-09-30",
+          "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)",
+          "source_group": "rbi",
+          "document_type": "Master Directions",
+          "page": 1,
+          "section": "4. Capital and other eligibility requirements for issuance of PPIs by non-banks",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits",
+            "changes"
+          ],
+          "applicability": {
+            "entities": [
+              "PPI issuers",
+              "system participants"
+            ],
+            "page": 1,
+            "quote": "1.3 Applicability: The provisions of MD-PPIs shall apply to all Prepaid Payment Instrument (PPI) Issuers and System Participants.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2021-08-27",
+          "updated_on": "2026-09-30",
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S11",
+          "document_id": "npci-source-9260836695c95639afeca085",
+          "title": "Annexure A - Guidelines on Regulation of Payment aggregators and Payment Gateways",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Annex",
+          "aspects": [
+            "requirements",
+            "definitions",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S12",
+          "document_id": "npci-source-9260836695c95639afeca085",
+          "title": "Annexure A - Guidelines on Regulation of Payment aggregators and Payment Gateways",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Annex",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "definitions",
+            "exceptions",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S13",
+          "document_id": "rbi:payment-aggregators:2025-09-15",
+          "title": "Master Direction on Regulation of Payment Aggregator (PA)",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "2. Effective Date",
+          "aspects": [
+            "requirements",
+            "exceptions",
+            "timing"
+          ],
+          "applicability": {
+            "entities": [
+              "payment aggregators",
+              "authorised dealer banks",
+              "scheduled commercial banks"
+            ],
+            "page": 1,
+            "quote": "a. These Directions shall apply to all bank and non-bank entities undertaking the business of Payment Aggregator (PA) as defined herein. These Directions shall also apply to all Authorised Dealer banks as well as Scheduled Commercial Banks which engage with entities undertaking PA business, to the extent hereinafter specified.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2025-09-15",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        }
+      ],
+      "aspect_coverage": [
+        {
+          "aspect": "requirements",
+          "label": "Requirements",
+          "citations": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "S9",
+            "S10",
+            "S11",
+            "S12",
+            "S13"
+          ],
+          "status": "passages_found"
+        }
+      ],
+      "coverage_basis": "Heuristic passage labels; finding a passage does not prove completeness or legal applicability.",
+      "graph_context": {
+        "status": "not_applicable",
+        "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+        "topics": [],
+        "max_hops": 2,
+        "max_graph_chunks": 12,
+        "relationships": [],
+        "expected_anchor_ids": [],
+        "source_gaps": [],
+        "cautions": [],
+        "review_status": "proposed_ai_assisted",
+        "limitation": "Proposed links guide source retrieval only. No automatic supersession or current-applicability decision."
+      }
+    },
+    "sources": [
+      {
+        "id": "rbi:payment-aggregators:2025-09-15:p1:v3c31",
+        "document_id": "rbi:payment-aggregators:2025-09-15",
+        "page": 1,
+        "text": "## 6. Capital Requirements a. An entity seeking authorisation to commence or carry on PA business shall have a minimum net-worth of ₹15 crore at the time of tendering application for authorisation; and shall attain a minimum net-worth of ₹25 crore by the end of third financial year of grant of authorisation.",
+        "title": "Master Direction on Regulation of Payment Aggregator (PA)",
+        "circular_number": "RBI/DPSS/2025-26/141",
+        "series": "Payment Aggregators",
+        "issue_date": "2025-09-15",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12896",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "Payment Aggregators"
+        ],
+        "reference_label": "RBI/DPSS/2025-26/141",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 1319,
+        "end_word": 1371,
+        "section_id": "rbi:payment-aggregators:2025-09-15:s13",
+        "section_heading": "6. Capital Requirements",
+        "clause_label": "a.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:payment-aggregators:2025-09-15:p1:v3c30",
+        "next_chunk_id": "rbi:payment-aggregators:2025-09-15:p1:v3c32",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 51.375,
+        "citation": "S1",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "payment aggregators",
+            "authorised dealer banks",
+            "scheduled commercial banks"
+          ],
+          "page": 1,
+          "quote": "a. These Directions shall apply to all bank and non-bank entities undertaking the business of Payment Aggregator (PA) as defined herein. These Directions shall also apply to all Authorised Dealer banks as well as Scheduled Commercial Banks which engage with entities undertaking PA business, to the extent hereinafter specified.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "limits",
+          "timing"
+        ]
+      },
+      {
+        "id": "rbi:ppi:2026-09-30:p1:v3c11",
+        "document_id": "rbi:ppi:2026-09-30",
+        "page": 1,
+        "text": "## 4. Capital and other eligibility requirements for issuance of PPIs by non-banks 4.1 Non-banks that comply with the eligibility criteria, including those stipulated by the respective regulatory department of RBI, shall be permitted to issue PPIs after obtaining authorisation from RBI. Non-banks, regulated by any of the financial sector regulators, seeking authorisation from the RBI under the PSS Act shall apply to the DPSS, CO, RBI, Mumbai along with a ‘No Objection Certificate’ from their respective regulator, within 30 days of obtaining such clearance. 4.2 Non-bank entities applying for authorisation shall be a company incorporated in India and registered under the Companies Act, 1956 / 2013. 4.3 Non-bank entities having Foreign Direct Investment (FDI) / Foreign Portfolio Investment (FPI) / Foreign Institutional Investment (FII) shall also meet the capital requirements as applicable under the extant Consolidated FDI policy guidelines of Government of India. 4.4 The Memorandum of Association (MoA) of the non-bank entity shall cover the proposed activity of PPI issuance. 4.5 All non-bank entities seeking authorisation from RBI under the PSS Act shall have a minimum positive net-worth of Rs.5 crore as per the latest audited balance sheet at the time of submitting the application. They shall submit a certificate in the enclosed format ([Annex-2](https://rbidocs.rbi.org.in/rdocs/content/pdfs/82MD27082021ANN_2.pdf)) from their Chartered Accountants (CA) to evidence compliance with the applicable net-worth requirement",
+        "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)",
+        "circular_number": "RBI/DPSS/2021-22/82",
+        "series": "PPI",
+        "issue_date": "2021-08-27",
+        "listed_update_date": "2026-09-30",
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "PPI"
+        ],
+        "reference_label": "RBI/DPSS/2021-22/82",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 1053,
+        "end_word": 1273,
+        "section_id": "rbi:ppi:2026-09-30:s7",
+        "section_heading": "4. Capital and other eligibility requirements for issuance of PPIs by non-banks",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:ppi:2026-09-30:p1:v3c10",
+        "next_chunk_id": "rbi:ppi:2026-09-30:p1:v3c12",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.032,
+        "citation": "S2",
+        "rerank_score": 4.2556,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "PPI issuers",
+            "system participants"
+          ],
+          "page": 1,
+          "quote": "1.3 Applicability: The provisions of MD-PPIs shall apply to all Prepaid Payment Instrument (PPI) Issuers and System Participants.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits",
+          "timing"
+        ]
+      },
+      {
+        "id": "rbi:ppi:2026-09-30:p1:v3c12",
+        "document_id": "rbi:ppi:2026-09-30",
+        "page": 1,
+        "text": "the latest audited balance sheet at the time of submitting the application. They shall submit a certificate in the enclosed format ([Annex-2](https://rbidocs.rbi.org.in/rdocs/content/pdfs/82MD27082021ANN_2.pdf)) from their Chartered Accountants (CA) to evidence compliance with the applicable net-worth requirement while submitting the application for authorisation. The application shall be processed by RBI based on this net-worth which shall be maintained at all times. Thereafter, by the end of the third financial year from the date of receiving final authorisation, they shall achieve a minimum positive net-worth of Rs.15 crore which shall be maintained at all times. Illustratively, if the entity is issued final authorisation on March 1, 2021, then it shall achieve a minimum positive net-worth of Rs.15 crore for the financial position as on March 31, 2023. Similarly, if the entity is issued final authorisation on May 1, 2021, then it shall achieve a minimum positive net-worth of Rs.15 crore for the financial position as on March 31, 2024. 4.6 Non-bank PPI issuer (authorised till October 11, 2017) shall comply with the minimum positive net-worth requirement of Rs.15 crore for the financial position as on September 30, 2021 (provisional balance sheet). This shall be reported to RBI, along with CA certificate in the enclosed format ([Annex-2](https://rbidocs.rbi.org.in/rdocs/content/pdfs/82MD27082021ANN_2.pdf)) and provisional balance sheet, by October 31, 2021 failing which they may not be permitted to carry",
+        "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)",
+        "circular_number": "RBI/DPSS/2021-22/82",
+        "series": "PPI",
+        "issue_date": "2021-08-27",
+        "listed_update_date": "2026-09-30",
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "PPI"
+        ],
+        "reference_label": "RBI/DPSS/2021-22/82",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 1238,
+        "end_word": 1458,
+        "section_id": "rbi:ppi:2026-09-30:s7",
+        "section_heading": "4. Capital and other eligibility requirements for issuance of PPIs by non-banks",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:ppi:2026-09-30:p1:v3c11",
+        "next_chunk_id": "rbi:ppi:2026-09-30:p1:v3c13",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03102,
+        "citation": "S3",
+        "rerank_score": 4.41154,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "PPI issuers",
+            "system participants"
+          ],
+          "page": 1,
+          "quote": "1.3 Applicability: The provisions of MD-PPIs shall apply to all Prepaid Payment Instrument (PPI) Issuers and System Participants.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits"
+        ]
+      },
+      {
+        "id": "npci-source-9260836695c95639afeca085:p2:v3c2",
+        "document_id": "npci-source-9260836695c95639afeca085",
+        "page": 2,
+        "text": "2. Authorisation, capital and net-worth related 2.1. Banks maintaining the escrow account/s need not monitor the net-worth of the PA. 2.2. For existing non-bank PAs, the CA certificate of net-worth evidencing that the requirement of net-worth is ensured (as on March 31, 2021) will be required to be submitted to RBI at the time of application for authorisation (in case of an existing entity desirous of applying before March 31, 2021 a similar certificate shall be submitted as on the nearest half-year ending date). Newly incorporated non-bank entities which may not have an audited statement of financial accounts shall submit a certificate from their CA regarding the current net-worth along with provisional balance sheet.",
+        "title": "Annexure A - Guidelines on Regulation of Payment aggregators and Payment Gateways",
+        "circular_number": "",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Annexure_A_Guidelines_on_Regulation_of_Payment_aggregators_and_Payment_Gateways_3eded1f958.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference not verified",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 5,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 192,
+        "end_word": 306,
+        "section_id": "npci-source-9260836695c95639afeca085:s1",
+        "section_heading": "Annex",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-9260836695c95639afeca085:p2:v3c1",
+        "next_chunk_id": "npci-source-9260836695c95639afeca085:p3:v3c1",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03101,
+        "citation": "S4",
+        "rerank_score": 4.04702,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      },
+      {
+        "id": "rbi:ppi:2026-09-30:p1:v3c15",
+        "document_id": "rbi:ppi:2026-09-30",
+        "page": 1,
+        "text": "a period of six months. The entity shall submit a satisfactory System Audit Report (SAR) to RBI within these six months, failing which the in-principle approval shall lapse automatically. SAR shall be accompanied by a certificate from the CA regarding compliance with the minimum positive net-worth. An entity can seek one-time extension for a maximum period of six months for submission of SAR by making a request in writing, to DPSS, CO, RBI, Mumbai, in advance with valid reasons. The RBI reserves the right to decline such a request for extension. 5.5 Subsequent to the issue of the in-principle approval, if any adverse features regarding the entity / promoters / group or business practices, etc., come to notice, RBI may impose additional conditions and if warranted, the in-principle approval may be withdrawn. 5.6 Pursuant to receipt of satisfactory SAR, net-worth certificate and due diligence, RBI shall grant final Certificate of Authorisation (CoA). Entities granted final authorisation shall commence business within six months from the grant of CoA failing which the authorisation shall lapse automatically. An entity can seek one-time extension for a maximum period of six months by making a request in writing, to DPSS, CO, RBI, Mumbai, in advance with valid reasons. RBI reserves the right to decline such a request for extension. 5.7 CoA shall be granted to",
+        "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)",
+        "circular_number": "RBI/DPSS/2021-22/82",
+        "series": "PPI",
+        "issue_date": "2021-08-27",
+        "listed_update_date": "2026-09-30",
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "PPI"
+        ],
+        "reference_label": "RBI/DPSS/2021-22/82",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 1794,
+        "end_word": 2014,
+        "section_id": "rbi:ppi:2026-09-30:s8",
+        "section_heading": "5. Authorisation process for non-banks",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:ppi:2026-09-30:p1:v3c14",
+        "next_chunk_id": "rbi:ppi:2026-09-30:p1:v3c16",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02986,
+        "citation": "S5",
+        "rerank_score": 4.66487,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "PPI issuers",
+            "system participants"
+          ],
+          "page": 1,
+          "quote": "1.3 Applicability: The provisions of MD-PPIs shall apply to all Prepaid Payment Instrument (PPI) Issuers and System Participants.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits",
+          "timing"
+        ]
+      },
+      {
+        "id": "rbi:payment-aggregators:2025-09-15:p1:v3c35",
+        "document_id": "rbi:payment-aggregators:2025-09-15",
+        "page": 1,
+        "text": "e. An entity seeking PA authorisation shall submit a certificate in the enclosed format ([Annexure 2.1](https://rbidocs.rbi.org.in/rdocs/content/pdfs/141MD15092025_AN21.pdf)) from their statutory auditor evidencing compliance with the applicable net-worth requirement while submitting the application for authorisation. A newly incorporated non-bank entity which may not have an audited statement of financial accounts shall submit a certificate in the enclosed format from their statutory auditor regarding current networth along with a provisional balance sheet as of recent date.",
+        "title": "Master Direction on Regulation of Payment Aggregator (PA)",
+        "circular_number": "RBI/DPSS/2025-26/141",
+        "series": "Payment Aggregators",
+        "issue_date": "2025-09-15",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12896",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "Payment Aggregators"
+        ],
+        "reference_label": "RBI/DPSS/2025-26/141",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 1540,
+        "end_word": 1613,
+        "section_id": "rbi:payment-aggregators:2025-09-15:s13",
+        "section_heading": "6. Capital Requirements",
+        "clause_label": "e.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:payment-aggregators:2025-09-15:p1:v3c34",
+        "next_chunk_id": "rbi:payment-aggregators:2025-09-15:p1:v3c36",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.027,
+        "citation": "S6",
+        "rerank_score": 4.16625,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "payment aggregators",
+            "authorised dealer banks",
+            "scheduled commercial banks"
+          ],
+          "page": 1,
+          "quote": "a. These Directions shall apply to all bank and non-bank entities undertaking the business of Payment Aggregator (PA) as defined herein. These Directions shall also apply to all Authorised Dealer banks as well as Scheduled Commercial Banks which engage with entities undertaking PA business, to the extent hereinafter specified.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      },
+      {
+        "id": "rbi:access-criteria:2021-07-28:p1:v3c15",
+        "document_id": "rbi:access-criteria:2021-07-28",
+        "page": 1,
+        "text": "## B. Authorised non-bank PSPs: - Authorisation from the Reserve Bank of India under the Payment and Settlement Systems Act, 2007 (PSS Act) to set up and operate payment system; - Minimum net-worth prescribed by RBI as per certificate of authorisation or ₹25 crore, whichever is higher; - Incorporation in India under the Companies Act, 1956 / 2013. Entities not fulfilling this requirement shall empower their Indian subsidiary / associate to enter into valid agreements with RBI; - Implementation of centralised processing systems; - Adequate technical competence and system readiness including cyber resilience; - Compliance to instructions on storage of payment system data; and - Recommendation of the concerned regulatory / supervisory department. 2.2.2 The uniform access criteria at the time of application for decentralised payment systems is given below: - Minimum CRAR of 9% (as per the latest audited balance sheet); - Net NPAs below 5% (as per the latest audited balance sheet); - Availability of Core Banking Solution / centralised processing system at applicant’s end; and - Recommendation of the concerned regulatory / supervisory department. 2.2.3 The recommendations of the regulatory / supervisory department of the RBI will be obtained independently, and need not be furnished by the applicant entity at the time of submission of the application. 2.2.4 Continuation of banks / primary dealers / authorised non-bank",
+        "title": "Master Directions on Access Criteria for Payment Systems (Updated as on July 28, 2021)",
+        "circular_number": "RBI/DPSS/2016-17/51",
+        "series": "Payment System Access",
+        "issue_date": "2017-01-17",
+        "listed_update_date": "2021-07-28",
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10833",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "Payment System Access",
+          "NEFT",
+          "RTGS"
+        ],
+        "reference_label": "RBI/DPSS/2016-17/51",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 974,
+        "end_word": 1194,
+        "section_id": "rbi:access-criteria:2021-07-28:s13",
+        "section_heading": "B. Authorised non-bank PSPs:",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:access-criteria:2021-07-28:p1:v3c14",
+        "next_chunk_id": "rbi:access-criteria:2021-07-28:p1:v3c16",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02991,
+        "citation": "S7",
+        "rerank_score": 3.4507,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "scheduled banks",
+            "licensed banks",
+            "authorised payment system providers"
+          ],
+          "page": 1,
+          "quote": "The provisions of these directions shall apply to all scheduled/ licensed banks operating in India and authorised payment system providers (PSPs) who are desirous of participation in payment systems in India.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits"
+        ]
+      },
+      {
+        "id": "rbi:payment-aggregators:2025-09-15:p1:v3c32",
+        "document_id": "rbi:payment-aggregators:2025-09-15",
+        "page": 1,
+        "text": "b. The minimum networth, as applicable, shall be maintained by a PA on an ongoing basis.",
+        "title": "Master Direction on Regulation of Payment Aggregator (PA)",
+        "circular_number": "RBI/DPSS/2025-26/141",
+        "series": "Payment Aggregators",
+        "issue_date": "2025-09-15",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12896",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "Payment Aggregators"
+        ],
+        "reference_label": "RBI/DPSS/2025-26/141",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 1371,
+        "end_word": 1387,
+        "section_id": "rbi:payment-aggregators:2025-09-15:s13",
+        "section_heading": "6. Capital Requirements",
+        "clause_label": "b.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:payment-aggregators:2025-09-15:p1:v3c31",
+        "next_chunk_id": "rbi:payment-aggregators:2025-09-15:p1:v3c33",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S8",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "rbi:payment-aggregators:2025-09-15",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "payment aggregators",
+            "authorised dealer banks",
+            "scheduled commercial banks"
+          ],
+          "page": 1,
+          "quote": "a. These Directions shall apply to all bank and non-bank entities undertaking the business of Payment Aggregator (PA) as defined herein. These Directions shall also apply to all Authorised Dealer banks as well as Scheduled Commercial Banks which engage with entities undertaking PA business, to the extent hereinafter specified.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits"
+        ]
+      },
+      {
+        "id": "rbi:ppi:2026-09-30:p1:v3c10",
+        "document_id": "rbi:ppi:2026-09-30",
+        "page": 1,
+        "text": "## 3. Eligibility requirements for issuance of PPIs by banks 3.1 Banks that comply with the eligibility criteria, including those stipulated by the respective regulatory department of RBI, shall be permitted to issue PPIs after obtaining approval from RBI. Banks, seeking approval from the RBI under the PSS Act, shall apply to the Department of Payment and Settlement Systems (DPSS), Central Office (CO), RBI, Mumbai along with a ‘No Objection Certificate’ from their regulatory department, within 30 days of obtaining such clearance.",
+        "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)",
+        "circular_number": "RBI/DPSS/2021-22/82",
+        "series": "PPI",
+        "issue_date": "2021-08-27",
+        "listed_update_date": "2026-09-30",
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "PPI"
+        ],
+        "reference_label": "RBI/DPSS/2021-22/82",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 971,
+        "end_word": 1053,
+        "section_id": "rbi:ppi:2026-09-30:s6",
+        "section_heading": "3. Eligibility requirements for issuance of PPIs by banks",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:ppi:2026-09-30:p1:v3c9",
+        "next_chunk_id": "rbi:ppi:2026-09-30:p1:v3c11",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S9",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "rbi:ppi:2026-09-30",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "PPI issuers",
+            "system participants"
+          ],
+          "page": 1,
+          "quote": "1.3 Applicability: The provisions of MD-PPIs shall apply to all Prepaid Payment Instrument (PPI) Issuers and System Participants.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "timing"
+        ]
+      },
+      {
+        "id": "rbi:ppi:2026-09-30:p1:v3c13",
+        "document_id": "rbi:ppi:2026-09-30",
+        "page": 1,
+        "text": "(provisional balance sheet). This shall be reported to RBI, along with CA certificate in the enclosed format ([Annex-2](https://rbidocs.rbi.org.in/rdocs/content/pdfs/82MD27082021ANN_2.pdf)) and provisional balance sheet, by October 31, 2021 failing which they may not be permitted to carry out this business. Thereafter, the minimum positive net-worth of Rs.15 crore shall be maintained at all times. Till September 30, 2021, the existing PPI issuer shall continue to maintain the capital requirements applicable to it at the time of its authorisation. 4.7 Authorised non-bank PPI issuer shall submit a net-worth certificate every year in the enclosed format ([Annex-2](https://rbidocs.rbi.org.in/rdocs/content/pdfs/82MD27082021ANN_2.pdf)) to evidence compliance with the applicable net-worth requirement as per the audited balance sheet of the financial year within six months of completion of that financial year. 4.8 Newly incorporated non-bank entities that may not have an audited statement of financial accounts shall submit a certificate in the enclosed format ([Annex-2](https://rbidocs.rbi.org.in/rdocs/content/pdfs/82MD27082021ANN_2.pdf)) from their CA regarding the current net-worth along with provisional balance sheet. 4.9 Non-bank PPI issuer shall also be guided by [DPSS circular CO.DPSS.AUTH.No.S190/02.27.005/2021-22 dated June 14, 2021](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12114&Mode=0) (as amended from time to time) on Investment in entities from FATF non-compliant jurisdictions.",
+        "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)",
+        "circular_number": "RBI/DPSS/2021-22/82",
+        "series": "PPI",
+        "issue_date": "2021-08-27",
+        "listed_update_date": "2026-09-30",
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "PPI"
+        ],
+        "reference_label": "RBI/DPSS/2021-22/82",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 1423,
+        "end_word": 1609,
+        "section_id": "rbi:ppi:2026-09-30:s7",
+        "section_heading": "4. Capital and other eligibility requirements for issuance of PPIs by non-banks",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:ppi:2026-09-30:p1:v3c12",
+        "next_chunk_id": "rbi:ppi:2026-09-30:p1:v3c14",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S10",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "rbi:ppi:2026-09-30",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "PPI issuers",
+            "system participants"
+          ],
+          "page": 1,
+          "quote": "1.3 Applicability: The provisions of MD-PPIs shall apply to all Prepaid Payment Instrument (PPI) Issuers and System Participants.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "npci-source-9260836695c95639afeca085:p3:v3c1",
+        "document_id": "npci-source-9260836695c95639afeca085",
+        "page": 3,
+        "text": "3. Governance related 3.1. The Promoters / Promoter Groups, shall conform to the Reserve Bank’s ‘fit and proper’ criteria. Director of the PA company shall be deemed to be a “fit and proper” person if: 3.1.1. Such person has a record of fairness and integrity, including but not limited to: a) financial integrity; b) good reputation and character; and c) honesty; 3.1.2. Such person has not incurred any of the following disqualifications: a) Convicted by a court for any offence involving moral turpitude or any economic offence or any offence under the laws administered by the RBI; b) Declared insolvent and not discharged; c) An order, restraining, prohibiting or debarring the person from accessing / dealing in any financial system, passed by any regulatory authority, and the period specified in the order has not elapsed; d) Found to be of unsound mind by a court of competent jurisdiction and the finding is in force; and e) Is financially not sound. 3.1.3. If any question arises as to whether a person is a fit and proper person, the RBI’s decision on such question shall be final. 3.2. Para 5.4 related to disclosure of comprehensive information regarding merchant policies, customer grievances, privacy policy and other terms and conditions on the website and / or their mobile application, refers to policies of the",
+        "title": "Annexure A - Guidelines on Regulation of Payment aggregators and Payment Gateways",
+        "circular_number": "",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Annexure_A_Guidelines_on_Regulation_of_Payment_aggregators_and_Payment_Gateways_3eded1f958.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference not verified",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 5,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 0,
+        "end_word": 220,
+        "section_id": "npci-source-9260836695c95639afeca085:s1",
+        "section_heading": "Annex",
+        "clause_label": "3.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-9260836695c95639afeca085:p2:v3c2",
+        "next_chunk_id": "npci-source-9260836695c95639afeca085:p3:v3c2",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S11",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-9260836695c95639afeca085",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "definitions",
+          "limits"
+        ]
+      },
+      {
+        "id": "npci-source-9260836695c95639afeca085:p2:v3c1",
+        "document_id": "npci-source-9260836695c95639afeca085",
+        "page": 2,
+        "text": "Annex RBI circular CO.DPSS.POLC.No.S33/02-14-008/2020-2021 dated March 31, 2021 Clarification issued by RBI on circular DPSS.CO.PD.No.1810/02.14.008/2019-20 dated March 17, 2020 (as updated from time to time) on “Guidelines on Regulation of Payment Aggregators (PAs) and Payment Gateways (PGs)” 1. Definition and applicability related 1.1. The circular is applicable to online PAs and PGs. The guidelines seek to regulate the activities of online PAs while providing baseline technology-related recommendations to PGs. 1.2. In the case of bank PAs, there is no requirement of authorisation; they shall ensure compliance with the guidelines by September 30, 2020 (as extended vide circular DPSS.CO.PD.No.1897/02.14.003/2019-20 dated June 04, 2020). For non-bank PAs, the instructions will come into force from the date of their authorisation, subject to the submission of application for authorisation before the end date of June 30, 2021. 1.3. The circular is also applicable to e-commerce marketplaces that are undertaking direct payment aggregation; e-commerce marketplaces availing the services of a PA shall be considered as merchants. 1.4. The circular is not applicable on ‘Delivery vs. Payment’ transactions but addresses the transactions where the payment is made in advance while the goods are delivered in a deferred manner.",
+        "title": "Annexure A - Guidelines on Regulation of Payment aggregators and Payment Gateways",
+        "circular_number": "",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Annexure_A_Guidelines_on_Regulation_of_Payment_aggregators_and_Payment_Gateways_3eded1f958.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference not verified",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 5,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 0,
+        "end_word": 192,
+        "section_id": "npci-source-9260836695c95639afeca085:s1",
+        "section_heading": "Annex",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-9260836695c95639afeca085:p1:v3c2",
+        "next_chunk_id": "npci-source-9260836695c95639afeca085:p2:v3c2",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S12",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-9260836695c95639afeca085",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "definitions",
+          "exceptions",
+          "changes"
+        ]
+      },
+      {
+        "id": "rbi:payment-aggregators:2025-09-15:p1:v3c9",
+        "document_id": "rbi:payment-aggregators:2025-09-15",
+        "page": 1,
+        "text": "## 2. Effective Date a. These Directions shall be effective immediately unless indicated otherwise for any specific provision herein.",
+        "title": "Master Direction on Regulation of Payment Aggregator (PA)",
+        "circular_number": "RBI/DPSS/2025-26/141",
+        "series": "Payment Aggregators",
+        "issue_date": "2025-09-15",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12896",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "Payment Aggregators"
+        ],
+        "reference_label": "RBI/DPSS/2025-26/141",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 457,
+        "end_word": 476,
+        "section_id": "rbi:payment-aggregators:2025-09-15:s7",
+        "section_heading": "2. Effective Date",
+        "clause_label": "a.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:payment-aggregators:2025-09-15:p1:v3c8",
+        "next_chunk_id": "rbi:payment-aggregators:2025-09-15:p1:v3c10",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S13",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "rbi:payment-aggregators:2025-09-15",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "payment aggregators",
+            "authorised dealer banks",
+            "scheduled commercial banks"
+          ],
+          "page": 1,
+          "quote": "a. These Directions shall apply to all bank and non-bank entities undertaking the business of Payment Aggregator (PA) as defined herein. These Directions shall also apply to all Authorised Dealer banks as well as Scheduled Commercial Banks which engage with entities undertaking PA business, to the extent hereinafter specified.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "exceptions",
+          "timing"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "RBI Payment Aggregator Directions 2025 specify that an entity seeking authorisation to commence or carry on PA business shall have a minimum net-worth of ₹15 crore at the time of tendering application for authorisation.",
+        "sources": [
+          "S1"
+        ],
+        "draft_index": 1,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "The same directions require the entity to attain a minimum net-worth of ₹25 crore by the end of the third financial year of grant of authorisation.",
+        "sources": [
+          "S1"
+        ],
+        "draft_index": 2,
+        "support_status": "automated_supported"
+      }
+    ],
+    "warnings": [
+      "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+      "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+      "Official RBI HTML converted to Markdown. One logical page; physical PDF pagination is unavailable. The linked PDF did not return a PDF during acquisition.",
+      "The official HTML body, including its embedded annex/repeal tables and footnotes, is retained. Separate linked documents and downloadable forms are not included; follow their original source links.",
+      "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+      "Issue date uses the body date 17 January 2017; the RBI catalogue lists 19 January 2017. Neither is an inferred effective date.",
+      "Research entity was not specified. Source-specific applicability must remain explicit in the answer.",
+      "Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld for review.",
+      "Citation IDs are validated. Whether each citation supports its claim still requires review.",
+      "The answer may omit a material qualification or contain an unresolved difference in scope. Inspect the evidence review below."
+    ],
+    "answer": "Potentially incomplete draft — the advisory review flagged a possible qualification or scope gap. Inspect the evidence before reuse.",
+    "abstained": false,
+    "central_answer_status": "retained",
+    "response_status": "incomplete",
+    "coverage_check": {
+      "status": "issues_flagged",
+      "findings": [
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer cites S1 (RBI Payment Aggregator Directions 2025) as the sole source for net-worth milestones. However, the provided evidence includes S7 (Master Directions on Access Criteria for Payment Systems), which specifies a different minimum net-worth requirement of '₹25 crore' for non-bank PSPs under that specific direction. The answer does not acknowledge this alternative figure or explain why the 2025 directions supersede or differ from the criteria in S7, creating a potential conflict regarding the applicable net-worth threshold depending on which regulatory framework is prioritized.",
+          "evidence_ids": [
+            "S1.1",
+            "S7.1"
+          ],
+          "quotes": [
+            {
+              "citation": "S1",
+              "quote": "## 6. Capital Requirements a. An entity seeking authorisation to commence or carry on PA business shall have a minimum net-worth of ₹15 crore at the time of tendering application for authorisation; and shall attain a minimum net-worth of ₹25 crore by the end of third financial year of grant of authorisation."
+            },
+            {
+              "citation": "S7",
+              "quote": "## B. Authorised non-bank PSPs: - Authorisation from the Reserve Bank of India under the Payment and Settlement Systems Act, 2007 (PSS Act) to set up and operate payment system; - Minimum net-worth prescribed by RBI as per certificate of authorisation or ₹25 crore, whichever is higher; - Incorporation in India under the Companies Act, 1956 / 2013. Entities not fulfilling this requirement shall empower their Indian subsidiary / associate to enter into valid agreements with RBI; - Implementation of centralised processing systems; - Adequate technical competence and system readiness including cyber resilience; - Compliance to instructions on storage of payment system data; and - Recommendation of the concerned regulatory / supervisory department. 2.2.2 The uniform access criteria at the time of application for decentralised payment systems is given below: - Minimum CRAR of 9% (as per the latest audited balance sheet); - Net NPAs below 5% (as per the latest audited balance sheet); - Availability of Core Banking Solution / centralised processing system at applicant’s end; and - Recommendation of the concerned regulatory / supervisory department. 2.2.3 The recommendations of the regulatory / supervisory department of the RBI will be obtained independently, and need not be furnished by the applicant entity at the time of submission of the application. 2.2.4 Continuation of banks / primary dealers / authorised non-bank"
+            }
+          ]
+        },
+        {
+          "kind": "scope_unclear",
+          "reason": "The answer states that the directions require attaining a minimum net-worth of ₹25 crore by the end of the third financial year. While S1.1 supports this, S3.1 from the PPIs document (S2) describes a similar timeline but with a target of ₹15 crore for non-bank entities in that specific context. The answer does not clarify whether the ₹25 crore figure in the 2025 PA directions is an increase over previous standards or if it applies universally to all non-bank entities regardless of their prior authorization status, leaving the scope of applicability unclear when compared to historical data in S3.",
+          "evidence_ids": [
+            "S1.1",
+            "S3.1"
+          ],
+          "quotes": [
+            {
+              "citation": "S1",
+              "quote": "## 6. Capital Requirements a. An entity seeking authorisation to commence or carry on PA business shall have a minimum net-worth of ₹15 crore at the time of tendering application for authorisation; and shall attain a minimum net-worth of ₹25 crore by the end of third financial year of grant of authorisation."
+            },
+            {
+              "citation": "S3",
+              "quote": "the latest audited balance sheet at the time of submitting the application. They shall submit a certificate in the enclosed format ([Annex-2](https://rbidocs.rbi.org.in/rdocs/content/pdfs/82MD27082021ANN_2.pdf)) from their Chartered Accountants (CA) to evidence compliance with the applicable net-worth requirement while submitting the application for authorisation. The application shall be processed by RBI based on this net-worth which shall be maintained at all times. Thereafter, by the end of the third financial year from the date of receiving final authorisation, they shall achieve a minimum positive net-worth of Rs.15 crore which shall be maintained at all times. Illustratively, if the entity is issued final authorisation on March 1, 2021, then it shall achieve a minimum positive net-worth of Rs.15 crore for the financial position as on March 31, 2023. Similarly, if the entity is issued final authorisation on May 1, 2021, then it shall achieve a minimum positive net-worth of Rs.15 crore for the financial position as on March 31, 2024. 4.6 Non-bank PPI issuer (authorised till October 11, 2017) shall comply with the minimum positive net-worth requirement of Rs.15 crore for the financial position as on September 30, 2021 (provisional balance sheet). This shall be reported to RBI, along with CA certificate in the enclosed format ([Annex-2](https://rbidocs.rbi.org.in/rdocs/content/pdfs/82MD27082021ANN_2.pdf)) and provisional balance sheet, by October 31, 2021 failing which they may not be permitted to carry"
+            }
+          ]
+        }
+      ],
+      "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+    },
+    "elapsed_ms": 14937,
+    "timing": {
+      "total_seconds": 14.937,
+      "budget_seconds": 120.0,
+      "stages": [
+        {
+          "stage": "retrieval",
+          "seconds": 0.031
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.015
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 1.922
+        },
+        {
+          "stage": "generation",
+          "seconds": 5.047
+        },
+        {
+          "stage": "claim_support",
+          "seconds": 1.453
+        },
+        {
+          "stage": "coverage",
+          "seconds": 6.453
+        }
+      ],
+      "model_calls": [
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 48,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.015
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.016
+        },
+        {
+          "stage": "generation",
+          "status": "completed",
+          "timeout_seconds": 60.0,
+          "prompt_tokens": 8976,
+          "output_tokens": 145,
+          "load_seconds": 0.003,
+          "prompt_seconds": 2.883,
+          "decode_seconds": 1.995,
+          "done_reason": "stop",
+          "seconds": 5.047
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 600,
+          "output_tokens": 25,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.238,
+          "decode_seconds": 0.322,
+          "done_reason": "stop",
+          "seconds": 0.734
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 584,
+          "output_tokens": 31,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.226,
+          "decode_seconds": 0.423,
+          "done_reason": "stop",
+          "seconds": 0.719
+        },
+        {
+          "stage": "coverage",
+          "status": "completed",
+          "timeout_seconds": 15.0,
+          "prompt_tokens": 6554,
+          "output_tokens": 322,
+          "load_seconds": 0.002,
+          "prompt_seconds": 2.099,
+          "decode_seconds": 4.258,
+          "done_reason": "stop",
+          "seconds": 6.453
+        }
+      ]
+    }
+  },
+  "seconds": 14.937,
+  "citation_ids_resolve": true,
+  "answer_characters": 366
+}

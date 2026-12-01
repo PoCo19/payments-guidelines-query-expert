@@ -1,0 +1,125 @@
+{
+  "settings": {
+    "id": 1,
+    "enabled": 1,
+    "interval_hours": 12
+  },
+  "last_run": {
+    "id": "a65cdf63218d4fcfa5eb50e744de86f9",
+    "started": 1795965682.0010188,
+    "status": "failed",
+    "finished": "2026-11-29T15:21:40.648697+00:00"
+  },
+  "next_check_epoch": 1796008882.0010188,
+  "sources": [
+    {
+      "product": "upi",
+      "label": "UPI",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:23.776465+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "rupay",
+      "label": "RuPay",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:25.215234+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "aeps",
+      "label": "AePS",
+      "url": "https://www.npci.org.in/circulars/aeps",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:26.747134+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "bhim-aadhaar",
+      "label": "BHIM Aadhaar",
+      "url": "https://www.npci.org.in/circulars/bhim-aadhaar",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:28.294458+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "cts",
+      "label": "CTS",
+      "url": "https://www.npci.org.in/circulars/cts",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:29.947692+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "e-kyc-setu-system",
+      "label": "e-KYC Setu",
+      "url": "https://www.npci.org.in/circulars/e-kyc-setu-system",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:31.581741+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "e-rupi",
+      "label": "e-RUPI",
+      "url": "https://www.npci.org.in/circulars/e-rupi",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:33.147267+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "imps",
+      "label": "IMPS",
+      "url": "https://www.npci.org.in/circulars/imps",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:34.644771+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "nach",
+      "label": "NACH",
+      "url": "https://www.npci.org.in/circulars/nach",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:36.125326+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "netc",
+      "label": "NETC",
+      "url": "https://www.npci.org.in/circulars/netc",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:37.566851+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "nfs",
+      "label": "NFS",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:39.121636+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    },
+    {
+      "product": "others",
+      "label": "Others",
+      "url": "https://www.npci.org.in/circulars/others",
+      "section_coverage": null,
+      "last_attempt": "2026-11-29T15:21:40.643696+00:00",
+      "last_success": null,
+      "error": "NPCI returned HTTP 503; the listing could not be verified."
+    }
+  ],
+  "schedule_note": "Scheduled while this app is running. Missed checks run after restart. Checks monitor listing metadata, not silent edits to PDF bytes at unchanged URLs."
+}

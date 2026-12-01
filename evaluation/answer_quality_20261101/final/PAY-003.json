@@ -1,0 +1,1915 @@
+{
+  "id": "PAY-003",
+  "kind": "query",
+  "group": "additional_real",
+  "request": {
+    "mode": "generate",
+    "method": "hybrid",
+    "rerank": true,
+    "answer_style": "auto",
+    "query": "Who is covered by the RBI Bharat Bill Payment System Directions 2024?"
+  },
+  "result": {
+    "answer_blocks": [
+      {
+        "type": "paragraph",
+        "claims": [
+          {
+            "text": "The Reserve Bank of India (Bharat Bill Payment System) Directions, 2024 apply to NPCI Bharat Bill Pay Limited (NBBL), a wholly owned subsidiary of the National Payments Corporation of India, and all Bharat Bill Payment Operating Units (BBPOUs).",
+            "sources": [
+              "S1",
+              "S2",
+              "S3",
+              "S9",
+              "S10",
+              "S11",
+              "S12",
+              "S13"
+            ],
+            "draft_index": 1,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "Bharat Bill Payment Operating Units (BBPOUs) include Scheduled Commercial Banks, Regional Rural Banks (RRBs), Urban Cooperative Banks, State Cooperative Banks, District Central Cooperative Banks, non-bank Payment Aggregators (PAs), and other existing entities authorised as BBPOUs.",
+            "sources": [
+              "S5"
+            ],
+            "draft_index": 2,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "Banks and non-bank PAs intending to operate as BBPOUs do not require a separate authorisation but must intimate the Department of Payments and Settlement Systems (DPSS) at RBI's Central Office before commencing operations.",
+            "sources": [
+              "S5"
+            ],
+            "draft_index": 3,
+            "support_status": "automated_supported"
+          }
+        ]
+      }
+    ],
+    "answer_style": "auto",
+    "formatting_source": "model_layout",
+    "flagged_claims": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S1",
+            "quote": "## Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024 The current regulations covering Bharat Bill Payment System (BBPS) ([RBI Circular DPSS.CO.PD.No.940/02.27.020/2014-15 dated November 28, 2014](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=9368&Mode=0)) provide for a tiered structure with (a) NPCI Bharat Bill Pay Ltd (NBBL) as a Central Unit (BBPCU) (b) Bharat Bill Payment Operating Units (BBPOUs) and (c) Agent network/s of the BBPOUs."
+          },
+          {
+            "citation": "S2",
+            "quote": "## 1. Short Title and Commencement - These Directions shall be called the Reserve Bank of India (Bharat Bill Payment System) Directions, 2024. - These Directions shall be applicable from April 01, 2024."
+          },
+          {
+            "citation": "S3",
+            "quote": "## 2. Applicability The provisions of these Directions shall apply to: - NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and - All Bharat Bill Payment Operating Units (BBPOUs)."
+          },
+          {
+            "citation": "S9",
+            "quote": "# Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024 RBI/DPSS/2023-24/111 CO.DPSS.POLC.No.S1114/02-27-020/2023-2024 February 29, 2024 The Chairman / Managing Director / Chief Executive All Scheduled Commercial Banks including RRBs / Urban Cooperative Banks / State Cooperative Banks / District Central Cooperative Banks / NPCI Bharat BillPay Limited / Non-bank Payment System Participants Dear Sir / Madam,"
+          },
+          {
+            "citation": "S10",
+            "quote": "## 3. Authorisation requirement - NBBL is the entity authorised as the Payment System Provider for Bharat Bill Payment System (BBPS). - Any entity, other than a biller, operating a system for payment of bills outside the scope of BBPS is a ‘payment system’ under Section 2(1)(i) of PSS Act 2007 and will require authorisation as per Chapter III of the Act to undertake the activity."
+          },
+          {
+            "citation": "S11",
+            "quote": "3. These Directions seek to streamline the process of bill payments, enable greater participation, and enhance customer protection among other changes."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 1,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S5",
+            "quote": "b. Bharat Bill Payment Operating Units (BBPOUs): Banks (All Scheduled Commercial Banks including RRBs / Urban Cooperative Banks / State Cooperative Banks / District Central Cooperative Banks), non-bank Payment Aggregators (PAs) [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616#FN1)] and other existing entities authorised as BBPOUs can participate in BBPS as Operating Units. Banks and non-bank PAs, intending to operate as BBPOUs, will not require a separate authorisation. They shall intimate DPSS, RBI, Central Office before commencing operations."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 2,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S5",
+            "quote": "b. Bharat Bill Payment Operating Units (BBPOUs): Banks (All Scheduled Commercial Banks including RRBs / Urban Cooperative Banks / State Cooperative Banks / District Central Cooperative Banks), non-bank Payment Aggregators (PAs) [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616#FN1)] and other existing entities authorised as BBPOUs can participate in BBPS as Operating Units. Banks and non-bank PAs, intending to operate as BBPOUs, will not require a separate authorisation. They shall intimate DPSS, RBI, Central Office before commencing operations."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      }
+    ],
+    "mode": "generate",
+    "retrieval_trace": {
+      "route": "clause",
+      "scope": "related",
+      "seed_chunk_ids": [
+        "rbi:bbps:2024-02-29:p1:v3c2",
+        "rbi:bbps:2024-02-29:p1:v3c8",
+        "rbi:bbps:2024-02-29:p1:v3c9",
+        "rbi:bbps:2024-02-29:p1:v3c3",
+        "rbi:bbps:2024-02-29:p1:v3c22",
+        "npci-source-5687f7593b33da73703dbd00:p1:v3c1",
+        "rbi:authentication:2025-09-25:p1:v3c3",
+        "rbi:authorisation:2026-06-15:p1:v3c1"
+      ],
+      "included_chunk_ids": [
+        "rbi:bbps:2024-02-29:p1:v3c2",
+        "rbi:bbps:2024-02-29:p1:v3c8",
+        "rbi:bbps:2024-02-29:p1:v3c9",
+        "rbi:bbps:2024-02-29:p1:v3c3",
+        "rbi:bbps:2024-02-29:p1:v3c22",
+        "npci-source-5687f7593b33da73703dbd00:p1:v3c1",
+        "rbi:authentication:2025-09-25:p1:v3c3",
+        "rbi:authorisation:2026-06-15:p1:v3c1",
+        "rbi:bbps:2024-02-29:p1:v3c1",
+        "rbi:bbps:2024-02-29:p1:v3c10",
+        "rbi:bbps:2024-02-29:p1:v3c4",
+        "rbi:bbps:2024-02-29:p1:v3c23",
+        "rbi:bbps:2024-02-29:p1:v3c21",
+        "npci-source-5687f7593b33da73703dbd00:p1:v3c2",
+        "npci-source-8bcf8ea31a8e709933b2ff43:p1:v3c1"
+      ],
+      "evidence_characters": 14847,
+      "character_budget": 18000,
+      "max_reference_hops": 1,
+      "notes": [
+        "Official RBI HTML converted to Markdown. One logical page; physical PDF pagination is unavailable. The linked PDF did not return a PDF during acquisition.",
+        "The official HTML body, including its embedded annex/repeal tables and footnotes, is retained. Separate linked documents and downloadable forms are not included; follow their original source links.",
+        "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+        "Research entity was not specified. Source-specific applicability must remain explicit in the answer."
+      ],
+      "document_coverage": {},
+      "requested_circulars": [],
+      "reranker": {
+        "enabled": true,
+        "model": "Xenova/ms-marco-MiniLM-L-6-v2@a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+        "candidate_count": 64,
+        "elapsed_ms": 1191
+      },
+      "candidate_stages": {
+        "before_rerank": [
+          "rbi:bbps:2024-02-29:p1:v3c8",
+          "rbi:bbps:2024-02-29:p1:v3c9",
+          "rbi:bbps:2024-02-29:p1:v3c3",
+          "rbi:bbps:2024-02-29:p1:v3c1",
+          "rbi:bbps:2024-02-29:p1:v3c2",
+          "rbi:bbps:2024-02-29:p1:v3c4",
+          "rbi:bbps:2024-02-29:p1:v3c6",
+          "rbi:bbps:2024-02-29:p1:v3c7",
+          "rbi:bbps:2024-02-29:p1:v3c11",
+          "rbi:bbps:2024-02-29:p1:v3c12",
+          "rbi:bbps:2024-02-29:p1:v3c23",
+          "rbi:bbps:2024-02-29:p1:v3c16",
+          "rbi:bbps:2024-02-29:p1:v3c30",
+          "rbi:bbps:2024-02-29:p1:v3c15",
+          "rbi:bbps:2024-02-29:p1:v3c28",
+          "rbi:bbps:2024-02-29:p1:v3c5",
+          "rbi:bbps:2024-02-29:p1:v3c10",
+          "rbi:bbps:2024-02-29:p1:v3c17",
+          "rbi:bbps:2024-02-29:p1:v3c21",
+          "npci-source-5687f7593b33da73703dbd00:p1:v3c1",
+          "rbi:bbps:2024-02-29:p1:v3c22",
+          "rbi:bbps:2024-02-29:p1:v3c18",
+          "rbi:bbps:2024-02-29:p1:v3c20",
+          "npci-source-5687f7593b33da73703dbd00:p2:v3c1",
+          "rbi:bbps:2024-02-29:p1:v3c24",
+          "rbi:bbps:2024-02-29:p1:v3c13",
+          "npci-source-5687f7593b33da73703dbd00:p3:v3c1",
+          "rbi:bbps:2024-02-29:p1:v3c19",
+          "rbi:bbps:2024-02-29:p1:v3c25",
+          "npci-source-5687f7593b33da73703dbd00:p4:v3c1",
+          "rbi:bbps:2024-02-29:p1:v3c14",
+          "rbi:bbps:2024-02-29:p1:v3c29",
+          "rbi:access-criteria:2021-07-28:p1:v3c8",
+          "npci-source-5687f7593b33da73703dbd00:p4:v3c4",
+          "rbi:ppi:2026-09-30:p1:v3c5",
+          "rbi:access-criteria:2021-07-28:p1:v3c7",
+          "rbi:authentication:2025-09-25:p1:v3c6",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c2",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c7",
+          "rbi:authentication:2025-09-25:p1:v3c3",
+          "npci-source-5687f7593b33da73703dbd00:p3:v3c6",
+          "npci-source-5687f7593b33da73703dbd00:p5:v3c2",
+          "rbi:ppi:2026-09-30:p1:v3c92",
+          "rbi:authorisation:2026-06-15:p1:v3c1",
+          "rbi:ppi:2026-09-30:p1:v3c6",
+          "rbi:authentication:2025-09-25:p1:v3c1",
+          "rbi:authentication:2025-09-25:p1:v3c17",
+          "npci-source-5687f7593b33da73703dbd00:p4:v3c5",
+          "npci-source-6295474bc50f1e3a8b2e532d:p3:v3c1",
+          "npci-source-5687f7593b33da73703dbd00:p2:v3c2",
+          "rbi:bbps:2024-02-29:p1:v3c26",
+          "npci-source-5687f7593b33da73703dbd00:p4:v3c3",
+          "rbi:bbps:2024-02-29:p1:v3c27",
+          "npci-source-5687f7593b33da73703dbd00:p2:v3c3",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c1",
+          "rbi:authorisation:2026-06-15:p1:v3c13",
+          "rbi:access-criteria:2021-07-28:p1:v3c5",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c47",
+          "rbi:authorisation:2026-06-15:p1:v3c38",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c46",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c50",
+          "npci-source-5687f7593b33da73703dbd00:p6:v3c1",
+          "rbi:ppi:2026-09-30:p1:v3c7",
+          "rbi:e-mandates:2026-04-21:p1:v3c2"
+        ],
+        "after_rerank": [
+          "rbi:bbps:2024-02-29:p1:v3c2",
+          "rbi:bbps:2024-02-29:p1:v3c22",
+          "rbi:bbps:2024-02-29:p1:v3c9",
+          "rbi:bbps:2024-02-29:p1:v3c3",
+          "rbi:bbps:2024-02-29:p1:v3c1",
+          "rbi:bbps:2024-02-29:p1:v3c4",
+          "rbi:bbps:2024-02-29:p1:v3c8",
+          "rbi:bbps:2024-02-29:p1:v3c5",
+          "rbi:bbps:2024-02-29:p1:v3c7",
+          "rbi:bbps:2024-02-29:p1:v3c17",
+          "rbi:bbps:2024-02-29:p1:v3c21",
+          "rbi:bbps:2024-02-29:p1:v3c25",
+          "rbi:bbps:2024-02-29:p1:v3c24",
+          "rbi:bbps:2024-02-29:p1:v3c10",
+          "rbi:bbps:2024-02-29:p1:v3c16",
+          "rbi:bbps:2024-02-29:p1:v3c13",
+          "rbi:bbps:2024-02-29:p1:v3c28",
+          "rbi:bbps:2024-02-29:p1:v3c12",
+          "rbi:bbps:2024-02-29:p1:v3c29",
+          "rbi:bbps:2024-02-29:p1:v3c18",
+          "rbi:bbps:2024-02-29:p1:v3c6",
+          "rbi:bbps:2024-02-29:p1:v3c15",
+          "rbi:bbps:2024-02-29:p1:v3c19",
+          "rbi:bbps:2024-02-29:p1:v3c11",
+          "rbi:bbps:2024-02-29:p1:v3c23",
+          "rbi:bbps:2024-02-29:p1:v3c30",
+          "rbi:bbps:2024-02-29:p1:v3c20",
+          "rbi:bbps:2024-02-29:p1:v3c26",
+          "rbi:bbps:2024-02-29:p1:v3c14",
+          "rbi:bbps:2024-02-29:p1:v3c27",
+          "npci-source-5687f7593b33da73703dbd00:p1:v3c1",
+          "rbi:authentication:2025-09-25:p1:v3c6",
+          "rbi:authentication:2025-09-25:p1:v3c3",
+          "rbi:authentication:2025-09-25:p1:v3c17",
+          "rbi:authentication:2025-09-25:p1:v3c1",
+          "rbi:ppi:2026-09-30:p1:v3c5",
+          "rbi:authorisation:2026-06-15:p1:v3c38",
+          "npci-source-5687f7593b33da73703dbd00:p2:v3c1",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c47",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c50",
+          "rbi:ppi:2026-09-30:p1:v3c6",
+          "rbi:authorisation:2026-06-15:p1:v3c1",
+          "rbi:access-criteria:2021-07-28:p1:v3c7",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c1",
+          "rbi:ppi:2026-09-30:p1:v3c92",
+          "rbi:e-mandates:2026-04-21:p1:v3c2",
+          "rbi:ppi:2026-09-30:p1:v3c7",
+          "npci-source-6295474bc50f1e3a8b2e532d:p3:v3c1",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c2",
+          "npci-source-5687f7593b33da73703dbd00:p6:v3c1",
+          "npci-source-5687f7593b33da73703dbd00:p3:v3c6",
+          "rbi:access-criteria:2021-07-28:p1:v3c8",
+          "npci-source-5687f7593b33da73703dbd00:p2:v3c3",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c46",
+          "npci-source-5687f7593b33da73703dbd00:p4:v3c1",
+          "rbi:access-criteria:2021-07-28:p1:v3c5",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c7",
+          "npci-source-5687f7593b33da73703dbd00:p3:v3c1",
+          "npci-source-5687f7593b33da73703dbd00:p4:v3c5",
+          "rbi:authorisation:2026-06-15:p1:v3c13",
+          "npci-source-5687f7593b33da73703dbd00:p5:v3c2",
+          "npci-source-5687f7593b33da73703dbd00:p4:v3c4",
+          "npci-source-5687f7593b33da73703dbd00:p4:v3c3",
+          "npci-source-5687f7593b33da73703dbd00:p2:v3c2"
+        ],
+        "protected_seed_ids": [
+          "rbi:bbps:2024-02-29:p1:v3c2",
+          "rbi:bbps:2024-02-29:p1:v3c8",
+          "rbi:bbps:2024-02-29:p1:v3c9",
+          "rbi:bbps:2024-02-29:p1:v3c3"
+        ],
+        "topic_query": "Who is covered by the RBI Bharat Bill Payment System Directions 2024?",
+        "table_focus_ids": [],
+        "phase_focus_ids": [],
+        "overview_change_ids": [],
+        "phase_companion_ids": []
+      },
+      "retrieval_seed_policy": "balanced",
+      "research_policy": "publisher_neutral_v2",
+      "followup_query": null,
+      "query_plan": {
+        "query": "Who is covered by the RBI Bharat Bill Payment System Directions 2024?",
+        "entity": "",
+        "entity_basis": "unspecified",
+        "requested_aspects": [
+          "requirements"
+        ],
+        "product_filter": null,
+        "issue_date_cutoff": null,
+        "selected_document_ids": [],
+        "focus_terms": [
+          "2024",
+          "bharat",
+          "bill",
+          "by",
+          "covered",
+          "directions",
+          "payment",
+          "rbi",
+          "system"
+        ],
+        "note": "Entity is research context, not an automatic legal-applicability decision. Unknown metadata stays eligible."
+      },
+      "evidence_map": [
+        {
+          "citation": "S1",
+          "document_id": "rbi:bbps:2024-02-29",
+          "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "aspects": [],
+          "applicability": {
+            "entities": [
+              "NBBL",
+              "BBPOUs"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2024-02-29",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S2",
+          "document_id": "rbi:bbps:2024-02-29",
+          "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "1. Short Title and Commencement",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "timing"
+          ],
+          "applicability": {
+            "entities": [
+              "NBBL",
+              "BBPOUs"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2024-02-29",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S3",
+          "document_id": "rbi:bbps:2024-02-29",
+          "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "2. Applicability",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits"
+          ],
+          "applicability": {
+            "entities": [
+              "NBBL",
+              "BBPOUs"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2024-02-29",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S4",
+          "document_id": "rbi:bbps:2024-02-29",
+          "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "aspects": [
+            "changes"
+          ],
+          "applicability": {
+            "entities": [
+              "NBBL",
+              "BBPOUs"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2024-02-29",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S5",
+          "document_id": "rbi:bbps:2024-02-29",
+          "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "5. Participants in BBPS",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "timing"
+          ],
+          "applicability": {
+            "entities": [
+              "NBBL",
+              "BBPOUs"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2024-02-29",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S6",
+          "document_id": "npci-source-5687f7593b33da73703dbd00",
+          "title": "RuPay I OC006 I FY 23-24 I RuPay Credit Card Bill Payment Through BBPS",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "applicability",
+            "exceptions",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S7",
+          "document_id": "rbi:authentication:2025-09-25",
+          "title": "Reserve Bank of India (Authentication mechanisms for digital payment transactions) Directions, 2025",
+          "source_group": "rbi",
+          "document_type": "Directions",
+          "page": 1,
+          "section": "1. Introduction",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {
+            "entities": [
+              "payment system providers",
+              "payment system participants"
+            ],
+            "page": 1,
+            "quote": "- These directions shall be applicable to all Payment System Providers and Payment System Participants (banks and non-banks).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2025-09-25",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S8",
+          "document_id": "rbi:authorisation:2026-06-15",
+          "title": "Master Directions on Authorisation to operate a Payment System",
+          "source_group": "rbi",
+          "document_type": "Master Directions",
+          "page": 1,
+          "section": "Master Directions on Authorisation to operate a Payment System",
+          "aspects": [],
+          "applicability": {
+            "entities": [
+              "payment system applicants",
+              "payment system operators"
+            ],
+            "page": 1,
+            "quote": "3.1 As provided in the PSS Act no person can operate a payment system without an Authorisation issued by RBI in accordance with PSS Act. As such, these Directions apply to:\n\n(i) An entity applying for authorisation to operate a payment system under the PSS Act.\n\n(ii) An entity authorised to operate a payment system under the PSS Act.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2026-06-15",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S9",
+          "document_id": "rbi:bbps:2024-02-29",
+          "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "aspects": [
+            "applicability",
+            "limits"
+          ],
+          "applicability": {
+            "entities": [
+              "NBBL",
+              "BBPOUs"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2024-02-29",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S10",
+          "document_id": "rbi:bbps:2024-02-29",
+          "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "3. Authorisation requirement",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {
+            "entities": [
+              "NBBL",
+              "BBPOUs"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2024-02-29",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S11",
+          "document_id": "rbi:bbps:2024-02-29",
+          "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "aspects": [],
+          "applicability": {
+            "entities": [
+              "NBBL",
+              "BBPOUs"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2024-02-29",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S12",
+          "document_id": "rbi:bbps:2024-02-29",
+          "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "6. Roles and Responsibilities",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {
+            "entities": [
+              "NBBL",
+              "BBPOUs"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2024-02-29",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S13",
+          "document_id": "rbi:bbps:2024-02-29",
+          "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+          "source_group": "rbi",
+          "document_type": "Master Direction",
+          "page": 1,
+          "section": "5. Participants in BBPS",
+          "aspects": [
+            "applicability"
+          ],
+          "applicability": {
+            "entities": [
+              "NBBL",
+              "BBPOUs"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2024-02-29",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S14",
+          "document_id": "npci-source-5687f7593b33da73703dbd00",
+          "title": "RuPay I OC006 I FY 23-24 I RuPay Credit Card Bill Payment Through BBPS",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S15",
+          "document_id": "npci-source-8bcf8ea31a8e709933b2ff43",
+          "title": "BAP | OC 002 | FY 24-25 | Reference Guidelines for Members on Merchant Acquisition for BHIM Aadhaar Pay",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "same_feature"
+        }
+      ],
+      "aspect_coverage": [
+        {
+          "aspect": "requirements",
+          "label": "Requirements",
+          "citations": [
+            "S2",
+            "S3",
+            "S5",
+            "S7",
+            "S10",
+            "S12",
+            "S15"
+          ],
+          "status": "passages_found"
+        }
+      ],
+      "coverage_basis": "Heuristic passage labels; finding a passage does not prove completeness or legal applicability.",
+      "graph_context": {
+        "status": "not_applicable",
+        "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+        "topics": [],
+        "max_hops": 2,
+        "max_graph_chunks": 12,
+        "relationships": [],
+        "expected_anchor_ids": [],
+        "source_gaps": [],
+        "cautions": [],
+        "review_status": "proposed_ai_assisted",
+        "limitation": "Proposed links guide source retrieval only. No automatic supersession or current-applicability decision."
+      }
+    },
+    "sources": [
+      {
+        "id": "rbi:bbps:2024-02-29:p1:v3c2",
+        "document_id": "rbi:bbps:2024-02-29",
+        "page": 1,
+        "text": "## Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024 The current regulations covering Bharat Bill Payment System (BBPS) ([RBI Circular DPSS.CO.PD.No.940/02.27.020/2014-15 dated November 28, 2014](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=9368&Mode=0)) provide for a tiered structure with (a) NPCI Bharat Bill Pay Ltd (NBBL) as a Central Unit (BBPCU) (b) Bharat Bill Payment Operating Units (BBPOUs) and (c) Agent network/s of the BBPOUs.",
+        "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "circular_number": "RBI/DPSS/2023-24/111 ",
+        "series": "BBPS",
+        "issue_date": "2024-02-29",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BBPS"
+        ],
+        "reference_label": "RBI/DPSS/2023-24/111 ",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 60,
+        "end_word": 122,
+        "section_id": "rbi:bbps:2024-02-29:s2",
+        "section_heading": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:bbps:2024-02-29:p1:v3c1",
+        "next_chunk_id": "rbi:bbps:2024-02-29:p1:v3c3",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.0311,
+        "citation": "S1",
+        "rerank_score": 7.61551,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "NBBL",
+            "BBPOUs"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": []
+      },
+      {
+        "id": "rbi:bbps:2024-02-29:p1:v3c8",
+        "document_id": "rbi:bbps:2024-02-29",
+        "page": 1,
+        "text": "## 1. Short Title and Commencement - These Directions shall be called the Reserve Bank of India (Bharat Bill Payment System) Directions, 2024. - These Directions shall be applicable from April 01, 2024.",
+        "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "circular_number": "RBI/DPSS/2023-24/111 ",
+        "series": "BBPS",
+        "issue_date": "2024-02-29",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BBPS"
+        ],
+        "reference_label": "RBI/DPSS/2023-24/111 ",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 319,
+        "end_word": 352,
+        "section_id": "rbi:bbps:2024-02-29:s5",
+        "section_heading": "1. Short Title and Commencement",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:bbps:2024-02-29:p1:v3c7",
+        "next_chunk_id": "rbi:bbps:2024-02-29:p1:v3c9",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.032,
+        "citation": "S2",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "NBBL",
+            "BBPOUs"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "timing"
+        ]
+      },
+      {
+        "id": "rbi:bbps:2024-02-29:p1:v3c9",
+        "document_id": "rbi:bbps:2024-02-29",
+        "page": 1,
+        "text": "## 2. Applicability The provisions of these Directions shall apply to: - NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and - All Bharat Bill Payment Operating Units (BBPOUs).",
+        "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "circular_number": "RBI/DPSS/2023-24/111 ",
+        "series": "BBPS",
+        "issue_date": "2024-02-29",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BBPS"
+        ],
+        "reference_label": "RBI/DPSS/2023-24/111 ",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 352,
+        "end_word": 390,
+        "section_id": "rbi:bbps:2024-02-29:s6",
+        "section_heading": "2. Applicability",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:bbps:2024-02-29:p1:v3c8",
+        "next_chunk_id": "rbi:bbps:2024-02-29:p1:v3c10",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03178,
+        "citation": "S3",
+        "rerank_score": 6.7135,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "NBBL",
+            "BBPOUs"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits"
+        ]
+      },
+      {
+        "id": "rbi:bbps:2024-02-29:p1:v3c3",
+        "document_id": "rbi:bbps:2024-02-29",
+        "page": 1,
+        "text": "2. In view of significant developments in the payments landscape, a need was felt to review and update these regulations. Accordingly, as announced in [Statement on Developmental and Regulatory Policies dated June 08, 2023](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55815), it has been decided to put in place a revised regulatory framework - Bharat Bill Payment Systems Directions, 2024, as [annexed](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616#ANN1) hereto.",
+        "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "circular_number": "RBI/DPSS/2023-24/111 ",
+        "series": "BBPS",
+        "issue_date": "2024-02-29",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BBPS"
+        ],
+        "reference_label": "RBI/DPSS/2023-24/111 ",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 122,
+        "end_word": 178,
+        "section_id": "rbi:bbps:2024-02-29:s2",
+        "section_heading": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:bbps:2024-02-29:p1:v3c2",
+        "next_chunk_id": "rbi:bbps:2024-02-29:p1:v3c4",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03175,
+        "citation": "S4",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "NBBL",
+            "BBPOUs"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "changes"
+        ]
+      },
+      {
+        "id": "rbi:bbps:2024-02-29:p1:v3c22",
+        "document_id": "rbi:bbps:2024-02-29",
+        "page": 1,
+        "text": "b. Bharat Bill Payment Operating Units (BBPOUs): Banks (All Scheduled Commercial Banks including RRBs / Urban Cooperative Banks / State Cooperative Banks / District Central Cooperative Banks), non-bank Payment Aggregators (PAs) [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616#FN1)] and other existing entities authorised as BBPOUs can participate in BBPS as Operating Units. Banks and non-bank PAs, intending to operate as BBPOUs, will not require a separate authorisation. They shall intimate DPSS, RBI, Central Office before commencing operations.",
+        "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "circular_number": "RBI/DPSS/2023-24/111 ",
+        "series": "BBPS",
+        "issue_date": "2024-02-29",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BBPS"
+        ],
+        "reference_label": "RBI/DPSS/2023-24/111 ",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 864,
+        "end_word": 935,
+        "section_id": "rbi:bbps:2024-02-29:s9",
+        "section_heading": "5. Participants in BBPS",
+        "clause_label": "b.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:bbps:2024-02-29:p1:v3c21",
+        "next_chunk_id": "rbi:bbps:2024-02-29:p1:v3c23",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02442,
+        "citation": "S5",
+        "rerank_score": 6.73686,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "NBBL",
+            "BBPOUs"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "timing"
+        ]
+      },
+      {
+        "id": "npci-source-5687f7593b33da73703dbd00:p1:v3c1",
+        "document_id": "npci-source-5687f7593b33da73703dbd00",
+        "page": 1,
+        "text": "NPCL NATIONALPAYMENTSCORPORATIONOFINDIA NPCl/2023-24/RuPay/006 26th May 2023 To, All RuPay Members -- Credit Card Issuers Dear Sir/Madam, Subject: RuPay Credit Card Bill Payment via Bharat Bill Payment System (BBPS) With reference to the RBI guidelines on Bharat Bill Payment System (BBPS) vide circular no. DPSS.CO.PD.No.605/02.27.020/2019-20 on 16th September 2019, it was approved to expand the scope and coverage of BBPs to include all categories of billers who raise recurring bills (except prepaid recharges) as eligible participants, since then the category list is further expanded in RBl Monetary and credit information review dated 31st December 2022. Bharat Bill Payment System (BBPS) is an interoperable platform operated by NPCl Bharat Bill Pay Ltd. (NBBL). It provides a secure and accessible platform for customers to make their bill payments conveniently. Recognizing the significance of credit card bill payment for credit card users, it is imperative to establish a standard platform that ensures secure, interoperable, and accessible bill payment functionality. In line with this objective, NBBL has released the necessary guidelines (BBPS). These guidelines are outlined in the operating circular NPCI/2022-23/BBPS/007, subject \"Bharat Bill Payment System - Standardization of Retail Credit Card Category,\" dated 5th December 2022 (Annexure A). It is important for credit card issuers, to provide this feature to their RuPay credit card customers for a rich and seamless experience. Hence, member banks",
+        "title": "RuPay I OC006 I FY 23-24 I RuPay Credit Card Bill Payment Through BBPS",
+        "circular_number": "006I",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_006_I_FY_23_24_I_Ru_Pay_Credit_Card_Bill_Payment_Through_BBPS_4446aa79bd.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference 006I",
+        "fiscal_year": "2023-24",
+        "source_coverage": {
+          "total_pages": 7,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 0,
+        "end_word": 220,
+        "section_id": "npci-source-5687f7593b33da73703dbd00:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "npci-source-5687f7593b33da73703dbd00:p1:v3c2",
+        "feature_ids": [
+          "credit_on_upi",
+          "rupay_cards"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02469,
+        "citation": "S6",
+        "rerank_score": 3.17581,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "applicability",
+          "exceptions",
+          "changes"
+        ]
+      },
+      {
+        "id": "rbi:authentication:2025-09-25:p1:v3c3",
+        "document_id": "rbi:authentication:2025-09-25",
+        "page": 1,
+        "text": "## 1. Introduction All digital payment transactions in India are required to meet the norm of two factors of authentication. While no specific factor was mandated for authentication, the digital payments ecosystem has primarily adopted SMS-based One Time Password (OTP) as the additional factor. As announced in [Statement on Developmental and Regulatory Policies dated February 08, 2024](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=57276), in order to enable the payments ecosystem to leverage the technological advancements for implementing alternative authentication mechanisms, it has been decided to publish Reserve Bank of India (Authentication mechanisms for digital payment transactions) Directions, 2025 (hereinafter referred to as “Directions”). The directions provide the broad principles which shall be complied with by all the participants in the payment chain, while using a form of authentication. While these directions are applicable only to domestic transactions, in order to provide a similar level of safety for online international transactions undertaken using cards issued in India, the directions also incorporate necessary instructions for specific cross-border card transactions, in line with the [Statement on Developmental and Regulatory Policies****dated February 07, 2025](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=59693). These directions are issued under Section 18 read with Section 10(2) of the Payment and Settlement Systems (PSS) Act, 2007 (Act 51 of 2007).",
+        "title": "Reserve Bank of India (Authentication mechanisms for digital payment transactions) Directions, 2025",
+        "circular_number": "RBI/2025-26/79",
+        "series": "Authentication",
+        "issue_date": "2025-09-25",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12898",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "Authentication",
+          "Digital Payments"
+        ],
+        "reference_label": "RBI/2025-26/79",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 75,
+        "end_word": 273,
+        "section_id": "rbi:authentication:2025-09-25:s3",
+        "section_heading": "1. Introduction",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:authentication:2025-09-25:p1:v3c2",
+        "next_chunk_id": "rbi:authentication:2025-09-25:p1:v3c4",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.01713,
+        "citation": "S7",
+        "rerank_score": 2.20584,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "payment system providers",
+            "payment system participants"
+          ],
+          "page": 1,
+          "quote": "- These directions shall be applicable to all Payment System Providers and Payment System Participants (banks and non-banks).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      },
+      {
+        "id": "rbi:authorisation:2026-06-15:p1:v3c1",
+        "document_id": "rbi:authorisation:2026-06-15",
+        "page": 1,
+        "text": "# Master Directions on Authorisation to operate a Payment System RBI/DPSS/2026-27/401 DPSS.CO.AUTH.No.S-239/02-27-004/2026-27 June 15, 2026",
+        "title": "Master Directions on Authorisation to operate a Payment System",
+        "circular_number": "RBI/DPSS/2026-27/401",
+        "series": "Payment System Authorisation",
+        "issue_date": "2026-06-15",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13502",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "Payment System Authorisation"
+        ],
+        "reference_label": "RBI/DPSS/2026-27/401",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 0,
+        "end_word": 15,
+        "section_id": "rbi:authorisation:2026-06-15:s1",
+        "section_heading": "Master Directions on Authorisation to operate a Payment System",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "rbi:authorisation:2026-06-15:p1:v3c2",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.01619,
+        "citation": "S8",
+        "rerank_score": 0.31295,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "payment system applicants",
+            "payment system operators"
+          ],
+          "page": 1,
+          "quote": "3.1 As provided in the PSS Act no person can operate a payment system without an Authorisation issued by RBI in accordance with PSS Act. As such, these Directions apply to:\n\n(i) An entity applying for authorisation to operate a payment system under the PSS Act.\n\n(ii) An entity authorised to operate a payment system under the PSS Act.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": []
+      },
+      {
+        "id": "rbi:bbps:2024-02-29:p1:v3c1",
+        "document_id": "rbi:bbps:2024-02-29",
+        "page": 1,
+        "text": "# Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024 RBI/DPSS/2023-24/111 CO.DPSS.POLC.No.S1114/02-27-020/2023-2024 February 29, 2024 The Chairman / Managing Director / Chief Executive All Scheduled Commercial Banks including RRBs / Urban Cooperative Banks / State Cooperative Banks / District Central Cooperative Banks / NPCI Bharat BillPay Limited / Non-bank Payment System Participants Dear Sir / Madam,",
+        "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "circular_number": "RBI/DPSS/2023-24/111 ",
+        "series": "BBPS",
+        "issue_date": "2024-02-29",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BBPS"
+        ],
+        "reference_label": "RBI/DPSS/2023-24/111 ",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 0,
+        "end_word": 60,
+        "section_id": "rbi:bbps:2024-02-29:s1",
+        "section_heading": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "rbi:bbps:2024-02-29:p1:v3c2",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S9",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "rbi:bbps:2024-02-29",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "NBBL",
+            "BBPOUs"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "applicability",
+          "limits"
+        ]
+      },
+      {
+        "id": "rbi:bbps:2024-02-29:p1:v3c10",
+        "document_id": "rbi:bbps:2024-02-29",
+        "page": 1,
+        "text": "## 3. Authorisation requirement - NBBL is the entity authorised as the Payment System Provider for Bharat Bill Payment System (BBPS). - Any entity, other than a biller, operating a system for payment of bills outside the scope of BBPS is a ‘payment system’ under Section 2(1)(i) of PSS Act 2007 and will require authorisation as per Chapter III of the Act to undertake the activity.",
+        "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "circular_number": "RBI/DPSS/2023-24/111 ",
+        "series": "BBPS",
+        "issue_date": "2024-02-29",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BBPS"
+        ],
+        "reference_label": "RBI/DPSS/2023-24/111 ",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 390,
+        "end_word": 456,
+        "section_id": "rbi:bbps:2024-02-29:s7",
+        "section_heading": "3. Authorisation requirement",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:bbps:2024-02-29:p1:v3c9",
+        "next_chunk_id": "rbi:bbps:2024-02-29:p1:v3c11",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S10",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "rbi:bbps:2024-02-29",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "NBBL",
+            "BBPOUs"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      },
+      {
+        "id": "rbi:bbps:2024-02-29:p1:v3c4",
+        "document_id": "rbi:bbps:2024-02-29",
+        "page": 1,
+        "text": "3. These Directions seek to streamline the process of bill payments, enable greater participation, and enhance customer protection among other changes.",
+        "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "circular_number": "RBI/DPSS/2023-24/111 ",
+        "series": "BBPS",
+        "issue_date": "2024-02-29",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BBPS"
+        ],
+        "reference_label": "RBI/DPSS/2023-24/111 ",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 178,
+        "end_word": 199,
+        "section_id": "rbi:bbps:2024-02-29:s2",
+        "section_heading": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "clause_label": "3.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:bbps:2024-02-29:p1:v3c3",
+        "next_chunk_id": "rbi:bbps:2024-02-29:p1:v3c5",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S11",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "rbi:bbps:2024-02-29",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "NBBL",
+            "BBPOUs"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": []
+      },
+      {
+        "id": "rbi:bbps:2024-02-29:p1:v3c23",
+        "document_id": "rbi:bbps:2024-02-29",
+        "page": 1,
+        "text": "## 6. Roles and Responsibilities The indicative roles and responsibilities of the system operator and system participants are as below:",
+        "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "circular_number": "RBI/DPSS/2023-24/111 ",
+        "series": "BBPS",
+        "issue_date": "2024-02-29",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BBPS"
+        ],
+        "reference_label": "RBI/DPSS/2023-24/111 ",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 935,
+        "end_word": 955,
+        "section_id": "rbi:bbps:2024-02-29:s10",
+        "section_heading": "6. Roles and Responsibilities",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:bbps:2024-02-29:p1:v3c22",
+        "next_chunk_id": "rbi:bbps:2024-02-29:p1:v3c24",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S12",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "rbi:bbps:2024-02-29",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "NBBL",
+            "BBPOUs"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      },
+      {
+        "id": "rbi:bbps:2024-02-29:p1:v3c21",
+        "document_id": "rbi:bbps:2024-02-29",
+        "page": 1,
+        "text": "## 5. Participants in BBPS a. Bharat Bill Pay Central Unit (BBPCU): NBBL as the BBPCU, provides a platform connecting customers and billers, through COUs and BOUs, respectively. NBBL also undertakes clearing and settlement activities for transactions routed through the BBPCU.",
+        "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+        "circular_number": "RBI/DPSS/2023-24/111 ",
+        "series": "BBPS",
+        "issue_date": "2024-02-29",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BBPS"
+        ],
+        "reference_label": "RBI/DPSS/2023-24/111 ",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Master Direction",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 823,
+        "end_word": 864,
+        "section_id": "rbi:bbps:2024-02-29:s9",
+        "section_heading": "5. Participants in BBPS",
+        "clause_label": "a.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:bbps:2024-02-29:p1:v3c20",
+        "next_chunk_id": "rbi:bbps:2024-02-29:p1:v3c22",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S13",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "rbi:bbps:2024-02-29",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "NBBL",
+            "BBPOUs"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall apply to:\n\n- NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and\n\n- All Bharat Bill Payment Operating Units (BBPOUs).",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "applicability"
+        ]
+      },
+      {
+        "id": "npci-source-5687f7593b33da73703dbd00:p1:v3c2",
+        "document_id": "npci-source-5687f7593b33da73703dbd00",
+        "page": 1,
+        "text": "Credit Card Category,\" dated 5th December 2022 (Annexure A). It is important for credit card issuers, to provide this feature to their RuPay credit card customers for a rich and seamless experience. Hence, member banks should implement this feature across their entire RuPay credit card portfolio by 31st July 2023. This enablement will significantly elevate the customer experience by facilitating a convenient and frictionless credit card bill payment process. Thanking You, SD/- Kunal Kalawatia Chief Products 1001A, The Capital, B Wing, 10th Floor. Bandra Kurla Complex, Bandra (E), Mumbai 4OO O51. T: +912240009100 F:+9122 40009101 contact@npci.org.in www.npci.org.in CIN:U74990MH2008NPL189067",
+        "title": "RuPay I OC006 I FY 23-24 I RuPay Credit Card Bill Payment Through BBPS",
+        "circular_number": "006I",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_006_I_FY_23_24_I_Ru_Pay_Credit_Card_Bill_Payment_Through_BBPS_4446aa79bd.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference 006I",
+        "fiscal_year": "2023-24",
+        "source_coverage": {
+          "total_pages": 7,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 185,
+        "end_word": 283,
+        "section_id": "npci-source-5687f7593b33da73703dbd00:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-5687f7593b33da73703dbd00:p1:v3c1",
+        "next_chunk_id": "npci-source-5687f7593b33da73703dbd00:p2:v3c1",
+        "feature_ids": [
+          "credit_on_upi",
+          "rupay_cards"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S14",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-5687f7593b33da73703dbd00",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "npci-source-8bcf8ea31a8e709933b2ff43:p1:v3c1",
+        "document_id": "npci-source-8bcf8ea31a8e709933b2ff43",
+        "page": 1,
+        "text": "NPCD NATIONALPAYMENTSCORPORATIONOFINDIA NPCI/2024-25/BAP/002 Date: 2nd May 2024 To, All Member Banks - Aadhaar Enabled Payment System (AePS) Sub.: Reference Guidelines for Members on Merchant Acquisition for BHlM Aadhaar Pay Dear Sir/Madam, BHlM Aadhaar Pay (BAP) service allows merchants to accept digital payments from customers using Aadhaar biometric authentication. The obligation to acquire, manage and monitor Merchants for BHIM Aadhaar Pay rests with Acquiring Member Banks. Acquiring Member Bank shall continue to be responsible for merchants onboarded by them directly or through aggregators/ partners. Hence a proper process on the merchant acquisition risks. In this regard, NPCl is providing reference guidelines (Ref Annexure A) on merchant acquisition and Merchant transactions. Reference is given to Acquiring Member Bank's key risk responsibilities and accountabilities when managing merchants. These reference guidelines are to be read in conjunction with any regulatory directions in this regard. Acquirer member banks are advised to:",
+        "title": "BAP | OC 002 | FY 24-25 | Reference Guidelines for Members on Merchant Acquisition for BHIM Aadhaar Pay",
+        "circular_number": "002",
+        "series": "BHIM Aadhaar",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/BAP_OC_002_Reference_Guidelines_for_Members_on_Merchant_Acquisition_for_BHIM_Aadhaar_Pay_712e0c0c8b.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "BHIM Aadhaar"
+        ],
+        "reference_label": "Reference 002",
+        "fiscal_year": "2024-25",
+        "source_coverage": {
+          "total_pages": 5,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 0,
+        "end_word": 146,
+        "section_id": "npci-source-8bcf8ea31a8e709933b2ff43:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "npci-source-8bcf8ea31a8e709933b2ff43:p1:v3c2",
+        "feature_ids": [
+          "aadhaar_pay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S15",
+        "retrieval_reason": "same_feature",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "changes"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "The Reserve Bank of India (Bharat Bill Payment System) Directions, 2024 apply to NPCI Bharat Bill Pay Limited (NBBL), a wholly owned subsidiary of the National Payments Corporation of India, and all Bharat Bill Payment Operating Units (BBPOUs).",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S9",
+          "S10",
+          "S11",
+          "S12",
+          "S13"
+        ],
+        "draft_index": 1,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "Bharat Bill Payment Operating Units (BBPOUs) include Scheduled Commercial Banks, Regional Rural Banks (RRBs), Urban Cooperative Banks, State Cooperative Banks, District Central Cooperative Banks, non-bank Payment Aggregators (PAs), and other existing entities authorised as BBPOUs.",
+        "sources": [
+          "S5"
+        ],
+        "draft_index": 2,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "Banks and non-bank PAs intending to operate as BBPOUs do not require a separate authorisation but must intimate the Department of Payments and Settlement Systems (DPSS) at RBI's Central Office before commencing operations.",
+        "sources": [
+          "S5"
+        ],
+        "draft_index": 3,
+        "support_status": "automated_supported"
+      }
+    ],
+    "warnings": [
+      "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+      "Official RBI HTML converted to Markdown. One logical page; physical PDF pagination is unavailable. The linked PDF did not return a PDF during acquisition.",
+      "The official HTML body, including its embedded annex/repeal tables and footnotes, is retained. Separate linked documents and downloadable forms are not included; follow their original source links.",
+      "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+      "Research entity was not specified. Source-specific applicability must remain explicit in the answer.",
+      "Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld for review.",
+      "Citation IDs are validated. Whether each citation supports its claim still requires review.",
+      "The answer may omit a material qualification or contain an unresolved difference in scope. Inspect the evidence review below."
+    ],
+    "answer": "Potentially incomplete draft — the advisory review flagged a possible qualification or scope gap. Inspect the evidence before reuse.",
+    "abstained": false,
+    "central_answer_status": "retained",
+    "response_status": "incomplete",
+    "coverage_check": {
+      "status": "issues_flagged",
+      "findings": [
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer states that the Directions apply to NBBL and BBPOUs (S1, S2, S3, S9, S10, S11, S12, S13). However, excerpt S5 explicitly lists specific entities included in BBPOUs: 'Scheduled Commercial Banks, Regional Rural Banks (RRBs), Urban Cooperative Banks, State Cooperative Banks, District Central Cooperative Banks, non-bank Payment Aggregators (PAs), and other existing entities authorised as BBPOUs.' The answer's second point mentions these same categories but relies solely on S5. While not a direct contradiction, the answer aggregates the definition of BBPOUs across multiple sources without distinguishing that S1-S4, S9-S13 provide the high-level applicability statement while S5 provides the detailed enumeration. This creates a potential scope_unclear if the user expects a single source for the full list versus a split explanation.",
+          "evidence_ids": [
+            "S1.1",
+            "S2.1",
+            "S3.1"
+          ],
+          "quotes": [
+            {
+              "citation": "S1",
+              "quote": "## Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024 The current regulations covering Bharat Bill Payment System (BBPS) ([RBI Circular DPSS.CO.PD.No.940/02.27.020/2014-15 dated November 28, 2014](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=9368&Mode=0)) provide for a tiered structure with (a) NPCI Bharat Bill Pay Ltd (NBBL) as a Central Unit (BBPCU) (b) Bharat Bill Payment Operating Units (BBPOUs) and (c) Agent network/s of the BBPOUs."
+            },
+            {
+              "citation": "S2",
+              "quote": "## 1. Short Title and Commencement - These Directions shall be called the Reserve Bank of India (Bharat Bill Payment System) Directions, 2024. - These Directions shall be applicable from April 01, 2024."
+            },
+            {
+              "citation": "S3",
+              "quote": "## 2. Applicability The provisions of these Directions shall apply to: - NPCI Bharat Bill Pay Limited (NBBL - a wholly owned subsidiary of National Payments Corporation of India); and - All Bharat Bill Payment Operating Units (BBPOUs)."
+            }
+          ]
+        },
+        {
+          "kind": "scope_unclear",
+          "reason": "The answer claims banks and non-bank PAs do not require separate authorization (based on S5). However, excerpt S10 clarifies that NBBL is the authorized Payment System Provider, while any entity operating outside BBPS scope requires authorization. The answer does not explicitly distinguish between entities operating *within* the BBPS framework (covered by the Directions) versus those operating *outside* it, which could lead to confusion about whether 'all' banks are covered or only those participating as BBPOUs.",
+          "evidence_ids": [
+            "S5.1",
+            "S10.1"
+          ],
+          "quotes": [
+            {
+              "citation": "S5",
+              "quote": "b. Bharat Bill Payment Operating Units (BBPOUs): Banks (All Scheduled Commercial Banks including RRBs / Urban Cooperative Banks / State Cooperative Banks / District Central Cooperative Banks), non-bank Payment Aggregators (PAs) [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616#FN1)] and other existing entities authorised as BBPOUs can participate in BBPS as Operating Units. Banks and non-bank PAs, intending to operate as BBPOUs, will not require a separate authorisation. They shall intimate DPSS, RBI, Central Office before commencing operations."
+            },
+            {
+              "citation": "S10",
+              "quote": "## 3. Authorisation requirement - NBBL is the entity authorised as the Payment System Provider for Bharat Bill Payment System (BBPS). - Any entity, other than a biller, operating a system for payment of bills outside the scope of BBPS is a ‘payment system’ under Section 2(1)(i) of PSS Act 2007 and will require authorisation as per Chapter III of the Act to undertake the activity."
+            }
+          ]
+        }
+      ],
+      "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+    },
+    "elapsed_ms": 19016,
+    "timing": {
+      "total_seconds": 19.016,
+      "budget_seconds": 120.0,
+      "stages": [
+        {
+          "stage": "retrieval",
+          "seconds": 0.016
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.015
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 1.328
+        },
+        {
+          "stage": "generation",
+          "seconds": 6.703
+        },
+        {
+          "stage": "claim_support",
+          "seconds": 3.781
+        },
+        {
+          "stage": "coverage",
+          "seconds": 7.157
+        }
+      ],
+      "model_calls": [
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 39,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.015
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.016
+        },
+        {
+          "stage": "generation",
+          "status": "completed",
+          "timeout_seconds": 60.0,
+          "prompt_tokens": 8742,
+          "output_tokens": 276,
+          "load_seconds": 0.003,
+          "prompt_seconds": 2.798,
+          "decode_seconds": 3.735,
+          "done_reason": "stop",
+          "seconds": 6.703
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 2991,
+          "output_tokens": 73,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.946,
+          "decode_seconds": 0.939,
+          "done_reason": "stop",
+          "seconds": 2.094
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 660,
+          "output_tokens": 31,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.253,
+          "decode_seconds": 0.487,
+          "done_reason": "stop",
+          "seconds": 0.844
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 648,
+          "output_tokens": 31,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.235,
+          "decode_seconds": 0.504,
+          "done_reason": "stop",
+          "seconds": 0.843
+        },
+        {
+          "stage": "coverage",
+          "status": "completed",
+          "timeout_seconds": 15.0,
+          "prompt_tokens": 6363,
+          "output_tokens": 363,
+          "load_seconds": 0.002,
+          "prompt_seconds": 2.042,
+          "decode_seconds": 4.993,
+          "done_reason": "stop",
+          "seconds": 7.157
+        }
+      ]
+    }
+  },
+  "seconds": 19.016,
+  "citation_ids_resolve": true,
+  "answer_characters": 747
+}

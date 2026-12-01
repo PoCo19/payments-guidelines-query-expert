@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-28",
+  "description": "Answer-aware follow-up implementation; local uncommitted work; no GitHub publication",
+  "files": {
+    "conversations.py": "0746ecbfaf4e83c29ff7b3a1acf0f477b71140103573fabffbecde0ec7d796e0",
+    "conversation_context.py": "27f147f00c34959b51f7d6176a4682a9b307b64c8518f5b9e1d8732e5573f707",
+    "web/conversations.js": "bc7733c82efba0609e35e4eb7741baae4be8bd0a1433dd815526849dd0cc7937",
+    "web/index.html": "7a399bf67adefc7a742cf83338e3701be38391f8062cc90127e0231efec1f9c2",
+    "evaluation/conversation_probe.py": "2cf21c4ae220069c3e8fbf7b874e151324a5a905ecf5877a97a52a902654d368",
+    "tests/test_conversation_context.py": "3769370c750d0f0ab6e40910baa0ef85fcc52fe1275061b2ba3a4e0b2d413b31",
+    "tests/test_submission_threads_monitor.py": "703d6b7dee903effb7d44e810a5d75b922388e4618e8b2a0bc0d3d69010fce74"
+  },
+  "evidence": {
+    "after-final.json": "2bd279299a284a74cd2e6f646c351f33498be863a0c195e0e7cfc162a435ae93",
+    "after-initial.json": "f3b8a4c3b483927c0267ff9e3f6bc5396cec0ff8e9bf97a503f87cc50f60a968",
+    "after-neutral.json": "5c82c7abeb9b91d5f748f71f21ae6036396711be351c16bec3f30a0dc1a9cab7",
+    "after-refined.json": "c044b477f491f1ea67b312d95b4a20af97754f2ca6d6dbc6e82da76f02a2bcba",
+    "after-repeat.json": "902de0150fe3498c3d3cde6c7eb882b235118a076693c604cf0aa1113cf38d0a",
+    "before.json": "42bab66ffb31743e6a6f3a4234e954da314e7d40d06c791bccb239a86a355755",
+    "browser-export.md": "35ca6f34683cf059b7806a12980422ee82300cc592e484452ef48f850257565e",
+    "browser-thread.json": "2607549e98a2459fa4a8bdce7c26bcd09027ef6ad4d2f80069da2932d619ff2c",
+    "cases.json": "504323fcfb32dd026cb5a556941c35017252c19d885766a0284ef50e28d93173",
+    "corrupted-prior-answer.json": "9c300843a9c31e8e5edac4903c5be6572dd9417c6432adfbb8388a36acb6f9ed",
+    "javascript-tests.txt": "1a9153862619db5d3b6499e9f11a76bab449aa871b8a668760e4bc61d29ceae4",
+    "live-answers.json": "7d59ff7b904f6279a0435460891c0c843fe8e1632a57b44902f558b942c284b7",
+    "live-corrupted-answer-final.json": "07f67b35937ae4afd601571371e6da6e08729c88ac2001b88b951c4b0abe7144",
+    "live-corrupted-answer.json": "041aaf4dd5d0a41492d27bc79d330f55f056d32f10ad8b8ce9aa08669194fb97",
+    "python-tests.txt": "273b009705bf2170a090367ce88ce4731760614ddb85c266b8e3c04642162ad5",
+    "README.md": "be436b6457434fe66ce3a1bbc3ad319b85c2218bda0656f25b5ec8e44a8c99de",
+    "release-resolver.json": "8685447458bd350198afda10e5ed1872cf68d41b66965be43d3e53c697fee60f"
+  }
+}

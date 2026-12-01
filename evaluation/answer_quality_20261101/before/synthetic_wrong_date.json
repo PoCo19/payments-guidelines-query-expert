@@ -1,0 +1,151 @@
+{
+  "id": "synthetic_wrong_date",
+  "kind": "checker",
+  "group": "synthetic",
+  "kept": [],
+  "flagged": [
+    {
+      "text": "The amended ceiling took effect on 3 January 2024.",
+      "sources": [
+        "S2",
+        "S8"
+      ],
+      "draft_index": 1,
+      "support_status": "unsupported",
+      "review_reasons": [
+        "The local model found that the cited evidence does not fully support the claim."
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "claim_index": 0,
+      "status": "unsupported",
+      "reasons": [
+        "The local model found that the cited evidence does not fully support the claim."
+      ],
+      "quotes": [
+        {
+          "citation": "S2",
+          "quote": "Birch Network notice issued 5 March 2025: The balance ceiling is increased from 320 to 640 credits for verified accounts only, effective 1 April 2025. For replenishment consent, follow the existing Cedar Network instruction dated 3 January 2024."
+        },
+        {
+          "citation": "S8",
+          "quote": "Cedar Network bulletin: The balance ceiling is 320 credits for verified accounts only. Issued 3 January 2024."
+        }
+      ],
+      "checker": "local_model_plus_deterministic_guards"
+    }
+  ],
+  "coverage": {
+    "status": "issues_flagged",
+    "findings": [
+      {
+        "kind": "possible_conflict",
+        "reason": "The answer states the amended ceiling took effect on 3 January 2024 (citing S8), but excerpt S2.1 explicitly states the increase to 640 credits is effective 1 April 2025, while citing a separate instruction dated 3 January 2024 for replenishment consent. This creates an incompatibility between the answer's date and the explicit effective date in the amendment notice.",
+        "quotes": [
+          {
+            "citation": "S8",
+            "quote": "Cedar Network bulletin: The balance ceiling is 320 credits for verified accounts only. Issued 3 January 2024."
+          },
+          {
+            "citation": "S2",
+            "quote": "Birch Network notice issued 5 March 2025: The balance ceiling is increased from 320 to 640 credits for verified accounts only, effective 1 April 2025. For replenishment consent, follow the existing Cedar Network instruction dated 3 January 2024."
+          }
+        ]
+      },
+      {
+        "kind": "scope_unclear",
+        "reason": "The answer attributes the effect date to S8 (Cedar Network), but S2 (Birch Network) is the source of the 'increased ceiling' mentioned in the question. The applicability of the Cedar bulletin versus the Birch amendment regarding the specific 'increased ceiling' is unclear given the different issuers and dates.",
+        "quotes": [
+          {
+            "citation": "S8",
+            "quote": "Cedar Network bulletin: The balance ceiling is 320 credits for verified accounts only. Issued 3 January 2024."
+          },
+          {
+            "citation": "S2",
+            "quote": "Birch Network notice issued 5 March 2025: The balance ceiling is increased from 320 to 640 credits for verified accounts only, effective 1 April 2025. For replenishment consent, follow the existing Cedar Network instruction dated 3 January 2024."
+          }
+        ]
+      },
+      {
+        "kind": "possible_conflict",
+        "reason": "Excerpt S8.1 sets a ceiling of 320 credits effective 3 January 2024. Excerpt S2.1 increases this to 640 credits effective 1 April 2025. The answer claims the 'amended ceiling' took effect on 3 January 2024, which contradicts the explicit effective date of the amendment in S2.1.",
+        "quotes": [
+          {
+            "citation": "S8",
+            "quote": "Cedar Network bulletin: The balance ceiling is 320 credits for verified accounts only. Issued 3 January 2024."
+          },
+          {
+            "citation": "S2",
+            "quote": "Birch Network notice issued 5 March 2025: The balance ceiling is increased from 320 to 640 credits for verified accounts only, effective 1 April 2025. For replenishment consent, follow the existing Cedar Network instruction dated 3 January 2024."
+          }
+        ]
+      },
+      {
+        "kind": "possible_conflict",
+        "reason": "The answer cites S8 for the 'amended ceiling' taking effect on 3 January 2024, yet S8 is titled 'Original balance policy' and sets the initial 320 credit limit. The actual amendment increasing the limit is in S2, which has a different effective date (1 April 2025).",
+        "quotes": [
+          {
+            "citation": "S8",
+            "quote": "Cedar Network bulletin: The balance ceiling is 320 credits for verified accounts only. Issued 3 January 2024."
+          },
+          {
+            "citation": "S2",
+            "quote": "Birch Network notice issued 5 March 2025: The balance ceiling is increased from 320 to 640 credits for verified accounts only, effective 1 April 2025. For replenishment consent, follow the existing Cedar Network instruction dated 3 January 2024."
+          }
+        ]
+      }
+    ],
+    "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+  },
+  "timing": {
+    "total_seconds": 7.016,
+    "budget_seconds": 120.0,
+    "stages": [
+      {
+        "stage": "retrieval",
+        "seconds": 0.0
+      },
+      {
+        "stage": "claim_support",
+        "seconds": 0.782
+      },
+      {
+        "stage": "coverage",
+        "seconds": 6.234
+      }
+    ],
+    "model_calls": [
+      {
+        "stage": "claim_support",
+        "status": "completed",
+        "timeout_seconds": 12.0,
+        "prompt_tokens": 514,
+        "output_tokens": 31,
+        "load_seconds": 0.003,
+        "prompt_seconds": 0.197,
+        "decode_seconds": 0.477,
+        "done_reason": "stop",
+        "seconds": 0.782
+      },
+      {
+        "stage": "coverage",
+        "status": "completed",
+        "timeout_seconds": 15.0,
+        "prompt_tokens": 668,
+        "output_tokens": 439,
+        "load_seconds": 0.002,
+        "prompt_seconds": 0.24,
+        "decode_seconds": 5.878,
+        "done_reason": "stop",
+        "seconds": 6.234
+      }
+    ]
+  },
+  "expected_supported": false,
+  "expected_findings": true,
+  "seconds": 7.016,
+  "citation_ids_resolve": null,
+  "answer_characters": null
+}

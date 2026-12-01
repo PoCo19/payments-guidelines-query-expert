@@ -1,4 +1,34 @@
-# Current project status — 29 October 2026
+# Current release — 1 December 2026
+
+The latest development handoff includes the NPCI-only library, conversations, browser monitoring, withdrawal handling and presentation cleanup. See [teammate update and verification notes](docs/GITHUB_UPDATE_20261201.md). The active source archive is unchanged; dependency and portable-configuration pins have been refreshed. Independent answer acceptance and complete legacy withdrawal reconciliation remain open.
+
+# Verified implementation — 30 November 2026
+
+Final monitor verification: **555 Python tests and all six JavaScript suites passed**. The scheduled restart check completed all 12 products again. Live browser checks passed for analysis, partial-coverage warnings, intake preview, withdrawn-source exclusion/inspection and seven page routes, with no browser page errors. Starting the stopped Ollama service restored document analysis; the unsuccessful attempt was retained as evidence. No intake activation or GitHub push was performed.
+
+**Browser-backed source monitoring is implemented and passed a current live scan across all 12 products.** Playwright reads the published regular, consolidated and withdrawn sections; Qwen3.5:9b provides a bounded, advisory PDF briefing. The scan captured 2,344 unique listings, including 452 withdrawn and six consolidated records. Verified withdrawal identities exclude 95 existing inventory documents (87 converted) from new retrieval without deleting original files or embeddings.
+
+**Legacy withdrawal reconciliation remains open:** The preliminary matching audit contains 119 candidate pairs across 112 distinct converted records. It includes reused numbers belonging to different circulars as well as title/year differences; these are not 119 confirmed withdrawals or necessarily conflicts. These records remain searchable while matching is reconciled. Newly discovered consolidated PDFs still require extraction review and explicit indexing/activation. Do not claim a fully reconciled or automatically current library. See [implementation, exact pages and limits](docs/NPCI_BROWSER_MONITOR.md) and [saved verification](evaluation/browser_monitor_20261129/README.md). No GitHub push.
+
+# Previous status — 28 November 2026
+
+**Latest follow-up increment:** conversations now use bounded recent questions and displayed answers to understand answer references, then retrieve fresh evidence. The original follow-up is preserved alongside the rewrite. Context remains 16,384 tokens; no model, index or graph change. **528 Python tests and five JavaScript suites passed.** See [answer-aware conversations](docs/ANSWER_AWARE_CONVERSATIONS.md) for measured resolver behavior, context limits and remaining generation limitations. No GitHub push.
+
+The three requested engineering changes are implemented locally: **NPCI-only active sources**, **scheduled NPCI listing monitoring**, and **saved, evidence-grounded conversations**. The active source release has 1,921 inventory records, 1,562 searchable documents, 4,826 pages and 14,060 chunks. Its maintained graph is active; the eight RBI directions are outside the active corpus and current source package. Historical records are preserved. Intake, activation and rollback retain the NPCI-only boundary.
+
+Verification: **515 Python tests and five JavaScript suites passed**. Source-package verification and isolated restoration reproduced the corpus/registry/graph fingerprints. The index reused all 14,060 existing embeddings. Live monitoring completed all 12 product connectors (2,344 baseline listings, not 2,344 new documents). Browser follow-up, reopening, turn-specific citation/source inspection, monitoring and extraction handoff were checked; export was also verified over HTTP. See [implementation and limitations](docs/NPCI_SUBMISSION_20261128.md) and [saved evidence](evaluation/npci_submission_20261128/README.md).
+
+Monitoring defaults to every 12 hours **while the app runs**; there is no OS-level unattended schedule. Discovery is separate from reviewed indexing/activation. Listing metadata checks cannot detect silent PDF-byte changes behind an unchanged URL. Conversations use bounded recent questions and answers to resolve follow-ups and retrieve fresh evidence; old assistant text is not factual evidence.
+
+**This is engineering completion of the requested increment, not answer-quality certification.** Saved runs retain incomplete answers, noisy/unavailable advisory checks and an acronym-expansion error. Independent human evaluation remains pending. No GitHub push was performed. Current setup uses `config.npci.json` and `tools/handoff.py restore --npci`; older setup and evaluation records below are historical.
+
+## Historical status — 1 November 2026
+
+The targeted answer-quality increment is implemented and locally tested, **but broader answer-quality acceptance remains open**. Exact evidence context is shared between checkers, bounded repair selection is relevance-aware, and a literal source-reference guard prevents one demonstrated unsupported introduction claim. Unhelpful generation/checker prompt experiments were rejected. See [what changed, what worked and what remains](docs/ANSWER_QUALITY_20261101.md) and the [frozen 30-case development records](evaluation/answer_quality_20261101/README.md).
+
+Verification: **485 Python tests and four JavaScript suites passed**; baseline, initial candidate and final candidate each completed 30 cases, with six affected cases repeated before and after. Browser question/save/source and comparison/source/export flows were checked in isolated test data. Broad UPI Lite scope errors, incomplete source history and noisy/unavailable advisory checks remain. No general correctness percentage or release certification is claimed. Models, corpus, embeddings, maintained graph and storage formats are unchanged. These local changes have **not** been pushed to GitHub.
+
+## Historical status — 29 October 2026
 
 The product-clarity development update is implemented: **Ask a question** and **Understand a change** share one engine; **Saved work** supports both. Document-first comparisons, optional review/history, simpler navigation and updated teammate/demo guides are in place. The publication package contains the code, teammate documentation and evaluation records; see the [publication checks](docs/GITHUB_UPDATE_20261029.md).
 

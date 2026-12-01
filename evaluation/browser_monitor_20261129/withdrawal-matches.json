@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "2023-UPI-187",
+    "availability": "converted",
+    "title": "UPI reporting requirements (Acquiring entities & UPI Apps) (Updated as on 23rd February 2026)",
+    "proof": {
+      "key": "upi:4061",
+      "title": "UPI | OC 187 | FY 23-24 | UPI reporting requirements (Acquiring entities & UPI Apps) (Updated as on 23rd February 2026) (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/UPI_OC_187_FY_23_24_UPI_reporting_requirements_Acquiring_entities_and_UPI_Apps_Updated_as_on_23rd_February_2026_17a76e97d3.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "2023-UPI-185",
+    "availability": "converted",
+    "title": "Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI",
+    "proof": {
+      "key": "upi:4060",
+      "title": "UPI | OC 185 | FY 23-24 | Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/UPI_OC_185_FY_23_24_Implementation_of_Rs_5_Lakh_limit_per_transaction_for_specific_categories_in_UPI_03f9e234e9.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "2023-UPI-133A",
+    "availability": "converted",
+    "title": "Addendum to OC 133 - Addition of Initiation Mode and Channel identifiers for new use cases",
+    "proof": {
+      "key": "upi:4059",
+      "title": "NPCI UPI OC 133A - Addendum to OC 133 - Addition of Initiation Mode and Channel identifiers for new use cases (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_133_A_Addendum_to_OC_133_Addition_of_Initiation_Mode_and_Channel_identifiers_for_new_use_cases_9db5856898.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-cb604491c4da5fd338016edb",
+    "availability": "converted",
+    "title": "12-Apr-2017 - NPCI/2017-18/RuPay/OC No. 007 - Migration of RuPay Switch(Issuer & Acquirer) Online Transactions to New Switch",
+    "proof": {
+      "key": "rupay:4002",
+      "title": "RuPay | OC007 | FY 17-18 | Migration of RuPay Switch (Issuer & Acquirer) Online Transactions to New Switch (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/12_Apr_2017_NPCI_2017_18_Ru_Pay_OC_No_007_Migration_of_Ru_Pay_Switch_Issuer_and_Acquirer_Online_Transactions_to_New_Switch_af2f0c13fb.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-0e8147c217247684141dc285",
+    "availability": "converted",
+    "title": "Circular 01 - Enablement of UPI for thousand employees",
+    "proof": {
+      "key": "upi:4019",
+      "title": "Circular 01 - Enablement of UPI for thousand employees (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_01_Enablement_of_UPI_for_thousand_employees_1_a8ebe39838.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-9d74f87188e130322e6f52b0",
+    "availability": "converted",
+    "title": "Circular 02 - Prerequisites for UPI customer launch",
+    "proof": {
+      "key": "upi:4020",
+      "title": "Circular 02 - Prerequisites for UPI customer launch (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_02_Prerequisites_for_UPI_customer_launch_84e33eb34b.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-6c380a0b5fa23f3300e6a41d",
+    "availability": "converted",
+    "title": "Circular 04 - Compliance with the NPCI Circulars and Procedural Guidelines of UPI",
+    "proof": {
+      "key": "upi:4021",
+      "title": "Circular 04 - Compliance with the NPCI Circulars and Procedural Guidelines of UPI (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_04_Compliance_with_the_NPCI_Circulars_and_Procedural_Guidelines_of_UPI_5e734d6db1.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-cfbaa8f808d28ca74ee03c09",
+    "availability": "converted",
+    "title": "Circular 08 - Addendum to Circular for implementing UPI 1.5 changes",
+    "proof": {
+      "key": "upi:4022",
+      "title": "Circular 08 - Addendum to Circular for implementing UPI 1.5 changes (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_08_Addendum_to_Circular_for_implementing_UPI_1_5_changes_f83cac9d8a.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-b0bc2243e89ba8f3a340cd71",
+    "availability": "converted",
+    "title": "Circular 11 - Urgent enablement of reading, generating dynamic QR code by 20th December 2016",
+    "proof": {
+      "key": "upi:4023",
+      "title": "Circular 11 - Urgent enablement of reading, generating dynamic QR code by 20th December 2016 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_11_Urgent_enablement_of_reading_generating_dynamic_QR_code_by_20th_December_2016_6a04a101b4.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-42fa69272df268d72de50228",
+    "availability": "converted",
+    "title": "Circular 12 - Revision in benchmarking criteria of UPI system, interface of member banks",
+    "proof": {
+      "key": "upi:4024",
+      "title": "Circular 12 - Revision in benchmarking criteria of UPI system, interface of member banks (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_12_Revision_in_benchmarking_criteria_of_UPI_system_interface_of_member_banks_f62996bcfd.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-8a6149a492071875de8abb52",
+    "availability": "converted",
+    "title": "Circular 13 - UPI - Compliance to Merchant Onboarding and SDK guidelines checklist",
+    "proof": {
+      "key": "upi:4025",
+      "title": "Circular 13 - UPI - Compliance to Merchant Onboarding and SDK guidelines checklist (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_13_UPI_Compliance_to_Merchant_Onboarding_and_SDK_guidelines_checklist_cfdf0937ae.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-ce02e67c371a160d3c5aad3a",
+    "availability": "converted",
+    "title": "Circular 15 - UPI Merchant SDK - Specific requirements & Compliance",
+    "proof": {
+      "key": "upi:4026",
+      "title": "Circular 15 - UPI Merchant SDK - Specific requirements & Compliance (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_15_UPI_Merchant_SDK_Specific_requirements_and_Compliance_1581d631bc.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-359079a965cef7b2d0e7a1f5",
+    "availability": "converted",
+    "title": "Circular 27- UPI – Inclusion of UPI Banks in BHIM Merchant Cashback and Referral Bonus Scheme",
+    "proof": {
+      "key": "upi:4032",
+      "title": "Circular 27- UPI – Inclusion of UPI Banks in BHIM Merchant Cashback and Referral Bonus Scheme (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_27_UPI_Inclusion_of_UPI_Banks_in_BHIM_Merchant_Cashback_and_Referral_Bonus_Scheme_69443bfd58.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-ec4b555f05c0526c519339d3",
+    "availability": "converted",
+    "title": "Circular 21 – Usage of BHIM by bank’s UPI PSP App",
+    "proof": {
+      "key": "upi:4029",
+      "title": "Circular 21 – Usage of BHIM by bank’s UPI PSP App (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_21_Usage_of_BHIM_by_bank_s_UPI_PSP_App_4ac6393a6c.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-51e29681cb3db1077203d78c",
+    "availability": "converted",
+    "title": "Circular 22 - BHIM Merchant Cashback and Referral Bonus scheme",
+    "proof": {
+      "key": "upi:4030",
+      "title": "Circular 22 - BHIM Merchant Cashback and Referral Bonus scheme (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_22_BHIM_Merchant_Cashback_and_Referral_Bonus_scheme_611ffb1401.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-2cf3119959487224074782fc",
+    "availability": "converted",
+    "title": "Circular 25 - Discontinuing services on USSD 1.0 system",
+    "proof": {
+      "key": "upi:4031",
+      "title": "Circular 25 - Discontinuing services on USSD 1.0 system (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_25_Discontinuing_services_on_USSD_1_0_system_cc2fe5a69b.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-ea66e84670808493c0520f4c",
+    "availability": "converted",
+    "title": "Circular 42 - Enhanced penalty for not updating TCC, RET, DRC and RRC",
+    "proof": {
+      "key": "upi:4035",
+      "title": "Circular 42 - Enhanced penalty for not updating TCC, RET, DRC and RRC (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_42_Enhanced_penalty_for_not_updating_TCC_RET_DRC_and_RRC_4008871429.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-ae6a539bec84cb3e882aee62",
+    "availability": "converted",
+    "title": "Circular 74 - UPI Compliance guidelines",
+    "proof": {
+      "key": "upi:4045",
+      "title": "Circular 74 - UPI Compliance guidelines",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_74_UPI_Compliance_guidelines_42c8af670c.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-9c7b5f01193a8e2a82195b29",
+    "availability": "converted",
+    "title": "Circular 71 - Enhancement of per transaction limit to Rs 2.Lakhs for UPI based ASBA",
+    "proof": {
+      "key": "upi:4044",
+      "title": "Circular 71 - Enhancement of per transaction limit to Rs 2.Lakhs for UPI based ASBA (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_71_Enhancement_of_per_transaction_limit_to_Rs_2_Lakhs_for_UPI_based_ASBA_1_204d252c61.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-277b49020744b6856217a4dd",
+    "availability": "converted",
+    "title": "Circular 37 - Bank PSP apps and third party apps Compliance to UPI Deep Linking Specs 1.5.1",
+    "proof": {
+      "key": "upi:4034",
+      "title": "Circular 37 - Bank PSP apps and third party apps Compliance to UPI Deep Linking Specs 1.5.1 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_37_Bank_PSP_apps_and_third_party_apps_Compliance_to_UPI_Deep_Linking_Specs_1_5_1_763a7a2175.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-69c60de9cac7a16e3c13ec34",
+    "availability": "converted",
+    "title": "NETC I OC004 I FY2022-23 I Implementation of Net Debit Cap (NDC) for NETC Sub-members",
+    "proof": {
+      "key": "netc:4088",
+      "title": "NETC I OC004 I FY2022-23 I Implementation of Net Debit Cap (NDC) for NETC Sub-members (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/netc",
+      "file_url": "https://www.npci.org.in/uploads/15_September_2022_NETC_I_OC_004_I_FY_2022_23_I_Implementation_of_Net_Debit_Cap_NDC_for_NETC_Sub_members_2ac600124c.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-f6f3f48fca048d5e5783dbd2",
+    "availability": "converted",
+    "title": "NETC | OC 001 | FY 24-25 | Guidelines for Customer Onboarding and Re-Know Your Vehicle (KYV)",
+    "proof": {
+      "key": "netc:4085",
+      "title": "NETC | OC 001 | FY 24-25 | Guidelines for Customer Onboarding and Re-Know Your Vehicle (KYV) (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/netc",
+      "file_url": "https://www.npci.org.in/uploads/20_June_2024_NETC_OC_001_FY_24_25_Guidelines_for_Customer_Onboarding_and_Re_Know_Your_Vehicle_KYV_e301379f0a.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-a866e9cb32ca25ab163969ae",
+    "availability": "converted",
+    "title": "NFS OC 117 National Payments Excellence Awards - 2014",
+    "proof": {
+      "key": "nfs:4449",
+      "title": "NFS | OC 117 | FY 14-15 | National Payments Excellence Awards 2014 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_117_National_Payments_Excellence_Awards_2014_51320d9d1f.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-0d38c9eee92626a936b831c8",
+    "availability": "converted",
+    "title": "NFS OC 119 NFS - Bin Maintenance",
+    "proof": {
+      "key": "nfs:4450",
+      "title": "NFS | OC 119 | FY 14-15 | NFS - BIN Maintenance (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_119_NFS_Bin_Maintenance_175a0fff09.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-d90cbeadce6d4a27b5033075",
+    "availability": "converted",
+    "title": "NFS OC 122 National Payments Excellence Awards - 2014 Revised",
+    "proof": {
+      "key": "nfs:4453",
+      "title": "NFS | OC 122 | FY 14-15 | National Payments Excellence Awards 2014 (Revised) (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_122_National_Payments_Excellence_Awards_2014_Revised_4e4e4ed9c6.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-9589a7c7e04320918043a79c",
+    "availability": "converted",
+    "title": "NFS OC 126 ATM Cash Retraction & Original Equipment Manufacturer OEM responses",
+    "proof": {
+      "key": "nfs:4457",
+      "title": "NFS | OC 126 | FY 14-15 | ATM Cash Retraction & Original Equipment Manufacturer (OEM) Responses (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_126_ATM_Cash_Retraction_and_Original_Equipment_Manufacturer_OEM_responses_29514270d4.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-a98ebd798c1717dee6327d28",
+    "availability": "converted",
+    "title": "NFS OC 127 New format of the NFS Monthly Letter",
+    "proof": {
+      "key": "nfs:4458",
+      "title": "NFS | OC 127 | FY 14-15 | New Format of the NFS Monthly Letter (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_127_New_format_of_the_NFS_Monthly_Letter_e226ca3b3f.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-7cae2817f0fda45c6e59199c",
+    "availability": "converted",
+    "title": "NFS OC 129 Separate DSR for Sub-Members",
+    "proof": {
+      "key": "nfs:4460",
+      "title": "NFS | OC 129 | FY 14-15 | Separate DSR for Sub-Members (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_129_Separate_DSR_for_Sub_Members_9e3f85d98f.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-ec27e21df14783dbc8631c7a",
+    "availability": "converted",
+    "title": "NFS OC 137 NFS ATM National Payments Excellence Awards-2014",
+    "proof": {
+      "key": "nfs:4465",
+      "title": "NFS | OC 137 | FY 14-15 | NFS ATM National Payments Excellence Awards 2014 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_137_NFS_ATM_National_Payments_Excellence_Awards_2014_c74c79e6b8.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-1618360295bc1d94c215c6f6",
+    "availability": "converted",
+    "title": "NFS OC 144 Revision of timelines for representment",
+    "proof": {
+      "key": "nfs:4470",
+      "title": "NFS | OC 144 | FY 14-15 | Revision of Timelines for Representment (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_144_Revision_of_timelines_for_representment_1_11517ada4e.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-8a5517b4976a17114f27468f",
+    "availability": "converted",
+    "title": "Circular 164 - Submission of documents by Acquirer for cases referred to Arbitration",
+    "proof": {
+      "key": "nfs:4257",
+      "title": "NFS | OC164 | FY 15-16 | Submission of documents by Acquirer for  cases referred to Arbitration (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_164_Submission_of_documents_by_Acquirer_for_cases_referred_to_Arbitration_9f2c31310a.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-1db3e8b7f2ea80f09ef6879c",
+    "availability": "converted",
+    "title": "NFS OC 176 Settlement Holidays for NFS and AEPS",
+    "proof": {
+      "key": "nfs:4279",
+      "title": "NFS | OC176 | FY 15-16 | Settlement Holidays for NFS and AEPS (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_176_Settlement_Holidays_for_NFS_and_AEPS_350b7b5462.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-ca9b08a3c21bb6cfca4d24a9",
+    "availability": "converted",
+    "title": "NFS OC 18 Successful Completion of NFS DR Drill",
+    "proof": {
+      "key": "nfs:4212",
+      "title": "NFS | OC18 | FY 10-11 | Successful Completion of NFS DR Drill (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_18_Successful_Completion_of_NFS_DR_Drill_ee5d3120ee.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-f3a3de7f116e27a15b5b4718",
+    "availability": "converted",
+    "title": "NFS OC 202 NFS - Bin Maintenance",
+    "proof": {
+      "key": "nfs:4412",
+      "title": "NFS | OC202 | FY 16-17 | NFS - Bin Maintenance (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_202_NFS_Bin_Maintenance_2a6a1f6b6b.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-593209952052b8f8eef4380a",
+    "availability": "converted",
+    "title": "NFS OC 209 RE. Migration from NFS specifications to RuPay specifications",
+    "proof": {
+      "key": "nfs:4418",
+      "title": "NFS | OC209 | FY 16-17 | RE. Migration from NFS specifications to RuPay specifications (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_209_RE_Migration_from_NFS_specifications_to_Ru_Pay_specifications_d6545e1e38.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-fb687abd7a71326e00be7dda",
+    "availability": "converted",
+    "title": "NFS OC 212 National Payments Excellence Awards 2016",
+    "proof": {
+      "key": "nfs:4421",
+      "title": "NFS | OC212 | FY 16-17 | National Payments Excellence Awards 2016 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_212_National_Payments_Excellence_Awards_2016_2_5e4e660a76.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-512f3b57b1fb1bcaeecabed8",
+    "availability": "no_public_pdf",
+    "title": "Circular 213 - NFS ATM Network - Dispute management guidelines",
+    "proof": {
+      "key": "nfs:4422",
+      "title": "NFS | OC213 | FY 16-17 | NFS ATM Network - Dispute management guidelines (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_213_NFS_ATM_Network_Dispute_management_guidelines_2_726445f8ef.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-d840de5fbb4d7f07201341c1",
+    "availability": "converted",
+    "title": "NFS OC 224 Aadhaar-based Authentication for Card Present Transactions",
+    "proof": {
+      "key": "nfs:4429",
+      "title": "NFS | OC224 | FY 16-17 | Aadhaar-based Authentication for Card Present Transactions (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_224_Aadhaar_based_Authentication_for_Card_Present_Transactions_pdf_369da0c3b1.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-8b93b338bd0612fe31cd63b5",
+    "availability": "converted",
+    "title": "NFS OC 226 National Payment Excellence Award",
+    "proof": {
+      "key": "nfs:4430",
+      "title": "NFS | OC226 | FY 16-17 | National Payment Excellence Award (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_226_National_Payment_Excellence_Award_f2b4327706.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-44dae343598d46d843dd00b9",
+    "availability": "converted",
+    "title": "NFS OC 236 Settlement entries_Digi Dhan",
+    "proof": {
+      "key": "nfs:4439",
+      "title": "NFS | OC236 | FY 16-17 | Settlement entries_Digi Dhan (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_236_Settlement_entries_Digi_Dhan_c322ef0cf7.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-9ca00681b799ed43026c0ad7",
+    "availability": "converted",
+    "title": "NFS OC 237 Settlement Holiday list",
+    "proof": {
+      "key": "nfs:4440",
+      "title": "NFS | OC237 | FY 16-17 | Settlement Holiday list (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_237_Settlement_Holiday_list_58b4cc7d16.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-74abdb39bd10fe8fcbe12204",
+    "availability": "converted",
+    "title": "NFS OC 25 Usage of RuPay Logo on reverse of cards issued in association with other card Schemes",
+    "proof": {
+      "key": "nfs:4175",
+      "title": "NFS | OC25 |  FY 11-12 | Usage of RuPay Logo on reverse of cards issued in association with other card Schemes (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_25_Usage_of_Ru_Pay_Logo_on_reverse_of_cards_issued_in_association_with_other_card_Schemes_ccfb965707.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-93dea402fe71de3423dbeea6",
+    "availability": "converted",
+    "title": "NFS OC 296 NFS - Migration from existing switching solution to Bharat Switch",
+    "proof": {
+      "key": "nfs:4352",
+      "title": "NFS | OC 296 | FY 18-19 | NFS - Migration from Existing Switching Solution to Bharat Switch (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_296_NFS_Migration_from_existing_switching_solution_to_Bharat_Switch_106c29a777.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-c2fffa6e4ebfa92e5bb6600c",
+    "availability": "converted",
+    "title": "NFS OC 2 Takeover of NFS by NPCI",
+    "proof": {
+      "key": "nfs:4165",
+      "title": "NFS | OC2 | FY 09-10 | Takeover of NFS by NPCI (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_2_Takeover_of_NFS_by_NPCI_403c64e7b0.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-389d88ae5ca1261c992bdc86",
+    "availability": "converted",
+    "title": "NFS OC 308 National Payments Excellence Awards 2018",
+    "proof": {
+      "key": "nfs:4361",
+      "title": "NFS | OC 308 | FY 18-19 | National Payments Excellence Awards 2018 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_308_National_Payments_Excellence_Awards_2018_1_9e5f693ea8.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-192e81a38a21082701b7fbd9",
+    "availability": "converted",
+    "title": "NFS OC 320 Training Schedule January 19",
+    "proof": {
+      "key": "nfs:4370",
+      "title": "NFS | OC 320 | FY 18-19 | Training Schedule - January'19 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_320_Training_Schedule_January_19_3f74e7105d.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-4e825547241a51371969f931",
+    "availability": "converted",
+    "title": "NFS OC 345 Training Schedule Oct 19",
+    "proof": {
+      "key": "nfs:4334",
+      "title": "NFS | OC 345 | FY 19-20 | Training Schedule - Oct'19 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_345_Training_Schedule_Oct_19_5ba905fafe.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-456ac7c72439fe6839855506",
+    "availability": "converted",
+    "title": "Circular 347 - Settlement posting of NPCI Online products through RTGS",
+    "proof": {
+      "key": "nfs:4335",
+      "title": "NFS | OC 347 | FY 19-20 | Settlement Posting of NPCI Online Products through RTGS (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_347_Settlement_posting_of_NPCI_Online_products_through_RTGS_6daeb3a85b.PDF",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-5cab04a52d11a4ee092eca5d",
+    "availability": "converted",
+    "title": "NFS OC 348 Training Schedule Nov 19",
+    "proof": {
+      "key": "nfs:4336",
+      "title": "NFS | OC 348 | FY 19-20 | Training Schedule - Nov'19 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_348_Training_Schedule_Nov_19_3f48231c7f.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-c48734e08a77e3843d6848bf",
+    "availability": "converted",
+    "title": "NFS OC 358 Settlement Holiday list 2020",
+    "proof": {
+      "key": "nfs:4341",
+      "title": "NFS | OC 358 | FY 19-20 | Settlement Holiday List 2020 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_358_Settlement_Holiday_list_2020_ef6827eb93.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-595f31098439677a5541fb1f",
+    "availability": "converted",
+    "title": "NFS OC 407 NFS - Mandatory Implementation of MACing for card transactions routed through NPCI",
+    "proof": {
+      "key": "nfs:4285",
+      "title": "NFS | OC 407 | FY 21-22 | NFS Mandatory Implementation of MACing for card transactions routed through NPCI (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_407_NFS_members_to_implement_MA_Cing_before_30_Sep_21_755ef02c1c.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-4b7e138210a994ab1c2b9b64",
+    "availability": "converted",
+    "title": "NFS OC 46 Letter of authority for executing NFS Settlements through NPCI",
+    "proof": {
+      "key": "nfs:4193",
+      "title": "NFS | OC46 | FY 11-12 | Letter of authority for executing NFS Settlements through NPCI (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_46_Letter_of_authority_for_executing_NFS_Settlements_through_NPCI_2a0f8f5122.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-dbe50391be6d7f0e117e8bd0",
+    "availability": "converted",
+    "title": "NFS OC 5 Calendar of Steering Committee & User Group Meeting 2010",
+    "proof": {
+      "key": "nfs:4168",
+      "title": "NFS | OC5 | FY 09-10 | Calendar of Steering Committee & User Group Meeting 2010 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_5_Calendar_of_Steering_Committee_and_User_Group_Meeting_2010_0a6fadbac5.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-f1d92cf19c7e5f31feb1c210",
+    "availability": "converted",
+    "title": "NFS OC 67 Disablement of cash retraction at ATMs",
+    "proof": {
+      "key": "nfs:4205",
+      "title": "NFS | OC67 | FY 12-13 | Disablement of cash retraction at ATMs (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_67_Disablement_of_cash_retraction_at_AT_Ms_1d7dadb81f.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-d9836b738a89d1f02d6fc6f5",
+    "availability": "converted",
+    "title": "NFS OC 86 NFS Operational Excellence Awards - 2013",
+    "proof": {
+      "key": "nfs:4240",
+      "title": "NFS | OC86 | FY 13-14 | NFS Operational Excellence Awards - 2013 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_86_NFS_Operational_Excellence_Awards_2013_a0387580b2.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-f08a898bb5edc0e4b64aa94e",
+    "availability": "converted",
+    "title": "NPCI UPI OC 115D - Addendum to Numeric UPI ID Mapper on Revised Timeline",
+    "proof": {
+      "key": "upi:4056",
+      "title": "NPCI UPI OC 115D - Addendum to Numeric UPI ID Mapper on Revised Timeline (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_115_D_Addendum_to_Numeric_UPI_ID_Mapper_on_Revised_Timeline_bb9414739f.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-3e96aaaf2db1bc175ce1d8e5",
+    "availability": "converted",
+    "title": "UPI OC 126 - Introduction of additional settlement cycles for UPI from 6 to 8",
+    "proof": {
+      "key": "upi:4049",
+      "title": "UPI OC 126 - Introduction of additional settlement cycles for UPI from 6 to 8 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/UPI_OC_126_Introduction_of_additional_settlement_cycles_for_UPI_from_6_to_8_56baf45770.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-57f327059fc4ddd0df1b4d75",
+    "availability": "converted",
+    "title": "UPI OC 137- Revised timeline for enablement of customer onboarding on UPI through Aadhaar OTP Authentication.",
+    "proof": {
+      "key": "upi:4054",
+      "title": "UPI OC 137 - Revised timeline for enablement of customer onboarding on UPI through Aadhaar OTP Authentication (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/UPI_OC_137_Revised_timeline_for_enablement_of_customer_onboarding_on_UPI_through_Aadhaar_OTP_Authentication_e866b76226.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-292652f63bf36ad74e16ea79",
+    "availability": "converted",
+    "title": "OC 152 - Revised timelines on Changes in UPI raw file",
+    "proof": {
+      "key": "upi:4055",
+      "title": "UPI OC 152 - Revised timelines on Changes in UPI raw file (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/OC_152_Revised_timelines_on_Changes_in_UPI_raw_file_3dbc36e3ca.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-6ebf5613037132ad0b70054a",
+    "availability": "converted",
+    "title": "Circular 59 – Change in Production IP of RGCS in UPI",
+    "proof": {
+      "key": "upi:4041",
+      "title": "Circular 59 – Change in Production IP of RGCS in UPI (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_59_Change_in_Production_IP_of_RGCS_in_UPI_1fba4438c6.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-bbdc910caf8e3ed1f09d1b2b",
+    "availability": "converted",
+    "title": "Circular 63 – Migration from UPI 1.0 to 2.0 by 31st March 2019",
+    "proof": {
+      "key": "upi:4043",
+      "title": "Circular 63 – Migration from UPI 1.0 to 2.0 by 31st March 2019 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_63_Migration_from_UPI_1_0_to_2_0_by_31st_March_2019_f3629f10a0.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-e24ec4612374d39a04389e12",
+    "availability": "converted",
+    "title": "Circular No.85 – Migration from RGCS to Bharat Clearing Settlement",
+    "proof": {
+      "key": "imps:4132",
+      "title": "IMPS | OC 85 | FY 18-19 | Migration from RGCS to Bharat Clearing  Settlement",
+      "url": "https://www.npci.org.in/circulars/imps",
+      "file_url": "https://www.npci.org.in/uploads/IMPS_Circular_85_IMPS_Migration_from_RGCS_to_Bharat_Clearing_Settlement_fe9f8afba8.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-5097e606a7726f1e81bd5e63",
+    "availability": "converted",
+    "title": "RuPay I OC001 I FY 23-24 I Circular FY 2023 - 24 PMJDY",
+    "proof": {
+      "key": "rupay:3991",
+      "title": "RuPay I OC001 I FY 23-24 I Circular FY 2023 - 24 PMJDY (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_001_I_FY_23_24_I_Circular_FY_2023_24_PMJDY_a3617da7c8.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-8a6f774a7c12372dd0c6c7a2",
+    "availability": "converted",
+    "title": "RuPay I OC002 I FY 23-24 I Circular FY 2023-24 Premium",
+    "proof": {
+      "key": "rupay:3992",
+      "title": "RuPay I OC002 I FY 23-24 I Circular FY 2023-24 Premium (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_002_I_FY_23_24_I_Circular_FY_2023_24_Premium_083a49cda4.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-492555c4ceff4dafa4c67e96",
+    "availability": "converted",
+    "title": "RuPay I OC009 I FY 22-23 I Vendor List 2. 30 April 2022",
+    "proof": {
+      "key": "rupay:3984",
+      "title": "RuPay I OC009 I FY 22-23 I Vendor List 2. 30 April 2022 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_009_I_FY_22_23_I_Vendor_List_2_30_April_2022_4f7ff63f1c.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-cfc15bcdb98098f5eacdeb8b",
+    "availability": "converted",
+    "title": "RuPay I OC012 I FY 22-23 I Circular - Reminder for Issuers to comply with Card on File Tokenization (CoFT) Guidelines",
+    "proof": {
+      "key": "rupay:3985",
+      "title": "RuPay I OC012 I FY 22-23 I Circular - Reminder for Issuers to comply with Card on File Tokenization (CoFT) Guidelines (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_012_I_FY_22_23_I_Circular_Reminder_for_Issuers_to_comply_with_Card_on_File_Tokenization_Co_FT_Guidelines_21b6940779.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-35efd94917a919813c8e387c",
+    "availability": "converted",
+    "title": "RuPay I OC016 I FY 22-23 I Vendor List 2 June 2022",
+    "proof": {
+      "key": "rupay:3986",
+      "title": "RuPay I OC016 I FY 22-23 I Vendor List 2 June 2022 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_016_I_FY_22_23_I_Vendor_List_2_June_2022_5b046bdf01.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-ec3017a5ed79382ddaa39fb9",
+    "availability": "converted",
+    "title": "RuPay I OC020 I FY 22-23 I Vendor List 02 Aug 2022",
+    "proof": {
+      "key": "rupay:3987",
+      "title": "RuPay I OC020 I FY 22-23 I Vendor List 02 Aug 2022 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_020_I_FY_22_23_I_Vendor_List_02_Aug_2022_dbd7b7420c.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-7873cc4f7965b4c10537882c",
+    "availability": "no_public_pdf",
+    "title": "RuPay I OC022 I FY 22-23 I Vendor List Aug 22",
+    "proof": {
+      "key": "rupay:3988",
+      "title": "RuPay I OC022 I FY 22-23 I Vendor List Aug 22 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_022_I_FY_22_23_I_Vendor_List_Aug_22_4389f8f165.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-97e8e0aad22bbb70de3e2f69",
+    "availability": "converted",
+    "title": "RuPay I OC025 I FY 22-23 I List of Vendors Approved for RuPay Card Manufacturing and Personalisation - Oct-22",
+    "proof": {
+      "key": "rupay:3989",
+      "title": "RuPay I OC025 I FY 22-23 I List of Vendors Approved for RuPay Card Manufacturing and Personalisation - Oct-22 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_025_I_FY_22_23_I_List_of_Vendors_Approved_for_Ru_Pay_Card_Manufacturing_and_Personalisation_Oct_22_7f892d0d7a.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-a5d09c15f14d41f2bbb24e4b",
+    "availability": "converted",
+    "title": "RuPay I OC033 I FY 22-23 I List of Vendors Approved for RuPay Card Manufacturing and Personalisation - Dec-22",
+    "proof": {
+      "key": "rupay:3990",
+      "title": "RuPay I OC033 I FY 22-23 I List of Vendors Approved for RuPay Card Manufacturing and Personalisation - Dec-22 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_033_I_FY_22_23_I_List_of_Vendors_Approved_for_Ru_Pay_Card_Manufacturing_and_Personalisation_Dec_22_1944bdbcfc.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-7ec6b13a73d535ba981ae2dc",
+    "availability": "converted",
+    "title": "RuPay I OC040 I FY 21-22 I Extension of New rebate structure for RuPay PoS and E-Comm domestic transactions till March-22",
+    "proof": {
+      "key": "rupay:3982",
+      "title": "RuPay I OC040 I FY 21-22 I Extension of New rebate structure for RuPay PoS and E-Comm domestic transactions till March-22 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_040_I_FY_21_22_I_Extension_of_New_rebate_structure_for_Ru_Pay_Po_S_and_E_Comm_domestic_transactions_till_March_22_f8ba9f8db4.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-663bda4e4aac69521f4bb397",
+    "availability": "converted",
+    "title": "RuPay I OC044 I FY 21-22 I RuPay Insurance Program FY 2022-23 - RuPay Premium Cards",
+    "proof": {
+      "key": "rupay:3983",
+      "title": "RuPay I OC044 I FY 21-22 I RuPay Insurance Program FY 2022-23 - RuPay Premium Cards (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_044_I_FY_21_22_I_Ru_Pay_Insurance_Program_FY_2022_23_Ru_Pay_Premium_Cards_406545bd34.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-b5e5a7858e34076a253fed23",
+    "availability": "converted",
+    "title": "RuPay I OC061 I FY 20-21 I Circular RuPay Insurance Program_PMJDY_FY 21-22",
+    "proof": {
+      "key": "rupay:3979",
+      "title": "RuPay I OC061 I FY 20-21 I Circular RuPay Insurance Program_PMJDY_FY 21-22 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/15_Mar_2021_NPCI_2020_21_Ru_Pay_061_Circular_Ru_Pay_Insurance_Program_PMJDY_FY_21_22_92812c267e.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-f0d41f1f99ce633a1cf2c0c5",
+    "availability": "converted",
+    "title": "RuPay I OC065 I FY 20-21 I RuPay Insurance Program FY 2021-22 - RuPay Premium Cards",
+    "proof": {
+      "key": "rupay:3980",
+      "title": "RuPay I OC065 I FY 20-21 I RuPay Insurance Program FY 2021-22 - RuPay Premium Cards (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/24_Mar_2021_NPCI_2020_21_Ru_Pay_065_Ru_Pay_Insurance_Program_FY_2021_22_Ru_Pay_Premium_Cards_b69585529c.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-d1a9f5612f512474c5786224",
+    "availability": "converted",
+    "title": "RuPay | OC003 | FY 24-25 | List of Vendors Approved for RuPay Card Manufacturing and Personalisation May 24",
+    "proof": {
+      "key": "rupay:3994",
+      "title": "RuPay | OC003 | FY 24-25 | List of Vendors Approved for RuPay Card Manufacturing and Personalisation May 24 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_003_FY_24_25_List_of_Vendors_Approved_for_Ru_Pay_Card_Manufacturing_and_Personalisation_May_24_55ff742ecb.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-434c8a88eedee4dc257f8a34",
+    "availability": "converted",
+    "title": "RuPay | OC013 | FY 24-25 | List of Card Bureau Approved for RuPay Card Manufacturing and Personalization Aug-24",
+    "proof": {
+      "key": "rupay:3995",
+      "title": "RuPay | OC013 | FY 24-25 | List of Card Bureau Approved for RuPay Card Manufacturing and Personalization Aug-24 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_013_FY_24_25_List_of_Card_Bureau_Approved_for_Ru_Pay_Card_Manufacturing_and_Personalization_Aug_24_1a4a20cc70.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-8e26753d3a219fd98d413841",
+    "availability": "converted",
+    "title": "RuPay | OC024 | FY-24-25 | List of Card Bureau Approved for RuPay Card Manufacturing and Personalization Feb’25",
+    "proof": {
+      "key": "rupay:3998",
+      "title": "RuPay | OC024 | FY-24-25 | List of Card Bureau Approved for RuPay Card Manufacturing and Personalization Feb’25 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "file_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_024_FY_24_25_List_of_Card_Bureau_Approved_for_Ru_Pay_Card_Manufacturing_and_Personalization_Feb_25_07b4209c6b.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-6187da6759686639bf686bf8",
+    "availability": "converted",
+    "title": "Circular 50 - Introduction of Bill Pay functionality (BBPS) on BHIM APP",
+    "proof": {
+      "key": "upi:4037",
+      "title": "Circular 50 - Introduction of Bill Pay functionality (BBPS) on BHIM APP (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_50_Introduction_of_Bill_Pay_functionality_BBPS_on_BHIM_APP_cc900f7a51.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-1eb00574ea418efcff075393",
+    "availability": "converted",
+    "title": "Circular 52 - Modification of BHIM Scheme",
+    "proof": {
+      "key": "upi:4038",
+      "title": "Circular 52 - Modification of BHIM Scheme (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_52_Modification_of_BHIM_Scheme_47775c84b2.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-9b13c99b22d803982887c8e7",
+    "availability": "converted",
+    "title": "Circular 53 - Compliance to the Sec 43A, Rule 3 & 7 of Information Technology Act, 2000",
+    "proof": {
+      "key": "upi:4039",
+      "title": "Circular 53 - Compliance to the Sec 43A, Rule 3 & 7 of Information Technology Act, 2000 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_53_Compliance_to_the_Sec_43_A_Rule_3_and_7_of_Information_Technology_Act_2000_036ce5b8ac.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-bd88386e69701df8d38c7976",
+    "availability": "converted",
+    "title": "UPI OC 116A - Addendum to UPI OC 116_Aadhaar OTP Authentication in lieu of Debit card for customer onboarding on UPI on revised timeline",
+    "proof": {
+      "key": "upi:4050",
+      "title": "UPI OC 116A - Addendum to UPI OC 116_Aadhaar OTP Authentication in lieu of Debit card for customer onboarding on UPI on revised timeline (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/UPI_OC_116_A_Addendum_to_UPI_OC_116_Aadhaar_OTP_Authentication_in_lieu_of_Debit_card_for_customer_onboarding_on_UPI_on_revised_timeline_a9b14c578c.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-f58ac099b203ba88029726f5",
+    "availability": "converted",
+    "title": "UPI Circular 121-Changes in UPI RAW data file",
+    "proof": {
+      "key": "upi:4047",
+      "title": "UPI Circular 121 - Changes in UPI RAW data file (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/UPI_Circular_121_Changes_in_UPI_RAW_data_file_c31a7371a6.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-b1b6097e6791700269cddedb",
+    "availability": "converted",
+    "title": "UPI OC 132 - Safeguarding UPI ecosystem & revision of transaction limits",
+    "proof": {
+      "key": "upi:4051",
+      "title": "UPI OC 132 - Safeguarding UPI ecosystem & revision of transaction limits (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/UPI_OC_132_Safeguarding_UPI_ecosystem_and_revision_of_transaction_limits_9dad228c4f.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-5b2b7b07206c3fd27a8826ab",
+    "availability": "converted",
+    "title": "UPI OC 159 - Guidelines on volume cap for Third Party App Providers (TPAPs) in UPI",
+    "proof": {
+      "key": "upi:4058",
+      "title": "UPI OC 159 - Guidelines on volume cap for Third Party App Providers (TPAPs) in UPI (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/UPI_OC_159_Guidelines_on_volume_cap_for_Third_Party_App_Providers_TPA_Ps_in_UPI_94a848fc2a.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-cfd912f94c943cf3e01e54ef",
+    "availability": "converted",
+    "title": "Circular 35 - Positioning-UPI-BHIM at Merchant checkout",
+    "proof": {
+      "key": "upi:4033",
+      "title": "Circular 35 - Positioning-UPI-BHIM at Merchant checkout (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_35_Positioning_UPI_BHIM_at_Merchant_checkout_c442b52704.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-6ee8f8a63dbd356274f0e79b",
+    "availability": "converted",
+    "title": "Circular 46 - BHIM UPI branding at all UPI enabled Apps and merchants",
+    "proof": {
+      "key": "upi:4036",
+      "title": "Circular 46 - BHIM UPI branding at all UPI enabled Apps and merchants (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_46_BHIM_UPI_branding_at_all_UPI_enabled_Apps_and_merchants_9f62b404f9.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-74034b7967bf17d193f805c3",
+    "availability": "converted",
+    "title": "Circular 54 - Removal of Pay to Aadhaar Functionality",
+    "proof": {
+      "key": "upi:4040",
+      "title": "Circular 54 - Removal of Pay to Aadhaar Functionality (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_54_Removal_of_Pay_to_Aadhaar_Functionality_63c16885c3.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-ff6f514f4ed2beca05106383",
+    "availability": "converted",
+    "title": "Circular 61- UPI transaction frequency limit revised to 10 transactions for P2P w.e.f October 21, 2018",
+    "proof": {
+      "key": "upi:4042",
+      "title": "Circular 61- UPI transaction frequency limit revised to 10 transactions for P2P w.e.f October 21, 2018 (Withdrawn)",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "file_url": "https://www.npci.org.in/uploads/Circular_61_UPI_transaction_frequency_limit_revised_to_10_transactions_for_P2_P_w_e_f_October_21_2018_ea3f7ad7f2.pdf",
+      "match": "exact_listing_title_and_product"
+    }
+  },
+  {
+    "id": "npci-source-4d9aa2d87c16eb40590b450c",
+    "availability": "no_public_pdf",
+    "title": "NFS OC 403 NFS ATM Network - Revision of Interchange Fee",
+    "proof": {
+      "key": "nfs:4283",
+      "title": "NFS | OC 403 | FY 21-22 | NFS ATM Network - Revision of Interchange Fee (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_403_NFS_ATM_Network_Revision_of_Interchange_Fee_c77ca46aa8.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-4af155f457240dea7dc8dc35",
+    "availability": "no_public_pdf",
+    "title": "NFS OC 339 NFS Service Availablity Report",
+    "proof": {
+      "key": "nfs:4330",
+      "title": "NFS | OC 339 | FY 19-20 | NFS Service Availablity Report (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_339_NFS_Service_Availablity_Report_5d0c6a16c7.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-0d59a789fe3e129ead94ca63",
+    "availability": "no_public_pdf",
+    "title": "NFS OC 309 Reduction in NFS ATM Switching Fees",
+    "proof": {
+      "key": "nfs:4362",
+      "title": "NFS | OC 309 | FY 18-19 | Reduction in NFS ATM Switching Fees (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_309_Reduction_in_NFS_ATM_switching_fees_1_6eeec43228.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-ddc0cca39f351b7a2dea436a",
+    "availability": "no_public_pdf",
+    "title": "NFS OC 278 2018 Settlement Holiday list",
+    "proof": {
+      "key": "nfs:4403",
+      "title": "NFS | OC 278 | FY 17-18 | 2018 Settlement Holiday List (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_278_2018_Settlement_Holiday_list_f52f03a6a2.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-21e08130d6b583352d82bb0e",
+    "availability": "no_public_pdf",
+    "title": "NFS OC 258 National Payments Excellence Awards 2017",
+    "proof": {
+      "key": "nfs:4387",
+      "title": "NFS | OC 258 | FY 17-18 | National Payments Excellence Awards 2017 (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_258_National_Payments_Excellence_Awards_2017_e794655ebd.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  },
+  {
+    "id": "npci-source-6abd7c006334d81cc8fd1579",
+    "availability": "no_public_pdf",
+    "title": "NFS OC 172 -NFS ATM Network - Process for handling transactions not settled in case of loss of data due to Disaster",
+    "proof": {
+      "key": "nfs:4264",
+      "title": "NFS | OC172 | FY 15-16 | NFS ATM Network - Process for handling transactions not settled in case of loss of data due to Disaster (withdrawn)",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "file_url": "https://www.npci.org.in/uploads/NFS_OC_172_NFS_ATM_Network_Process_for_handling_transactions_not_settled_in_case_of_loss_of_data_due_to_Disaster_47f5b28869.pdf",
+      "match": "exact_product_reference_year_subject"
+    }
+  }
+]

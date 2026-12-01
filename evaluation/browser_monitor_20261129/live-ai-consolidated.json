@@ -1,0 +1,49 @@
+{
+  "status": "completed",
+  "findings": [
+    {
+      "page": 5,
+      "quote": "This Consolidated Circular incorporates and combines the UPI Operating Circulars issued up to July 31, 2026.",
+      "statement": "The UPI Consolidated Circular incorporates and combines Operating Circulars issued up to a specific date."
+    },
+    {
+      "page": 5,
+      "quote": "Consolidated Circular does not alter any fee, charges, effective date, compliance timeline or technical requirement stated in Operating Circulars issued up to July 31, 2026.",
+      "statement": "The document explicitly states that it does not alter fees, charges, effective dates, compliance timelines, or technical requirements from earlier documents."
+    },
+    {
+      "page": 5,
+      "quote": "All Operating Circulars listed in Annexure G stand withdrawn by NPCI with immediate effect .",
+      "statement": "Earlier Operating Circulars listed in Annexure G are withdrawn with immediate effect."
+    },
+    {
+      "page": 5,
+      "quote": "The provisions of this Consolidated Circular shall be in addition to, and not in derogation of, the provisions of the PSS Act, 2007 and other extant Applicable Laws.",
+      "statement": "The provisions of the Consolidated Circular are additional to and not in derogation of the Payment and Settlement Systems Act, 2007."
+    },
+    {
+      "page": 5,
+      "quote": "In the event of any conflict between Consolidated Circular and any Applicable Laws, the relevant Applicable Laws shall govern and prevail.",
+      "statement": "In case of conflict between the Circular and Applicable Laws, the Applicable Laws prevail."
+    }
+  ],
+  "rejected_findings": 0,
+  "model": "qwen3.5:9b",
+  "source_sha256": "ebd3a2d464384f37d28ed918d0753656ab7a637b0ea96e63472bc1ba4f47318a",
+  "pages_examined": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "total_pages": 54,
+  "thin_pages": [],
+  "partial_text": true,
+  "note": "AI-assisted briefing; quotes resolve to extracted pages, but claims require human review. Not a comparison against earlier circulars. At most 8 pages / 10,000 characters were examined.",
+  "listing_fingerprint": "9eaaf2d139c514eaac1e9c580cfc207e78f6bacff34d7051aa6b408a0eafec8d",
+  "analysed_at": "2026-11-29T15:25:48.480657+00:00",
+  "elapsed_seconds": 14.67,
+  "key": "upi:3970"
+}

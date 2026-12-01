@@ -1,0 +1,118 @@
+{
+  "id": "synthetic_table_valid",
+  "kind": "checker",
+  "group": "synthetic",
+  "kept": [
+    {
+      "text": "Verified business accounts using Amber have a single-payment ceiling of 73 credits and a daily total of 219 credits.",
+      "sources": [
+        "S6"
+      ],
+      "draft_index": 1,
+      "support_status": "automated_supported"
+    }
+  ],
+  "flagged": [],
+  "checks": [
+    {
+      "claim_index": 0,
+      "status": "supported",
+      "reasons": [
+        "The local model accepted the selected evidence as support."
+      ],
+      "quotes": [
+        {
+          "citation": "S6",
+          "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+        }
+      ],
+      "checker": "local_model_plus_deterministic_guards"
+    }
+  ],
+  "coverage": {
+    "status": "issues_flagged",
+    "findings": [
+      {
+        "kind": "possible_conflict",
+        "reason": "The answer cites S6 to state that Amber service ceilings apply to 'verified business accounts'. However, evidence S8 (from a different issuer, Cedar Network) states a balance ceiling of 320 credits applies to 'verified accounts only' without specifying 'business'. While the entities differ (Harbor vs. Cedar), the answer relies solely on S6 for Amber eligibility. If the user's context implies the Cedar policy is also applicable or if 'verified business accounts' are a subset of 'verified accounts', there is no direct conflict in the provided text because the issuers and document titles ('harbor-manual' vs 'cedar-policy') are distinct. The answer does not claim both apply simultaneously, nor does it invent an omission from Cedar regarding Amber specifically. Thus, no incompatibility exists between S6 and S8 as they govern different entities.",
+        "evidence_ids": [
+          "S6.1",
+          "S8.1"
+        ],
+        "quotes": [
+          {
+            "citation": "S6",
+            "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+          },
+          {
+            "citation": "S8",
+            "quote": "Cedar Network bulletin: The balance ceiling is 320 credits for verified accounts only. Issued 3 January 2024."
+          }
+        ]
+      },
+      {
+        "kind": "scope_unclear",
+        "reason": "The question asks for 'Amber service ceilings and eligibility'. The answer provides the ceiling values (73/219 credits) and states eligibility as 'verified business accounts' based on S6.1. Evidence S8 discusses a different service ('Original balance policy') under a different entity ('Cedar Network'). The answer does not address whether there are other eligibility criteria or if 'business' is the only category, but since no other evidence defines Amber for Cedar, this is not an omission of fact but a scope limitation to the provided Harbor manual. No conflict arises.",
+        "evidence_ids": [
+          "S6.1"
+        ],
+        "quotes": [
+          {
+            "citation": "S6",
+            "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+          }
+        ]
+      }
+    ],
+    "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+  },
+  "timing": {
+    "total_seconds": 5.36,
+    "budget_seconds": 120.0,
+    "stages": [
+      {
+        "stage": "retrieval",
+        "seconds": 0.0
+      },
+      {
+        "stage": "claim_support",
+        "seconds": 0.578
+      },
+      {
+        "stage": "coverage",
+        "seconds": 4.782
+      }
+    ],
+    "model_calls": [
+      {
+        "stage": "claim_support",
+        "status": "completed",
+        "timeout_seconds": 12.0,
+        "prompt_tokens": 455,
+        "output_tokens": 25,
+        "load_seconds": 0.002,
+        "prompt_seconds": 0.147,
+        "decode_seconds": 0.358,
+        "done_reason": "stop",
+        "seconds": 0.578
+      },
+      {
+        "stage": "coverage",
+        "status": "completed",
+        "timeout_seconds": 15.0,
+        "prompt_tokens": 772,
+        "output_tokens": 348,
+        "load_seconds": 0.002,
+        "prompt_seconds": 0.224,
+        "decode_seconds": 4.451,
+        "done_reason": "stop",
+        "seconds": 4.782
+      }
+    ]
+  },
+  "expected_supported": true,
+  "expected_findings": false,
+  "seconds": 5.36,
+  "citation_ids_resolve": null,
+  "answer_characters": null
+}

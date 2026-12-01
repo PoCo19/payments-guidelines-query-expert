@@ -1,0 +1,458 @@
+Browser tab: 2, Title: "NPCI Circular Intelligence", URL: "http://127.0.0.1:8765/?view=monitor".
+1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=monitor
+	2 container product-navigation
+		3 link Description: NPCI Circular Intelligence home, Value: 127.0.0.1:8765/
+		4 text YOUR WORKSPACE
+		5 container Main navigation
+			6 button Ask a question
+			7 link Description: Understand a change, Value: 127.0.0.1:8765/work?kind=impact
+			8 link Description: Saved work, Value: 127.0.0.1:8765/work
+			9 button Document library
+			10 button Source updates
+			11 button (collapsed) Manage library & tools, Secondary Actions: Expand
+				12 text Manage library & tools
+			13 button About this project
+		14 text  Runs on your computer
+		15 text Research backed by circulars
+	16 container
+		17 container
+			18 text WORKSPACE /
+			19 text Source updates
+		20 text  Local AI assistant
+		21 container monitor
+			22 text KEEP THE LIBRARY CURRENT
+			23 heading Source updates, Value: 1
+				24 text Source updates
+			25 text Track new and updated NPCI circulars.
+			26 text Scheduled checks run while the app is open.
+			27 button (collapsed) How monitoring works, Secondary Actions: Expand
+				28 text How monitoring works
+			29 container monitor-settings
+				30 checkbox (settable, integer) Description: Scheduled checks enabled, Value: 1, ID: monitor-enabled
+				31 container
+					32 text Check interval (hours)
+					33 stepper (settable, integer) Check interval (hours), Value: 12, ID: monitor-interval
+				34 button Save schedule
+			35 button Check now, ID: monitor-check
+			36 button Refresh status, ID: monitor-refresh
+			37 text Last run: Completed · 11/30/2026, 9:20:26 PM. Next scheduled check: 12/1/2026, 9:19:29 AM
+			38 button (collapsed) Monitored NPCI pages and check status, Secondary Actions: Expand
+				39 text Monitored NPCI pages and check status
+			40 text 95 library records excluded as withdrawn. Original copies retained.
+			41 button (collapsed) Matching audit: 119 candidate pairs across 112 older records, Secondary Actions: Expand
+				42 text Matching audit: 119 candidate pairs across 112 older records
+			43 heading Discovered circulars, Value: 2
+				44 text Discovered circulars
+			45 container
+				46 text Search titles
+				47 text field (settable) Search titles, ID: monitor-query
+			48 container
+				49 text Product
+				50 pop up button (collapsed, settable) Product, Value: All products, ID: monitor-product, Secondary Actions: Expand
+					51 menu
+						52 (selected) All products
+						53 UPI
+						54 RuPay
+						55 AePS
+						56 BHIM Aadhaar
+						57 CTS
+						58 e-KYC Setu
+						59 e-RUPI
+						60 IMPS
+						61 NACH
+						62 NETC
+						63 NFS
+						64 Others
+			65 container
+				66 text Section
+				67 pop up button (collapsed, settable) Section, Value: All sections, ID: monitor-section, Secondary Actions: Expand
+					68 menu
+						69 (selected) All sections
+						70 Circulars
+						71 Consolidated
+						72 Cancelled / withdrawn
+						73 Not yet classified
+			74 container
+				75 text Discovery
+				76 pop up button (collapsed, settable) Discovery, Value: All records, ID: monitor-event, Secondary Actions: Expand
+					77 menu
+						78 (selected) All records
+						79 New since baseline
+						80 Changed listings
+						81 Initial baseline
+						82 Section verified
+			83 text 2344 matching listings; showing up to 50. Narrow by product or title.
+			84 container monitor-documents
+				85 container
+					86 text Others · Section verified Circulars
+					87 heading Value: 3, Third Party Risk Management | NPCI/2024-25/RMD/006 | Directions to member banks, NPCI partners on Managing Third Party Risks
+						88 text Third Party Risk Management | NPCI/2024-25/RMD/006 | Directions to member banks, NPCI partners on Managing Third Party Risks
+					89 text Last verified: 11/30/2026, 9:20:26 PM · Listed year: Not recorded
+					90 link Description: Official listing ↗, Value: npci.org.in/circulars/others
+					91 button Download and preview
+					92 button Analyse document
+				93 container
+					94 text NFS · Section verified Circulars
+					95 heading Product Compliance | 002 | F.Y. 24-25 | Initiation of Self Attestation for F.Y. 24-25, Value: 3
+						96 text Product Compliance | 002 | F.Y. 24-25 | Initiation of Self Attestation for F.Y. 24-25
+					97 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 24-25
+					98 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					99 button Download and preview
+					100 button Analyse document
+				101 container
+					102 text NFS · Section verified Circulars
+					103 heading NFS | OC 420 | FY 24-25 | Online reversal for failed ICCW transactions., Value: 3
+						104 text NFS | OC 420 | FY 24-25 | Online reversal for failed ICCW transactions.
+					105 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 24-25
+					106 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					107 button Download and preview
+					108 button Analyse document
+				109 container
+					110 text NFS · Section verified Circulars
+					111 heading RuPay | OC006 | FY 24-25 | Migration and implementation of Keyblock for RuPay and NFS Network, Value: 3
+						112 text RuPay | OC006 | FY 24-25 | Migration and implementation of Keyblock for RuPay and NFS Network
+					113 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 24-25
+					114 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					115 button Download and preview
+					116 button Analyse document
+				117 container
+					118 text NFS · Section verified Circulars
+					119 heading Product Compliance | 001 | FY 24-25 | Initiation of Self Attestation for Q4 FY 23-24, Value: 3
+						120 text Product Compliance | 001 | FY 24-25 | Initiation of Self Attestation for Q4 FY 23-24
+					121 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 24-25
+					122 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					123 button Download and preview
+					124 button Analyse document
+				125 container
+					126 text NFS · Section verified Circulars
+					127 heading Value: 3, Product Compliance | 006 | FY 23-24 | Initiation of Self-Attestation for Q3 F. Y. 2023-24 on New Product Compliance (PCOMP) Portal
+						128 text Product Compliance | 006 | FY 23-24 | Initiation of Self-Attestation for Q3 F. Y. 2023-24 on New Product Compliance (PCOMP) Portal
+					129 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 24-25
+					130 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					131 button Download and preview
+					132 button Analyse document
+				133 container
+					134 text NFS · Section verified Circulars
+					135 heading Value: 3, Product Compliance | 005 | FY 23-24 | New PCOMP (Product Compliance) Portal for Self-Attestation from F.Y. 2023-24 for Members/Participants
+						136 text Product Compliance | 005 | FY 23-24 | New PCOMP (Product Compliance) Portal for Self-Attestation from F.Y. 2023-24 for Members/Participants
+					137 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 23-24
+					138 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					139 button Download and preview
+					140 button Analyse document
+				141 container
+					142 text NFS · Section verified Circulars
+					143 heading Value: 3, Product Compliance | 002 | FY 23-24 | Self-attestation submission by internal audit or compliance function of member / participant
+						144 text Product Compliance | 002 | FY 23-24 | Self-attestation submission by internal audit or compliance function of member / participant
+					145 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 23-24
+					146 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					147 button Download and preview
+					148 button Analyse document
+				149 container
+					150 text NFS · Section verified Circulars
+					151 heading Initiation of Self Attestation for Q4 and General Compliance, Value: 3
+						152 text Initiation of Self Attestation for Q4 and General Compliance
+					153 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 23-24
+					154 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					155 button Download and preview
+					156 button Analyse document
+				157 container
+					158 text NFS · Section verified Circulars
+					159 heading Completion of Self Attestation on PCOMP Portal Q2 & Q3 FY 22-23, Value: 3
+						160 text Completion of Self Attestation on PCOMP Portal Q2 & Q3 FY 22-23
+					161 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 23-24
+					162 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					163 button Download and preview
+					164 button Analyse document
+				165 container
+					166 text NFS · Section verified Circulars
+					167 heading Circular on Launch of Self Attestation for FY 22-23, Value: 3
+						168 text Circular on Launch of Self Attestation for FY 22-23
+					169 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 22-23
+					170 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					171 button Download and preview
+					172 button Analyse document
+				173 container
+					174 text NFS · Section verified Circulars
+					175 heading NFS OC – 418 Customer complaint through NPCI website for NFS – ATM transactions, Value: 3
+						176 text NFS OC – 418 Customer complaint through NPCI website for NFS – ATM transactions
+					177 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 22-23
+					178 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					179 button Download and preview
+					180 button Analyse document
+				181 container
+					182 text NFS · Section verified Circulars
+					183 heading NPCI NFS OC No 417 - Enablement of ICCW tranactions on NFS ATM Network using UPI for authorization, Value: 3
+						184 text NPCI NFS OC No 417 - Enablement of ICCW tranactions on NFS ATM Network using UPI for authorization
+					185 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 22-23
+					186 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					187 button Download and preview
+					188 button Analyse document
+				189 container
+					190 text NFS · Section verified Circulars
+					191 heading NFS OC – 416 GST Dispute Resolution in NFS BCS, Value: 3
+						192 text NFS OC – 416 GST Dispute Resolution in NFS BCS
+					193 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 22-23
+					194 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					195 button Download and preview
+					196 button Analyse document
+				197 container
+					198 text NFS · Section verified Circulars
+					199 heading NFS OC 415 NFS – BIN Addition & Maintenance – 6/8 digit BINs, Value: 3
+						200 text NFS OC 415 NFS – BIN Addition & Maintenance – 6/8 digit BINs
+					201 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 22-23
+					202 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					203 button Download and preview
+					204 button Analyse document
+				205 container
+					206 text NFS · Section verified Circulars
+					207 heading NFS OC 414_ATM Network EMV migration, Value: 3
+						208 text NFS OC 414_ATM Network EMV migration
+					209 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					210 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					211 button Download and preview
+					212 button Analyse document
+				213 container
+					214 text NFS · Section verified Circulars
+					215 heading Value: 3, NFS OC 412 NFS Service availability report - Oct'21NFS uptime details are available under a separate section
+						216 text NFS OC 412 NFS Service availability report - Oct'21NFS uptime details are available under a separate section
+					217 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					218 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				219 container
+					220 text NFS · Section verified Circulars
+					221 heading NFS OC 411 NFS Service availability report - Sept'21, Value: 3
+						222 text NFS OC 411 NFS Service availability report - Sept'21
+					223 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					224 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				225 container
+					226 text NFS · Section verified Circulars
+					227 heading NFS OC 410 NFS – Fallback Transactions, Value: 3
+						228 text NFS OC 410 NFS – Fallback Transactions
+					229 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					230 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					231 button Download and preview
+					232 button Analyse document
+				233 container
+					234 text NFS · Section verified Circulars
+					235 heading NFS OC 409 NFS Service availability report - Aug'21', Value: 3
+						236 text NFS OC 409 NFS Service availability report - Aug'21'
+					237 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					238 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				239 container
+					240 text NFS · Section verified Circulars
+					241 heading NFS OC 408 NFS - Onboarding of non-bank Full KYC PPIs, Value: 3
+						242 text NFS OC 408 NFS - Onboarding of non-bank Full KYC PPIs
+					243 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					244 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					245 button Download and preview
+					246 button Analyse document
+				247 container
+					248 text NFS · Section verified Circulars
+					249 heading NFS OC 407 NFS - Mandatory Implementation of MACing for card transactions routed through NPCI, Value: 3
+						250 text NFS OC 407 NFS - Mandatory Implementation of MACing for card transactions routed through NPCI
+					251 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					252 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					253 button Download and preview
+					254 button Analyse document
+				255 container
+					256 text NFS · Section verified Circulars
+					257 heading NFS OC 406 NFS Service availability report - Jul'21', Value: 3
+						258 text NFS OC 406 NFS Service availability report - Jul'21'
+					259 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					260 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				261 container
+					262 text NFS · Section verified Circulars
+					263 heading Value: 3, NFS OC 405 Setting of transaction limit below Rs. 10,000 for Off-us transactions routed through NFS Network
+						264 text NFS OC 405 Setting of transaction limit below Rs. 10,000 for Off-us transactions routed through NFS Network
+					265 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					266 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					267 button Download and preview
+					268 button Analyse document
+				269 container
+					270 text NFS · Section verified Circulars
+					271 heading NFS OC 404 Acceptance of RuPay International Cards at ATMs of NSBL, Value: 3
+						272 text NFS OC 404 Acceptance of RuPay International Cards at ATMs of NSBL
+					273 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					274 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				275 container
+					276 text NFS · Section verified Circulars
+					277 heading NFS OC 403 NFS ATM Network - Revision of Interchange Fee, Value: 3
+						278 text NFS OC 403 NFS ATM Network - Revision of Interchange Fee
+					279 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					280 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				281 container
+					282 text NFS · Section verified Circulars
+					283 heading NFS OC 402 NFS Service availability report - Jun'21', Value: 3
+						284 text NFS OC 402 NFS Service availability report - Jun'21'
+					285 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					286 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				287 container
+					288 text NFS · Section verified Circulars
+					289 heading NFS OC 401 NFS RuPay members to implement MACing before 30 Sep 21, Value: 3
+						290 text NFS OC 401 NFS RuPay members to implement MACing before 30 Sep 21
+					291 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					292 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					293 button Download and preview
+					294 button Analyse document
+				295 container
+					296 text NFS · Section verified Circulars
+					297 heading NFS OC 400 NFS ATM Network Changes in (BCS) related to Harmonisation of Turn Around Time (TAT), Value: 3
+						298 text NFS OC 400 NFS ATM Network Changes in (BCS) related to Harmonisation of Turn Around Time (TAT)
+					299 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					300 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					301 button Download and preview
+					302 button Analyse document
+				303 container
+					304 text NFS · Section verified Circulars
+					305 heading NFS OC 399 NFS ATM Network Implementation of 4 Settlements, Value: 3
+						306 text NFS OC 399 NFS ATM Network Implementation of 4 Settlements
+					307 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					308 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					309 button Download and preview
+					310 button Analyse document
+				311 container
+					312 text NFS · Section verified Circulars
+					313 heading NFS OC 398 UDIR Enhancing complaint handling and resolution process for NFS ATM transactions, Value: 3
+						314 text NFS OC 398 UDIR Enhancing complaint handling and resolution process for NFS ATM transactions
+					315 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					316 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					317 button Download and preview
+					318 button Analyse document
+				319 container
+					320 text NFS · Section verified Circulars
+					321 heading NFS OC 397 NFS Service availability report - May'21', Value: 3
+						322 text NFS OC 397 NFS Service availability report - May'21'
+					323 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					324 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				325 container
+					326 text NFS · Section verified Circulars
+					327 heading NFS OC 396 NFS compliance to RuPay Specification, Value: 3
+						328 text NFS OC 396 NFS compliance to RuPay Specification
+					329 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					330 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					331 button Download and preview
+					332 button Analyse document
+				333 container
+					334 text NFS · Section verified Circulars
+					335 heading NFS OC 395 NFS Service availability report - Apr'21', Value: 3
+						336 text NFS OC 395 NFS Service availability report - Apr'21'
+					337 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					338 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				339 container
+					340 text NFS · Section verified Circulars
+					341 heading NFS OC No 394_ Implementation of 4 settlements, Value: 3
+						342 text NFS OC No 394_ Implementation of 4 settlements
+					343 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					344 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					345 button Download and preview
+					346 button Analyse document
+				347 container
+					348 text NFS · Section verified Circulars
+					349 heading NFS OC 393 NFS Service availability report - Mar'21', Value: 3
+						350 text NFS OC 393 NFS Service availability report - Mar'21'
+					351 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					352 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				353 container
+					354 text NFS · Section verified Circulars
+					355 heading NFS OC 392 NFS Service availability report - Feb'21', Value: 3
+						356 text NFS OC 392 NFS Service availability report - Feb'21'
+					357 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					358 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				359 container
+					360 text NFS · Section verified Circulars
+					361 heading NFS _OC 391 (Guidelines for Self-attestation by members), Value: 3
+						362 text NFS _OC 391 (Guidelines for Self-attestation by members)
+					363 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					364 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					365 button Download and preview
+					366 button Analyse document
+				367 container
+					368 text NFS · Section verified Circulars
+					369 heading NFS OC 390 NFS Service availability report - Jan'21', Value: 3
+						370 text NFS OC 390 NFS Service availability report - Jan'21'
+					371 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					372 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				373 container
+					374 text NFS · Section verified Circulars
+					375 heading NFS _OC 389 (Adherence to NPCI guidelines by members), Value: 3
+						376 text NFS _OC 389 (Adherence to NPCI guidelines by members)
+					377 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22
+					378 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					379 button Download and preview
+					380 button Analyse document
+				381 container
+					382 text NFS · Section verified Circulars
+					383 heading NFS OC 388 NFS Service availability report - Dec'20', Value: 3
+						384 text NFS OC 388 NFS Service availability report - Dec'20'
+					385 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 21-22 Public document unavailable; contents have not been analysed.
+					386 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				387 container
+					388 text NFS · Section verified Circulars
+					389 heading Circular 387 - Migration to DKE by 31st Jan 2021, Value: 3
+						390 text Circular 387 - Migration to DKE by 31st Jan 2021
+					391 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 20-21
+					392 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					393 button Download and preview
+					394 button Analyse document
+				395 container
+					396 text NFS · Section verified Circulars
+					397 heading Circular 386 - Aeps, NFS & Rupay - Posting of settlement, Value: 3
+						398 text Circular 386 - Aeps, NFS & Rupay - Posting of settlement
+					399 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 20-21
+					400 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					401 button Download and preview
+					402 button Analyse document
+				403 container
+					404 text NFS · Section verified Circulars
+					405 heading NFS OC 385 NFS Service availability report - Nov'20', Value: 3
+						406 text NFS OC 385 NFS Service availability report - Nov'20'
+					407 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 20-21 Public document unavailable; contents have not been analysed.
+					408 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				409 container
+					410 text NFS · Section verified Circulars
+					411 heading Circular 384 - NFS Network - Changes in Bharat Clearing and Settlement, Value: 3
+						412 text Circular 384 - NFS Network - Changes in Bharat Clearing and Settlement
+					413 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 20-21
+					414 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					415 button Download and preview
+					416 button Analyse document
+				417 container
+					418 text NFS · Section verified Circulars
+					419 heading Circular 383 - Migration of magstripe only cards to EMV cards, Value: 3
+						420 text Circular 383 - Migration of magstripe only cards to EMV cards
+					421 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 20-21
+					422 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					423 button Download and preview
+					424 button Analyse document
+				425 container
+					426 text NFS · Section verified Circulars
+					427 heading Circular 382 - NFS - Adherence to NFS Operating and Settlement Guidelines, Value: 3
+						428 text Circular 382 - NFS - Adherence to NFS Operating and Settlement Guidelines
+					429 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 20-21
+					430 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					431 button Download and preview
+					432 button Analyse document
+				433 container
+					434 text NFS · Section verified Circulars
+					435 heading NFS OC 381 NFS Service availability report - Oct'20', Value: 3
+						436 text NFS OC 381 NFS Service availability report - Oct'20'
+					437 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 20-21 Public document unavailable; contents have not been analysed.
+					438 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+				439 container
+					440 text NFS · Section verified Circulars
+					441 heading Circular 380 - NFS - Addendum to OC 328 NFS ATM Network Connectivity With Roya, Value: 3
+						442 text Circular 380 - NFS - Addendum to OC 328 NFS ATM Network Connectivity With Roya
+					443 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 20-21
+					444 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					445 button Download and preview
+					446 button Analyse document
+				447 container
+					448 text NFS · Section verified Circulars
+					449 heading Circular 379 - NFS - Mandatory Migration to Dynamic Key Exchange Before 31, Value: 3
+						450 text Circular 379 - NFS - Mandatory Migration to Dynamic Key Exchange Before 31
+					451 text Last verified: 11/30/2026, 9:20:24 PM · Listed year: FY 20-21
+					452 link Description: Official listing ↗, Value: npci.org.in/circulars/nfs
+					453 button Download and preview
+					454 button Analyse document
+		455 text NPCI CIRCULAR INTELLIGENCE Capstone project
+
+The focused UI element is 1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=monitor

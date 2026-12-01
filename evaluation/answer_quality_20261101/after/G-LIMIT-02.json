@@ -1,0 +1,2156 @@
+{
+  "id": "G-LIMIT-02",
+  "kind": "query",
+  "group": "additional_real",
+  "request": {
+    "mode": "generate",
+    "method": "hybrid",
+    "rerank": true,
+    "answer_style": "auto",
+    "query": "Do the higher UPI merchant limits under OC 185B apply to every merchant and P2P transfer, and can banks set lower limits?"
+  },
+  "result": {
+    "answer_blocks": [
+      {
+        "type": "paragraph",
+        "claims": [
+          {
+            "text": "The higher UPI merchant limits under OC 185B do not apply to every merchant or P2P transfer; they are restricted to merchants categorized as 'Verified Merchant' within specific categories listed in Annexure I.",
+            "sources": [
+              "S2",
+              "S4",
+              "S5"
+            ],
+            "draft_index": 1,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "The enhanced per-transaction limits under OC 185B do not apply to P2P transfers, which continue to be governed by extant guidelines rather than the new higher limits.",
+            "sources": [
+              "S5"
+            ],
+            "draft_index": 2,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "Member banks retain the discretion to set their internal limits lower than the NPCI-prescribed ceilings based on their internal policies.",
+            "sources": [
+              "S1",
+              "S7"
+            ],
+            "draft_index": 3,
+            "support_status": "automated_supported"
+          }
+        ]
+      }
+    ],
+    "answer_style": "auto",
+    "formatting_source": "model_layout",
+    "flagged_claims": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S2",
+            "quote": "1. The enhanced limits shall be applicable for merchants which are categorised as ‘Verified Merchant’."
+          },
+          {
+            "citation": "S4",
+            "quote": "### Annexure I 1. Below are the categories where higher limits are extended | Sr No | Categories | Merchant Category/Identifier | Enhanced Limits | Cumulative Limits (24 hrs) * | |---|---|---|---|---| | 1 | Capital Market | 6211 | ₹5 Lakh | ₹10 Lakh | | 2 | Insurance | 5960; 6300; 6529 | ₹5 Lakh for each listed MCC | ₹10 Lakh | | 3 | Government e-Market Place (EMD Payments) | 9311 | ₹5 Lakh | ₹10 Lakh | | 4 | Travel | 4722 | ₹5 Lakh | ₹10 Lakh | | 5 | Credit Card Bill Payments | 5413 | ₹5 Lakh | ₹6 Lakh | | 6 | Collections | 7322 | ₹5 Lakh | ₹10 Lakh | | 7 | Business/Merchant (Including Pre-Approved Payments) | Payer MCC shall not be 0000 and Purpose Code — 20 or 15 | ₹5 Lakh | NA | | 8 | Jewellery | 5944 | ₹2 Lakh | ₹6 Lakh | | 9 | FX Retail use case with BBPS Platform | MCC-6012; Purpose Code — BF (New Purpose Code for regular UPI transaction); Purpose Code — 01 (For One Time Mandate) | ₹5 Lakh | ₹5 Lakh | | 10 | Digital Account Opening for Term Deposits | 7410 (New MCC) | ₹5 Lakh | ₹5"
+          },
+          {
+            "citation": "S5",
+            "quote": "4. The per transaction limit for P2P shall continue as per the extant guidelines. Member, Apps and PSPs take note of the above enhancement, undertake requisite changes and ensure the compliance with the same by 15\" September 2025. Yours Sincerely, SD/- Sourabh Tomar Head UPI Product 10014, The Capital, B Wing, 10\" Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 O51- a T: +91 22 40009100 F: +91 22 40009101 Together ‘om contacti@npci.org.in www.npci.org.in WeBuild woe CIN: U74990MH2008NPL189067"
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 1,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S5",
+            "quote": "4. The per transaction limit for P2P shall continue as per the extant guidelines. Member, Apps and PSPs take note of the above enhancement, undertake requisite changes and ensure the compliance with the same by 15\" September 2025. Yours Sincerely, SD/- Sourabh Tomar Head UPI Product 10014, The Capital, B Wing, 10\" Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 O51- a T: +91 22 40009100 F: +91 22 40009101 Together ‘om contacti@npci.org.in www.npci.org.in WeBuild woe CIN: U74990MH2008NPL189067"
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 2,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S1",
+            "quote": "3. Member banks may continue to be provided the discretion to set their internal limits based on their internal policy, within the overall ceilings prescribed by NPCI."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      }
+    ],
+    "mode": "generate",
+    "retrieval_trace": {
+      "route": "clause",
+      "scope": "related",
+      "seed_chunk_ids": [
+        "2025-OC-185B:p1:v3c1",
+        "2023-UPI-181:p1:v3c6",
+        "2023-UPI-181:p1:v3c1",
+        "2025-OC-185B:p1:v3c4",
+        "2024-OC-76A:p1:v3c1",
+        "2025-OC-185B:p1:v3c3",
+        "2025-OC-185B:p1:v3c2",
+        "2025-OC-185B:p2:v3c1",
+        "2025-OC-185B:p1:v3c5"
+      ],
+      "included_chunk_ids": [
+        "2025-OC-185B:p1:v3c4",
+        "2025-OC-185B:p1:v3c2",
+        "2024-OC-185A:p2:v3c1",
+        "2025-OC-185B:p2:v3c1",
+        "2025-OC-185B:p1:v3c5",
+        "2024-OC-185A:p1:v3c1",
+        "2025-OC-185B:p2:v3c3",
+        "2023-UPI-185:p1:v3c1",
+        "2024-OC-185A:p1:v3c3",
+        "2025-OC-185B:p1:v3c1",
+        "2023-UPI-181:p1:v3c6",
+        "2023-UPI-181:p1:v3c1",
+        "2024-OC-76A:p1:v3c1",
+        "2025-OC-185B:p1:v3c3",
+        "2023-UPI-181:p2:v3c1",
+        "2023-UPI-181:p1:v3c5",
+        "2023-UPI-181:p1:v3c2",
+        "2024-OC-76A:p1:v3c2"
+      ],
+      "evidence_characters": 17504,
+      "character_budget": 18000,
+      "max_reference_hops": 1,
+      "notes": [
+        "Graph-assisted retrieval: source-anchored proposed links; independent review is pending. Preserve each requirement's scope and effective date. A partial amendment does not replace the entire original circular. Current applicability beyond the indexed sources is unverified.",
+        "Graph scope caution: Distinguish transaction limits from cumulative 24-hour limits and retain verified-merchant and bank-policy conditions.",
+        "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+        "Research entity was not specified. Source-specific applicability must remain explicit in the answer."
+      ],
+      "document_coverage": {},
+      "requested_circulars": [
+        "185B"
+      ],
+      "reranker": {
+        "enabled": true,
+        "model": "Xenova/ms-marco-MiniLM-L-6-v2@a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+        "candidate_count": 65,
+        "elapsed_ms": 1412
+      },
+      "candidate_stages": {
+        "before_rerank": [
+          "2023-UPI-181:p1:v3c1",
+          "2025-OC-185B:p1:v3c4",
+          "2024-OC-76A:p1:v3c1",
+          "2024-OC-181B:p1:v3c1",
+          "2025-OC-76C:p1:v3c1",
+          "2023-UPI-181:p1:v3c2",
+          "2025-OC-185B:p1:v3c2",
+          "2024-OC-192:p1:v3c2",
+          "npci-source-73ba99fec7a4903047b423ad:p2:v3c1",
+          "npci-source-1ab364443958f0c6fcad0acf:p2:v3c1",
+          "2025-OC-185B:p2:v3c1",
+          "2025-OC-185B:p1:v3c1",
+          "npci-source-1ab364443958f0c6fcad0acf:p1:v3c1",
+          "rbi:ppi:2026-09-30:p1:v3c35",
+          "2025-OC-220:p1:v3c1",
+          "2024-OC-192:p1:v3c1",
+          "npci-source-fac89a630609a0abd2f5e3d7:p1:v3c3",
+          "2026-OC-177A:p1:v3c2",
+          "npci-source-b1b6097e6791700269cddedb:p1:v3c2",
+          "npci-source-b1b6097e6791700269cddedb:p1:v3c3",
+          "2023-UPI-170:p1:v3c6",
+          "2025-OC-169A:p1:v3c2",
+          "2023-UPI-181:p1:v3c3",
+          "npci-source-1ab364443958f0c6fcad0acf:p1:v3c4",
+          "2025-OC-185B:p1:v3c5",
+          "2023-UPI-181:p1:v3c4",
+          "2023-UPI-181:p1:v3c6",
+          "npci-source-b1b6097e6791700269cddedb:p1:v3c5",
+          "2023-UPI-185:p1:v3c2",
+          "2023-UPI-169:p1:v3c2",
+          "2023-UPI-151A:p3:v3c1",
+          "2025-OC-185B:p1:v3c3",
+          "npci-source-2ffbcb8ad231542144c9ef78:p5:v3c3",
+          "npci-source-fac89a630609a0abd2f5e3d7:p1:v3c1",
+          "npci-source-96fc3cf3e8f092b5130e9de9:p1:v3c1",
+          "npci-source-4e6fac099b791778ded35153:p1:v3c1",
+          "npci-source-389d88ae5ca1261c992bdc86:p8:v3c3",
+          "npci-source-78da67a403ad4716255e68d3:p2:v3c4",
+          "2025-OC-216:p1:v3c3",
+          "2025-OC-76C:p2:v3c1",
+          "npci-source-1ab364443958f0c6fcad0acf:p1:v3c3",
+          "npci-source-9c7b5f01193a8e2a82195b29:p1:v3c1",
+          "npci-source-389d88ae5ca1261c992bdc86:p8:v3c2",
+          "2023-UPI-185:p1:v3c4",
+          "2023-UPI-185:p1:v3c3",
+          "npci-source-8b93b338bd0612fe31cd63b5:p2:v3c2",
+          "2025-OC-185B:p2:v3c3",
+          "2023-UPI-185:p1:v3c1",
+          "2023-UPI-182:p1:v3c3",
+          "npci-source-fb687abd7a71326e00be7dda:p8:v3c2",
+          "2024-OC-185A:p1:v3c2",
+          "npci-source-389d88ae5ca1261c992bdc86:p10:v3c3",
+          "2024-OC-192:p1:v3c3",
+          "npci-source-b44e66c8659d4494f0466bdc:p7:v3c1",
+          "2023-UPI-169:p1:v3c1",
+          "npci-source-389d88ae5ca1261c992bdc86:p11:v3c2",
+          "npci-source-ff6f514f4ed2beca05106383:p1:v3c1",
+          "npci-source-c105a071f13b68399a188b87:p3:v3c3",
+          "rbi:e-mandates:2026-04-21:p1:v3c7",
+          "npci-source-c105a071f13b68399a188b87:p3:v3c7",
+          "2026-OC-186A:p1:v3c4",
+          "npci-source-389d88ae5ca1261c992bdc86:p10:v3c2",
+          "2023-UPI-171:p2:v3c6",
+          "npci-source-fea8ded15ee5dfe3dd119318:p8:v3c1",
+          "2025-OC-185B:p2:v3c2"
+        ],
+        "after_rerank": [
+          "2025-OC-185B:p1:v3c3",
+          "2025-OC-185B:p1:v3c2",
+          "2025-OC-185B:p1:v3c4",
+          "2025-OC-185B:p2:v3c1",
+          "2025-OC-185B:p1:v3c5",
+          "2025-OC-185B:p2:v3c3",
+          "2025-OC-185B:p1:v3c1",
+          "2024-OC-185A:p1:v3c2",
+          "2023-UPI-181:p1:v3c1",
+          "2025-OC-185B:p2:v3c2",
+          "2024-OC-181B:p1:v3c1",
+          "2023-UPI-181:p1:v3c2",
+          "2024-OC-192:p1:v3c1",
+          "2026-OC-177A:p1:v3c2",
+          "2024-OC-192:p1:v3c2",
+          "2024-OC-76A:p1:v3c1",
+          "2024-OC-192:p1:v3c3",
+          "npci-source-b1b6097e6791700269cddedb:p1:v3c2",
+          "npci-source-c105a071f13b68399a188b87:p3:v3c3",
+          "npci-source-c105a071f13b68399a188b87:p3:v3c7",
+          "2023-UPI-181:p1:v3c6",
+          "2025-OC-76C:p1:v3c1",
+          "2023-UPI-185:p1:v3c1",
+          "2023-UPI-182:p1:v3c3",
+          "npci-source-1ab364443958f0c6fcad0acf:p2:v3c1",
+          "2023-UPI-169:p1:v3c2",
+          "npci-source-78da67a403ad4716255e68d3:p2:v3c4",
+          "npci-source-4e6fac099b791778ded35153:p1:v3c1",
+          "2023-UPI-169:p1:v3c1",
+          "npci-source-b1b6097e6791700269cddedb:p1:v3c3",
+          "2025-OC-76C:p2:v3c1",
+          "2023-UPI-185:p1:v3c4",
+          "2025-OC-220:p1:v3c1",
+          "npci-source-96fc3cf3e8f092b5130e9de9:p1:v3c1",
+          "2023-UPI-151A:p3:v3c1",
+          "npci-source-ff6f514f4ed2beca05106383:p1:v3c1",
+          "2023-UPI-185:p1:v3c2",
+          "npci-source-1ab364443958f0c6fcad0acf:p1:v3c1",
+          "npci-source-b1b6097e6791700269cddedb:p1:v3c5",
+          "2023-UPI-181:p1:v3c4",
+          "npci-source-1ab364443958f0c6fcad0acf:p1:v3c3",
+          "2023-UPI-181:p1:v3c3",
+          "npci-source-73ba99fec7a4903047b423ad:p2:v3c1",
+          "npci-source-fac89a630609a0abd2f5e3d7:p1:v3c1",
+          "npci-source-fac89a630609a0abd2f5e3d7:p1:v3c3",
+          "2023-UPI-170:p1:v3c6",
+          "2023-UPI-171:p2:v3c6",
+          "2023-UPI-185:p1:v3c3",
+          "npci-source-9c7b5f01193a8e2a82195b29:p1:v3c1",
+          "npci-source-2ffbcb8ad231542144c9ef78:p5:v3c3",
+          "2025-OC-169A:p1:v3c2",
+          "rbi:ppi:2026-09-30:p1:v3c35",
+          "npci-source-1ab364443958f0c6fcad0acf:p1:v3c4",
+          "npci-source-389d88ae5ca1261c992bdc86:p8:v3c3",
+          "2026-OC-186A:p1:v3c4",
+          "2025-OC-216:p1:v3c3",
+          "npci-source-fea8ded15ee5dfe3dd119318:p8:v3c1",
+          "npci-source-389d88ae5ca1261c992bdc86:p8:v3c2",
+          "npci-source-389d88ae5ca1261c992bdc86:p10:v3c3",
+          "npci-source-8b93b338bd0612fe31cd63b5:p2:v3c2",
+          "npci-source-fb687abd7a71326e00be7dda:p8:v3c2",
+          "npci-source-389d88ae5ca1261c992bdc86:p10:v3c2",
+          "npci-source-b44e66c8659d4494f0466bdc:p7:v3c1",
+          "npci-source-389d88ae5ca1261c992bdc86:p11:v3c2",
+          "rbi:e-mandates:2026-04-21:p1:v3c7"
+        ],
+        "protected_seed_ids": [
+          "2025-OC-185B:p1:v3c1",
+          "2023-UPI-181:p1:v3c6",
+          "2023-UPI-181:p1:v3c1",
+          "2025-OC-185B:p1:v3c4",
+          "2024-OC-76A:p1:v3c1"
+        ],
+        "topic_query": "Do the higher UPI merchant limits under   apply to every merchant and P2P transfer, and can banks set lower limits?",
+        "table_focus_ids": [],
+        "phase_focus_ids": [],
+        "overview_change_ids": [],
+        "phase_companion_ids": []
+      },
+      "retrieval_seed_policy": "balanced",
+      "research_policy": "publisher_neutral_v2",
+      "followup_query": null,
+      "query_plan": {
+        "query": "Do the higher UPI merchant limits under OC 185B apply to every merchant and P2P transfer, and can banks set lower limits?",
+        "entity": "",
+        "entity_basis": "unspecified",
+        "requested_aspects": [
+          "applicability",
+          "limits"
+        ],
+        "product_filter": null,
+        "issue_date_cutoff": null,
+        "selected_document_ids": [],
+        "focus_terms": [
+          "185b",
+          "banks",
+          "every",
+          "higher",
+          "limits",
+          "lower",
+          "merchant",
+          "oc",
+          "p2p",
+          "set",
+          "transfer",
+          "under",
+          "upi"
+        ],
+        "note": "Entity is research context, not an automatic legal-applicability decision. Unknown metadata stays eligible."
+      },
+      "evidence_map": [
+        {
+          "citation": "S1",
+          "document_id": "2025-OC-185B",
+          "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2025-08-28",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "targeted_currency_correction_ai_visual_check",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S2",
+          "document_id": "2025-OC-185B",
+          "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2025-08-28",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "targeted_currency_correction_ai_visual_check",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S3",
+          "document_id": "2024-OC-185A",
+          "title": "Addendum to OC 185 - Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "limits",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2024-08-24",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S4",
+          "document_id": "2025-OC-185B",
+          "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Annexure I",
+          "aspects": [
+            "requirements",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2025-08-28",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "source_image_checked_transcription",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S5",
+          "document_id": "2025-OC-185B",
+          "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2025-08-28",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "targeted_currency_correction_ai_visual_check",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S6",
+          "document_id": "2024-OC-185A",
+          "title": "Addendum to OC 185 - Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2024-08-24",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S7",
+          "document_id": "2025-OC-185B",
+          "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Annexure I",
+          "aspects": [
+            "requirements",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2025-08-28",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "source_image_checked_transcription",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S8",
+          "document_id": "2023-UPI-185",
+          "title": "Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2023-12-19",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S9",
+          "document_id": "2024-OC-185A",
+          "title": "Addendum to OC 185 - Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {},
+          "issue_date": "2024-08-24",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S10",
+          "document_id": "2025-OC-185B",
+          "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2025-08-28",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "targeted_currency_correction_ai_visual_check",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S11",
+          "document_id": "2023-UPI-181",
+          "title": "Compliance to Merchant Onboarding in UPI and Usage Limits",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2023-11-16",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "source_image_checked_transcription",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S12",
+          "document_id": "2023-UPI-181",
+          "title": "Compliance to Merchant Onboarding in UPI and Usage Limits",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "limits",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2023-11-16",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "source_image_checked_transcription",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S13",
+          "document_id": "2024-OC-76A",
+          "title": "Revision in transaction limits based on Merchant & transaction types",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2024-03-12",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S14",
+          "document_id": "2025-OC-185B",
+          "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2025-08-28",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "targeted_currency_correction_ai_visual_check",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S15",
+          "document_id": "2023-UPI-181",
+          "title": "Compliance to Merchant Onboarding in UPI and Usage Limits",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2023-11-16",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S16",
+          "document_id": "2023-UPI-181",
+          "title": "Compliance to Merchant Onboarding in UPI and Usage Limits",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2023-11-16",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "source_image_checked_transcription",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S17",
+          "document_id": "2023-UPI-181",
+          "title": "Compliance to Merchant Onboarding in UPI and Usage Limits",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "definitions",
+            "limits",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2023-11-16",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "source_image_checked_transcription",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S18",
+          "document_id": "2024-OC-76A",
+          "title": "Revision in transaction limits based on Merchant & transaction types",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "timing"
+          ],
+          "applicability": {},
+          "issue_date": "2024-03-12",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        }
+      ],
+      "aspect_coverage": [
+        {
+          "aspect": "applicability",
+          "label": "Applicability",
+          "citations": [
+            "S2",
+            "S6",
+            "S8",
+            "S9",
+            "S10",
+            "S13",
+            "S14"
+          ],
+          "status": "passages_found"
+        },
+        {
+          "aspect": "limits",
+          "label": "Limits and thresholds",
+          "citations": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "S10",
+            "S12",
+            "S13",
+            "S14",
+            "S17"
+          ],
+          "status": "passages_found"
+        }
+      ],
+      "coverage_basis": "Heuristic passage labels; finding a passage does not prove completeness or legal applicability.",
+      "graph_context": {
+        "status": "active",
+        "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+        "topics": [
+          "upi_category_limits_185"
+        ],
+        "max_hops": 2,
+        "max_graph_chunks": 12,
+        "relationships": [
+          {
+            "from_id": "2025-OC-185B",
+            "to_id": "2024-OC-185A",
+            "type": "references",
+            "evidence_anchor": "limits_ref",
+            "review_status": "proposed_ai_assisted"
+          },
+          {
+            "from_id": "2024-OC-185A",
+            "to_id": "2023-UPI-185",
+            "type": "references",
+            "evidence_anchor": "limits_tax",
+            "review_status": "proposed_ai_assisted"
+          }
+        ],
+        "expected_anchor_ids": [
+          "limits_hospital",
+          "limits_tax",
+          "limits_tax_mcc",
+          "limits_annex",
+          "limits_ref",
+          "limits_verified",
+          "limits_bank",
+          "limits_p2p",
+          "limits_capital",
+          "limits_cc",
+          "limits_gem",
+          "limits_cumulative"
+        ],
+        "source_gaps": [],
+        "cautions": [
+          "Distinguish transaction limits from cumulative 24-hour limits and retain verified-merchant and bank-policy conditions."
+        ],
+        "review_status": "proposed_ai_assisted",
+        "limitation": "Proposed links guide source retrieval only. No automatic supersession or current-applicability decision.",
+        "anchor_coverage": [
+          {
+            "anchor_id": "limits_hospital",
+            "document_id": "2023-UPI-185",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_tax",
+            "document_id": "2024-OC-185A",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_tax_mcc",
+            "document_id": "2024-OC-185A",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_annex",
+            "document_id": "2024-OC-185A",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_ref",
+            "document_id": "2025-OC-185B",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_verified",
+            "document_id": "2025-OC-185B",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_bank",
+            "document_id": "2025-OC-185B",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_p2p",
+            "document_id": "2025-OC-185B",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_capital",
+            "document_id": "2025-OC-185B",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_cc",
+            "document_id": "2025-OC-185B",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_gem",
+            "document_id": "2025-OC-185B",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "limits_cumulative",
+            "document_id": "2025-OC-185B",
+            "page": 2,
+            "included": true
+          }
+        ],
+        "complete_within_pilot": true
+      }
+    },
+    "sources": [
+      {
+        "id": "2025-OC-185B:p1:v3c4",
+        "document_id": "2025-OC-185B",
+        "page": 1,
+        "text": "3. Member banks may continue to be provided the discretion to set their internal limits based on their internal policy, within the overall ceilings prescribed by NPCI.",
+        "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+        "circular_number": "185B",
+        "series": "UPI",
+        "issue_date": "2025-08-28",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No185_B_FY_2025_26_Addendum_to_OC_185_A_Implementation_of_higher_per_transaction_limit_for_specific_categories_in_UPI_ba517a0902.pdf",
+        "method": "ocr",
+        "review_status": "targeted_currency_correction_ai_visual_check",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 167,
+        "end_word": 194,
+        "section_id": "2025-OC-185B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "3.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-185B:p1:v3c3",
+        "next_chunk_id": "2025-OC-185B:p1:v3c5",
+        "feature_ids": [],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "limits_bank",
+        "graph_scope": [
+          "Member banks retain discretion within network ceilings"
+        ],
+        "citation": "S1",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "limits_bank",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "limits"
+        ]
+      },
+      {
+        "id": "2025-OC-185B:p1:v3c2",
+        "document_id": "2025-OC-185B",
+        "page": 1,
+        "text": "1. The enhanced limits shall be applicable for merchants which are categorised as ‘Verified Merchant’.",
+        "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+        "circular_number": "185B",
+        "series": "UPI",
+        "issue_date": "2025-08-28",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No185_B_FY_2025_26_Addendum_to_OC_185_A_Implementation_of_higher_per_transaction_limit_for_specific_categories_in_UPI_ba517a0902.pdf",
+        "method": "ocr",
+        "review_status": "targeted_currency_correction_ai_visual_check",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 116,
+        "end_word": 131,
+        "section_id": "2025-OC-185B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-185B:p1:v3c1",
+        "next_chunk_id": "2025-OC-185B:p1:v3c3",
+        "feature_ids": [],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "limits_verified",
+        "graph_scope": [
+          "Enhanced limits require verified merchant classification"
+        ],
+        "citation": "S2",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "limits_verified",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits"
+        ]
+      },
+      {
+        "id": "2024-OC-185A:p2:v3c1",
+        "document_id": "2024-OC-185A",
+        "page": 2,
+        "text": "aR ART eT |p NATIONAL PAYMENTS CORPORATION OF INDIA Annexure to OC 185A Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI Regarding circular no. NPCI/UPI/ 2024-25/OC-185A, which pertains to the implementation of a Rs 5 Lakh limit per transaction for verified merchants in specific categories in UPI - Category Circular reference & ee Tax Payments MCC - 9311 NPCI/UPI/2024-25/0C-185A Hospitals and MCC - 8011, 8021, 8031, 8041, NPCI/UPI/2023-24/0C-185 Educational 8042, 8049, 8050, 8062, 8071, (Existing — No Change) Services 8099, 0742, 8211, 8220, 8241, 8244, 8249, 8299 IPO & G Sec MCC 6211, NPCI/UPI/OC-127/2021 -22 through RBI Purpose Code — 01 (IPO), 25 (RDS) | (Existing - No Change) Retail Direct Scheme (RDS) Note:",
+        "title": "Addendum to OC 185 - Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI",
+        "circular_number": "185A",
+        "series": "UPI",
+        "issue_date": "2024-08-24",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_185_A_FY_24_25_Implementation_of_Rs_5_Lakh_limit_per_transaction_for_specific_categories_in_UPI_054c82bc8b.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 89,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 119,
+        "section_id": "2024-OC-185A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-185A:p1:v3c4",
+        "next_chunk_id": "2024-OC-185A:p2:v3c2",
+        "feature_ids": [],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "limits_annex",
+        "graph_scope": [
+          "Annexure labels IPO/RDS under OC127 as existing, no change"
+        ],
+        "citation": "S3",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "limits_annex",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "2025-OC-185B:p2:v3c1",
+        "document_id": "2025-OC-185B",
+        "page": 2,
+        "text": "### Annexure I 1. Below are the categories where higher limits are extended | Sr No | Categories | Merchant Category/Identifier | Enhanced Limits | Cumulative Limits (24 hrs) * | |---|---|---|---|---| | 1 | Capital Market | 6211 | ₹5 Lakh | ₹10 Lakh | | 2 | Insurance | 5960; 6300; 6529 | ₹5 Lakh for each listed MCC | ₹10 Lakh | | 3 | Government e-Market Place (EMD Payments) | 9311 | ₹5 Lakh | ₹10 Lakh | | 4 | Travel | 4722 | ₹5 Lakh | ₹10 Lakh | | 5 | Credit Card Bill Payments | 5413 | ₹5 Lakh | ₹6 Lakh | | 6 | Collections | 7322 | ₹5 Lakh | ₹10 Lakh | | 7 | Business/Merchant (Including Pre-Approved Payments) | Payer MCC shall not be 0000 and Purpose Code — 20 or 15 | ₹5 Lakh | NA | | 8 | Jewellery | 5944 | ₹2 Lakh | ₹6 Lakh | | 9 | FX Retail use case with BBPS Platform | MCC-6012; Purpose Code — BF (New Purpose Code for regular UPI transaction); Purpose Code — 01 (For One Time Mandate) | ₹5 Lakh | ₹5 Lakh | | 10 | Digital Account Opening for Term Deposits | 7410 (New MCC) | ₹5 Lakh | ₹5",
+        "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+        "circular_number": "185B",
+        "series": "UPI",
+        "issue_date": "2025-08-28",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No185_B_FY_2025_26_Addendum_to_OC_185_A_Implementation_of_higher_per_transaction_limit_for_specific_categories_in_UPI_ba517a0902.pdf",
+        "method": "ocr",
+        "review_status": "source_image_checked_transcription",
+        "needs_priority_review": false,
+        "ocr_confidence": 75,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 220,
+        "section_id": "2025-OC-185B:s1",
+        "section_heading": "Annexure I",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-185B:p1:v3c5",
+        "next_chunk_id": "2025-OC-185B:p2:v3c2",
+        "feature_ids": [
+          "autopay",
+          "credit_on_upi"
+        ],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "limits_capital",
+        "graph_scope": [
+          "Table distinguishes enhanced per-transaction limit from cumulative 24-hour limit",
+          "Credit-card bill payments: separate per-transaction and daily columns",
+          "GeM EMD is a specified use case, not every MCC9311 payment"
+        ],
+        "citation": "S4",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "limits_capital",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "limits"
+        ]
+      },
+      {
+        "id": "2025-OC-185B:p1:v3c5",
+        "document_id": "2025-OC-185B",
+        "page": 1,
+        "text": "4. The per transaction limit for P2P shall continue as per the extant guidelines. Member, Apps and PSPs take note of the above enhancement, undertake requisite changes and ensure the compliance with the same by 15\" September 2025. Yours Sincerely, SD/- Sourabh Tomar Head UPI Product 10014, The Capital, B Wing, 10\" Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 O51- a T: +91 22 40009100 F: +91 22 40009101 Together ‘om contacti@npci.org.in www.npci.org.in WeBuild woe CIN: U74990MH2008NPL189067",
+        "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+        "circular_number": "185B",
+        "series": "UPI",
+        "issue_date": "2025-08-28",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No185_B_FY_2025_26_Addendum_to_OC_185_A_Implementation_of_higher_per_transaction_limit_for_specific_categories_in_UPI_ba517a0902.pdf",
+        "method": "ocr",
+        "review_status": "targeted_currency_correction_ai_visual_check",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 194,
+        "end_word": 272,
+        "section_id": "2025-OC-185B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "4.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-185B:p1:v3c4",
+        "next_chunk_id": "2025-OC-185B:p2:v3c1",
+        "feature_ids": [],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "limits_p2p",
+        "graph_scope": [
+          "Merchant-category changes do not increase the P2P limit"
+        ],
+        "citation": "S5",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "limits_p2p",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "limits"
+        ]
+      },
+      {
+        "id": "2024-OC-185A:p1:v3c1",
+        "document_id": "2024-OC-185A",
+        "page": 1,
+        "text": "sae ersshr aprary Pere NATIONAL PAYMENTS CORPORATION OF INDIA NPCI/UPI/2024-25/0C/185A 24\" August 2024 To All Members of UPI, Dear Madan/Sir, Subject: Addendum to OC 185 - Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI With UPI emerging as a preferred payment method, there is a need to enhance the per transaction limit in UPI for specific categories. This proposed enhancement aligns with previous limit enhancements implemented through circulars such as NPCI/UPI/OC-127/2021- 2022 dated 9'\" December 2021 and NPCI/UPI/OC-185/2023-2024 dated 19\" December 2023. In view of the above, the per transaction value limit in UPI has now been enhanced to = 5 lakhs for entities under categories aligned to tax payments. This enhanced limit shall only be applicable to ‘Verified Merchants’, in the applicable category. To enable this enhancement:",
+        "title": "Addendum to OC 185 - Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI",
+        "circular_number": "185A",
+        "series": "UPI",
+        "issue_date": "2024-08-24",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_185_A_FY_24_25_Implementation_of_Rs_5_Lakh_limit_per_transaction_for_specific_categories_in_UPI_054c82bc8b.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 92,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 133,
+        "section_id": "2024-OC-185A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2024-OC-185A:p1:v3c2",
+        "feature_ids": [],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "limits_tax",
+        "graph_scope": [
+          "Tax-payment category and verified merchants"
+        ],
+        "citation": "S6",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "limits_tax",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits"
+        ]
+      },
+      {
+        "id": "2025-OC-185B:p2:v3c3",
+        "document_id": "2025-OC-185B",
+        "page": 2,
+        "text": "1. * Issuing banks are required to ensure that such cumulative limits are kept at their end. > Formatting note: the three Insurance MCC subrows and their merged cumulative-limit cell have been combined into one Markdown row without changing the values.",
+        "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+        "circular_number": "185B",
+        "series": "UPI",
+        "issue_date": "2025-08-28",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No185_B_FY_2025_26_Addendum_to_OC_185_A_Implementation_of_higher_per_transaction_limit_for_specific_categories_in_UPI_ba517a0902.pdf",
+        "method": "ocr",
+        "review_status": "source_image_checked_transcription",
+        "needs_priority_review": false,
+        "ocr_confidence": 75,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 243,
+        "end_word": 284,
+        "section_id": "2025-OC-185B:s1",
+        "section_heading": "Annexure I",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-185B:p2:v3c2",
+        "next_chunk_id": "",
+        "feature_ids": [],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "limits_cumulative",
+        "graph_scope": [
+          "Issuer responsibility for 24-hour cumulative ceilings"
+        ],
+        "citation": "S7",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "limits_cumulative",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "limits"
+        ]
+      },
+      {
+        "id": "2023-UPI-185:p1:v3c1",
+        "document_id": "2023-UPI-185",
+        "page": 1,
+        "text": "HRT WERT Bras PRT NATIONAL PAYMENTS CORPORATION OF INDIA NPCI/UPI/OC-185/2023-24 19\" December 2023 To, All Members of UPI Dear MadanVSir, Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI With UPI emerging as a preferred payment method, there is a need to enhance the per transaction limit in UPI for specific categories, as per the RBI Statement on Developmental and Regulatory Policies, dated 8'\" December 2023. In view of the above, the per transaction value limit in UP] has now been enhanced to = 5 lakhs for merchants under categories aligned to hospitals and educational services. This enhanced limit shall only be applicable to ‘Verified Merchants’. To enable this enhancement:",
+        "title": "Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI",
+        "circular_number": "185",
+        "series": "UPI",
+        "issue_date": "2023-12-19",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_185_Implementation_of_Rs_5_Lakh_limit_per_transaction_for_specific_categories_in_UPI_65fd071f6c.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 92,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 114,
+        "section_id": "2023-UPI-185:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2023-UPI-185:p1:v3c2",
+        "feature_ids": [],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "limits_hospital",
+        "graph_scope": [
+          "Specific verified hospital and education merchants, not all payments"
+        ],
+        "citation": "S8",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "limits_hospital",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits"
+        ]
+      },
+      {
+        "id": "2024-OC-185A:p1:v3c3",
+        "document_id": "2024-OC-185A",
+        "page": 1,
+        "text": "2. Acquiring entities must ensure thai the classification of their merchants within ‘MCC- 9311’ strictly adheres to the tax payments only. They shall ensure that entities are added to the ‘Verified Merchant’ list after proper due diligence.",
+        "title": "Addendum to OC 185 - Implementation of Rs 5 Lakh limit per transaction for specific categories in UPI",
+        "circular_number": "185A",
+        "series": "UPI",
+        "issue_date": "2024-08-24",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_185_A_FY_24_25_Implementation_of_Rs_5_Lakh_limit_per_transaction_for_specific_categories_in_UPI_054c82bc8b.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 92,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 153,
+        "end_word": 190,
+        "section_id": "2024-OC-185A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-185A:p1:v3c2",
+        "next_chunk_id": "2024-OC-185A:p1:v3c4",
+        "feature_ids": [],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "limits_tax_mcc",
+        "graph_scope": [
+          "MCC9311 tax payments; distinguish GeM EMD purpose despite same MCC"
+        ],
+        "citation": "S9",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "limits_tax_mcc",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      },
+      {
+        "id": "2025-OC-185B:p1:v3c1",
+        "document_id": "2025-OC-185B",
+        "page": 1,
+        "text": "urcdte ease ara Perr NATIONAL PAYMENTS CORPORATION OF INDIA NPCI/UPI/2025-26/0C/185B 28\" August 2025 To, All Members in UPI, Dear Madan/Sir, Subject: Addendum to OC 185 A — Implementation of higher per transaction limit for specific categories in UPI Vide reference to NPCI/UPI/2024-25/0C/185 A dated 24\" August 2024, NPCI has increased the per transaction limits for entities under categories aligned to Tax Payments to ₹5 lakh. With UPI emerging as a preferred payment method, there are requirements from the market on extending higher per transaction limits for additional categories of transactions in UPI. In view of the above the per transaction limits for the mentioned categories in the Annexure I are enhanced accordingly along with additional guidelines:",
+        "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+        "circular_number": "185B",
+        "series": "UPI",
+        "issue_date": "2025-08-28",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No185_B_FY_2025_26_Addendum_to_OC_185_A_Implementation_of_higher_per_transaction_limit_for_specific_categories_in_UPI_ba517a0902.pdf",
+        "method": "ocr",
+        "review_status": "targeted_currency_correction_ai_visual_check",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 116,
+        "section_id": "2025-OC-185B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2025-OC-185B:p1:v3c2",
+        "feature_ids": [],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "limits_ref",
+        "graph_scope": [
+          "Reference to the earlier tax enhancement; additional categories in Annexure I retain their own scope"
+        ],
+        "citation": "S10",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "limits_ref",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "2023-UPI-181:p1:v3c6",
+        "document_id": "2023-UPI-181",
+        "page": 1,
+        "text": "3. It is re-iterated that Merchant shall be on-boarded by the acquirer only under the category of P2M/P2PM and are hereby instructed that any wrong categorization of merchant under the category of P2P has to be corrected and tagged properly under P2M/P2PM as per the NPCI guidelines. The correct categorization needs to be completed by 10th December, 2023.",
+        "title": "Compliance to Merchant Onboarding in UPI and Usage Limits",
+        "circular_number": "181",
+        "series": "UPI",
+        "issue_date": "2023-11-16",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_181_Compliance_to_Merchant_Onboarding_in_UPI_and_Usage_Limits_90abfb97fa.pdf",
+        "method": "ocr",
+        "review_status": "source_image_checked_transcription",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 181",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 241,
+        "end_word": 299,
+        "section_id": "2023-UPI-181:s0",
+        "section_heading": "Document opening",
+        "clause_label": "3.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2023-UPI-181:p1:v3c5",
+        "next_chunk_id": "2023-UPI-181:p2:v3c1",
+        "feature_ids": [],
+        "family": "181",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 23.48662,
+        "citation": "S11",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2023-UPI-181:p1:v3c1",
+        "document_id": "2023-UPI-181",
+        "page": 1,
+        "text": "NPCI/UPI/OC181/2023-24 16th November, 2023 To, All Member Banks of Unified Payments Interface (UPI) Dear Madam/Sir, **Subject: Compliance to Merchant Onboarding in UPI and Usage limits** Vide reference to NPCI/UPI/OC No.70/2019-20 and NPCI/UPI/OC No 72/2019-20, NPCI had introduced P2PM category of merchant with an intent of bringing small merchant or vendors with low value ticket size into the digital framework. As per UPI guidelines, the obligation to acquire, manage and monitor merchant is the responsibility of acquiring member banks and they shall take full liability for the merchants on-boarded by them either directly or through aggregator/partners. In order to align the UPI usage to the appropriate category of P2P, P2PM and P2M the following guidelines are being issued to the eco-system:",
+        "title": "Compliance to Merchant Onboarding in UPI and Usage Limits",
+        "circular_number": "181",
+        "series": "UPI",
+        "issue_date": "2023-11-16",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_181_Compliance_to_Merchant_Onboarding_in_UPI_and_Usage_Limits_90abfb97fa.pdf",
+        "method": "ocr",
+        "review_status": "source_image_checked_transcription",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 181",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 120,
+        "section_id": "2023-UPI-181:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2023-UPI-181:p1:v3c2",
+        "feature_ids": [],
+        "family": "181",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02872,
+        "citation": "S12",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "2024-OC-76A:p1:v3c1",
+        "document_id": "2024-OC-76A",
+        "page": 1,
+        "text": "NATIONAL Cp NPCI/UPI/2023-24/0C/ 76A 12‘ March 2024 To All Members of UPI, Dear Madan/Sir, Subject: Revision in transaction limits based on merchant & transaction types - Addendum to OC76 NPCI vide circular NPCI/UPI/2019-20/0C76 dated 31st October 2019, had released guidelines regarding transaction limits based on merchant segment and transaction types. Considering the constantly expanding UPI merchant ecosystem and the impending risks which can arise, it is advised that the following guidelines to be taken note of and implemented by respective entities. Cae Circular Reference & as Payer PSP shall ensure P2P Intent based NPCI/UPI/2019-20/OC/76A 1 transactions (Initiation mode ‘04’ and ‘05’) shall be : (New) disallowed. Payee PSP shall ensure Intent based transactions NPCI/UPI/2019-20/0C/76 2 (Initiation mode ‘04’) shall be disallowed for all (Modification) ‘Offline’ non-verified merchants. QR share & Pay shall have a limit of INR 2000/- for NPCI/UPI/2019-20/OC/76 3 all P2P transactions (Payer PSP to ensure that UPI (Existing — No change) app to identify the same). g 9 QR share & Pay shall have a limit of INR 2000/- for NPCI/UPI/2019-20/0C/76 4 all P2M (non-verified offline merchants) and Payer (Existing - No change) PSP to ensure that Payer UPI app identify the same. Wallet load, Gift/Prepaid cards (MCC 6540) shall NPCI/UPI/2019-20/0C/76 continue to be disallowed on ‘collect’ and QR mode (Existing - No change) payments as per",
+        "title": "Revision in transaction limits based on Merchant & transaction types",
+        "circular_number": "76A",
+        "series": "UPI",
+        "issue_date": "2024-03-12",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_76_A_Revision_in_transaction_limits_based_on_Merchant_and_transaction_types_1f54360fd2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 90,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 76A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 220,
+        "section_id": "2024-OC-76A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2024-OC-76A:p1:v3c2",
+        "feature_ids": [],
+        "family": "76",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "payee_psp",
+          "payer_psp",
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02818,
+        "citation": "S13",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "2025-OC-185B:p1:v3c3",
+        "document_id": "2025-OC-185B",
+        "page": 1,
+        "text": "2. Acquiring member banks are required to ensure that such limit shall be provided to the merchants which are compliant to the NPCI UPI guidelines mentioned in NPCI/UPI/OC- 100/2020-21, NPCI/UPI/OC-163/2022-23, NPCI/UPI/OC-163A/2023-24 and NPCI/UPI/OC- 190/2023-24 wherever applicable.",
+        "title": "Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI",
+        "circular_number": "185B",
+        "series": "UPI",
+        "issue_date": "2025-08-28",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No185_B_FY_2025_26_Addendum_to_OC_185_A_Implementation_of_higher_per_transaction_limit_for_specific_categories_in_UPI_ba517a0902.pdf",
+        "method": "ocr",
+        "review_status": "targeted_currency_correction_ai_visual_check",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 185B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 131,
+        "end_word": 167,
+        "section_id": "2025-OC-185B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-185B:p1:v3c2",
+        "next_chunk_id": "2025-OC-185B:p1:v3c4",
+        "feature_ids": [],
+        "family": "185",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03132,
+        "citation": "S14",
+        "rerank_score": 4.19872,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits"
+        ]
+      },
+      {
+        "id": "2023-UPI-181:p2:v3c1",
+        "document_id": "2023-UPI-181",
+        "page": 2,
+        "text": "VATIONAL Be CIP it is also re-iterated that acquirers shall take the necessary due diligence and ensure hygiene as mentioned in the NPCI/UPI/Rupay/OC-118/2021-22 dated 8\" September, 2021 for onboarding of merchants. Yours sincerely, SD/- Kunal Kalawatia Chief of Products",
+        "title": "Compliance to Merchant Onboarding in UPI and Usage Limits",
+        "circular_number": "181",
+        "series": "UPI",
+        "issue_date": "2023-11-16",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_181_Compliance_to_Merchant_Onboarding_in_UPI_and_Usage_Limits_90abfb97fa.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 87,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 181",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 39,
+        "section_id": "2023-UPI-181:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2023-UPI-181:p1:v3c6",
+        "next_chunk_id": "",
+        "feature_ids": [],
+        "family": "181",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S15",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2023-UPI-181",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2023-UPI-181:p1:v3c5",
+        "document_id": "2023-UPI-181",
+        "page": 1,
+        "text": "2. As per the NPCI guidelines, MCC 7407 has been assigned for P2PM category of merchant. Acquirers shall populate the correct MCC in the ‘subCode’ field of the merchant tag in UPI, use to identify the nature of merchant business. Acquirers are required to make the necessary changes for the same by 15th February, 2024.",
+        "title": "Compliance to Merchant Onboarding in UPI and Usage Limits",
+        "circular_number": "181",
+        "series": "UPI",
+        "issue_date": "2023-11-16",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_181_Compliance_to_Merchant_Onboarding_in_UPI_and_Usage_Limits_90abfb97fa.pdf",
+        "method": "ocr",
+        "review_status": "source_image_checked_transcription",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 181",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 186,
+        "end_word": 241,
+        "section_id": "2023-UPI-181:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2023-UPI-181:p1:v3c4",
+        "next_chunk_id": "2023-UPI-181:p1:v3c6",
+        "feature_ids": [],
+        "family": "181",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S16",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2023-UPI-181",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2023-UPI-181:p1:v3c2",
+        "document_id": "2023-UPI-181",
+        "page": 1,
+        "text": "1. In continuation to NPCI circular NPCI/UPI/OC No 141/2021-22 dated 24th March, 2022 NPCI has defined the limit for user to receive funds in their bank account via P2P in 24 hours. With reference the point of circular, the limit is further revised to",
+        "title": "Compliance to Merchant Onboarding in UPI and Usage Limits",
+        "circular_number": "181",
+        "series": "UPI",
+        "issue_date": "2023-11-16",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_181_Compliance_to_Merchant_Onboarding_in_UPI_and_Usage_Limits_90abfb97fa.pdf",
+        "method": "ocr",
+        "review_status": "source_image_checked_transcription",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 181",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 120,
+        "end_word": 164,
+        "section_id": "2023-UPI-181:s0",
+        "section_heading": "Document opening",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2023-UPI-181:p1:v3c1",
+        "next_chunk_id": "2023-UPI-181:p1:v3c3",
+        "feature_ids": [],
+        "family": "181",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S17",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2023-UPI-181",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "definitions",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "2024-OC-76A:p1:v3c2",
+        "document_id": "2024-OC-76A",
+        "page": 1,
+        "text": "change) PSP to ensure that Payer UPI app identify the same. Wallet load, Gift/Prepaid cards (MCC 6540) shall NPCI/UPI/2019-20/0C/76 continue to be disallowed on ‘collect’ and QR mode (Existing - No change) payments as per the extant guidelines. 9 9 All stakeholders to take cognizance of the above guidelines and ensure compliance effective 1% April 2024. Yours sincerely, Sd/- Viswanath Krishnamurthy Chief Risk Officer 1001A, The Capital, B Wing, 10\" Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 O51. T: +91 22 40009100 F: +91 22 40009101 www.npci.org.in CIN: U74990MH2008NPL189067 contact@npci.org.in",
+        "title": "Revision in transaction limits based on Merchant & transaction types",
+        "circular_number": "76A",
+        "series": "UPI",
+        "issue_date": "2024-03-12",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_76_A_Revision_in_transaction_limits_based_on_Merchant_and_transaction_types_1f54360fd2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 90,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 76A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 185,
+        "end_word": 276,
+        "section_id": "2024-OC-76A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-76A:p1:v3c1",
+        "next_chunk_id": "",
+        "feature_ids": [],
+        "family": "76",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S18",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2024-OC-76A",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "timing"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "The higher UPI merchant limits under OC 185B do not apply to every merchant or P2P transfer; they are restricted to merchants categorized as 'Verified Merchant' within specific categories listed in Annexure I.",
+        "sources": [
+          "S2",
+          "S4",
+          "S5"
+        ],
+        "draft_index": 1,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "The enhanced per-transaction limits under OC 185B do not apply to P2P transfers, which continue to be governed by extant guidelines rather than the new higher limits.",
+        "sources": [
+          "S5"
+        ],
+        "draft_index": 2,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "Member banks retain the discretion to set their internal limits lower than the NPCI-prescribed ceilings based on their internal policies.",
+        "sources": [
+          "S1",
+          "S7"
+        ],
+        "draft_index": 3,
+        "support_status": "automated_supported"
+      }
+    ],
+    "warnings": [
+      "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+      "Graph-assisted retrieval: source-anchored proposed links; independent review is pending. Preserve each requirement's scope and effective date. A partial amendment does not replace the entire original circular. Current applicability beyond the indexed sources is unverified.",
+      "Graph scope caution: Distinguish transaction limits from cumulative 24-hour limits and retain verified-merchant and bank-policy conditions.",
+      "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+      "Research entity was not specified. Source-specific applicability must remain explicit in the answer.",
+      "Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld for review.",
+      "Citation IDs are validated. Whether each citation supports its claim still requires review.",
+      "The answer may omit a material qualification or contain an unresolved difference in scope. Inspect the evidence review below."
+    ],
+    "answer": "Potentially incomplete draft — the advisory review flagged a possible qualification or scope gap. Inspect the evidence before reuse.",
+    "abstained": false,
+    "central_answer_status": "retained",
+    "response_status": "incomplete",
+    "coverage_check": {
+      "status": "issues_flagged",
+      "findings": [
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer claims higher limits apply only to 'Verified Merchant' categories (supported by S2.1 and S4.1), but it also states they do not apply to P2P transfers (S5.1). The question asks if limits apply to 'every merchant and P2P transfer'. The answer correctly identifies the restriction for merchants ('Verified Merchant') and P2P, but the phrasing 'do not apply to every merchant' is accurate based on S2.1/S4.1, while 'do not apply to... P2P' is accurate based on S5.1. There is no conflict; the answer correctly distinguishes between the two scopes.",
+          "evidence_ids": [
+            "S2.1",
+            "S4.1",
+            "S5.1"
+          ],
+          "quotes": [
+            {
+              "citation": "S2",
+              "quote": "1. The enhanced limits shall be applicable for merchants which are categorised as ‘Verified Merchant’."
+            },
+            {
+              "citation": "S4",
+              "quote": "### Annexure I 1. Below are the categories where higher limits are extended | Sr No | Categories | Merchant Category/Identifier | Enhanced Limits | Cumulative Limits (24 hrs) * | |---|---|---|---|---| | 1 | Capital Market | 6211 | ₹5 Lakh | ₹10 Lakh | | 2 | Insurance | 5960; 6300; 6529 | ₹5 Lakh for each listed MCC | ₹10 Lakh | | 3 | Government e-Market Place (EMD Payments) | 9311 | ₹5 Lakh | ₹10 Lakh | | 4 | Travel | 4722 | ₹5 Lakh | ₹10 Lakh | | 5 | Credit Card Bill Payments | 5413 | ₹5 Lakh | ₹6 Lakh | | 6 | Collections | 7322 | ₹5 Lakh | ₹10 Lakh | | 7 | Business/Merchant (Including Pre-Approved Payments) | Payer MCC shall not be 0000 and Purpose Code — 20 or 15 | ₹5 Lakh | NA | | 8 | Jewellery | 5944 | ₹2 Lakh | ₹6 Lakh | | 9 | FX Retail use case with BBPS Platform | MCC-6012; Purpose Code — BF (New Purpose Code for regular UPI transaction); Purpose Code — 01 (For One Time Mandate) | ₹5 Lakh | ₹5 Lakh | | 10 | Digital Account Opening for Term Deposits | 7410 (New MCC) | ₹5 Lakh | ₹5"
+            },
+            {
+              "citation": "S5",
+              "quote": "4. The per transaction limit for P2P shall continue as per the extant guidelines. Member, Apps and PSPs take note of the above enhancement, undertake requisite changes and ensure the compliance with the same by 15\" September 2025. Yours Sincerely, SD/- Sourabh Tomar Head UPI Product 10014, The Capital, B Wing, 10\" Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 O51- a T: +91 22 40009100 F: +91 22 40009101 Together ‘om contacti@npci.org.in www.npci.org.in WeBuild woe CIN: U74990MH2008NPL189067"
+            }
+          ]
+        },
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer states banks can set lower limits (S1.1, S7.1). The question asks 'can banks set lower limits?'. The evidence supports this directly. No conflict exists.",
+          "evidence_ids": [
+            "S1.1",
+            "S7.1"
+          ],
+          "quotes": [
+            {
+              "citation": "S1",
+              "quote": "3. Member banks may continue to be provided the discretion to set their internal limits based on their internal policy, within the overall ceilings prescribed by NPCI."
+            },
+            {
+              "citation": "S7",
+              "quote": "1. * Issuing banks are required to ensure that such cumulative limits are kept at their end. > Formatting note: the three Insurance MCC subrows and their merged cumulative-limit cell have been combined into one Markdown row without changing the values."
+            }
+          ]
+        }
+      ],
+      "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+    },
+    "elapsed_ms": 17078,
+    "timing": {
+      "total_seconds": 17.078,
+      "budget_seconds": 120.0,
+      "stages": [
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.031
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.0
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.078
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.031
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 1.484
+        },
+        {
+          "stage": "generation",
+          "seconds": 6.594
+        },
+        {
+          "stage": "claim_support",
+          "seconds": 2.562
+        },
+        {
+          "stage": "coverage",
+          "seconds": 6.282
+        }
+      ],
+      "model_calls": [
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 47,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.031
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.0
+        },
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 52,
+          "output_tokens": null,
+          "load_seconds": 0.001,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.031
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.016
+        },
+        {
+          "stage": "generation",
+          "status": "completed",
+          "timeout_seconds": 60.0,
+          "prompt_tokens": 9426,
+          "output_tokens": 206,
+          "load_seconds": 0.002,
+          "prompt_seconds": 3.083,
+          "decode_seconds": 3.343,
+          "done_reason": "stop",
+          "seconds": 6.594
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 1432,
+          "output_tokens": 37,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.435,
+          "decode_seconds": 0.54,
+          "done_reason": "stop",
+          "seconds": 1.187
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 635,
+          "output_tokens": 25,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.202,
+          "decode_seconds": 0.384,
+          "done_reason": "stop",
+          "seconds": 0.672
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 652,
+          "output_tokens": 25,
+          "load_seconds": 0.003,
+          "prompt_seconds": 0.217,
+          "decode_seconds": 0.38,
+          "done_reason": "stop",
+          "seconds": 0.703
+        },
+        {
+          "stage": "coverage",
+          "status": "completed",
+          "timeout_seconds": 15.0,
+          "prompt_tokens": 6305,
+          "output_tokens": 298,
+          "load_seconds": 0.003,
+          "prompt_seconds": 2.024,
+          "decode_seconds": 4.164,
+          "done_reason": "stop",
+          "seconds": 6.282
+        }
+      ]
+    }
+  },
+  "seconds": 17.078,
+  "citation_ids_resolve": true,
+  "answer_characters": 512
+}

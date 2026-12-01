@@ -1,0 +1,363 @@
+{
+  "last_run": {
+    "id": "2dc6a2a0c59848d287781d8d6493bf35",
+    "started": 1796053769.5293875,
+    "status": "completed",
+    "finished": "2026-11-30T15:50:26.415858+00:00"
+  },
+  "sources": [
+    {
+      "product": "upi",
+      "label": "UPI",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:49:35.168227+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 294
+          },
+          {
+            "section": "consolidated",
+            "label": "Consolidated Circulars",
+            "tab_key": "upi-consolidated",
+            "is_default": false,
+            "count": 1
+          },
+          {
+            "section": "cancelled",
+            "label": "Withdrawn Circulars",
+            "tab_key": "upi-withdrawn",
+            "is_default": false,
+            "count": 43
+          }
+        ],
+        "ignored_sections": []
+      },
+      "last_attempt": "2026-11-30T15:49:35.168227+00:00",
+      "last_success": "2026-11-30T15:49:35.168227+00:00",
+      "error": null
+    },
+    {
+      "product": "rupay",
+      "label": "RuPay",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:49:41.184607+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 244
+          },
+          {
+            "section": "consolidated",
+            "label": "Consolidated Circular",
+            "tab_key": "rupay-consolidated",
+            "is_default": false,
+            "count": 1
+          },
+          {
+            "section": "cancelled",
+            "label": "Withdrawn Circulars",
+            "tab_key": "rupay-withdrawn",
+            "is_default": false,
+            "count": 47
+          }
+        ],
+        "ignored_sections": [
+          "Vendor List"
+        ]
+      },
+      "last_attempt": "2026-11-30T15:49:41.184607+00:00",
+      "last_success": "2026-11-30T15:49:41.184607+00:00",
+      "error": null
+    },
+    {
+      "product": "aeps",
+      "label": "AePS",
+      "url": "https://www.npci.org.in/circulars/aeps",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:49:46.158026+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 137
+          },
+          {
+            "section": "consolidated",
+            "label": "Consolidated Circulars",
+            "tab_key": "consolidated",
+            "is_default": false,
+            "count": 1
+          },
+          {
+            "section": "cancelled",
+            "label": "Withdrawn Circulars",
+            "tab_key": "withdrawn",
+            "is_default": false,
+            "count": 25
+          }
+        ],
+        "ignored_sections": [
+          "Notifications"
+        ]
+      },
+      "last_attempt": "2026-11-30T15:49:46.158026+00:00",
+      "last_success": "2026-11-30T15:49:46.158026+00:00",
+      "error": null
+    },
+    {
+      "product": "bhim-aadhaar",
+      "label": "BHIM Aadhaar",
+      "url": "https://www.npci.org.in/circulars/bhim-aadhaar",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:49:48.131423+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 2
+          }
+        ],
+        "ignored_sections": []
+      },
+      "last_attempt": "2026-11-30T15:49:48.131423+00:00",
+      "last_success": "2026-11-30T15:49:48.131423+00:00",
+      "error": null
+    },
+    {
+      "product": "cts",
+      "label": "CTS",
+      "url": "https://www.npci.org.in/circulars/cts",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:49:52.188874+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 248
+          }
+        ],
+        "ignored_sections": [
+          "Notifications"
+        ]
+      },
+      "last_attempt": "2026-11-30T15:49:52.188874+00:00",
+      "last_success": "2026-11-30T15:49:52.188874+00:00",
+      "error": null
+    },
+    {
+      "product": "e-kyc-setu-system",
+      "label": "e-KYC Setu",
+      "url": "https://www.npci.org.in/circulars/e-kyc-setu-system",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:49:54.178721+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 4
+          }
+        ],
+        "ignored_sections": [
+          "Product Brochure"
+        ]
+      },
+      "last_attempt": "2026-11-30T15:49:54.178721+00:00",
+      "last_success": "2026-11-30T15:49:54.178721+00:00",
+      "error": null
+    },
+    {
+      "product": "e-rupi",
+      "label": "e-RUPI",
+      "url": "https://www.npci.org.in/circulars/e-rupi",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:49:56.203118+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 5
+          }
+        ],
+        "ignored_sections": []
+      },
+      "last_attempt": "2026-11-30T15:49:56.203118+00:00",
+      "last_success": "2026-11-30T15:49:56.203118+00:00",
+      "error": null
+    },
+    {
+      "product": "imps",
+      "label": "IMPS",
+      "url": "https://www.npci.org.in/circulars/imps",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:50:01.203571+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 190
+          },
+          {
+            "section": "consolidated",
+            "label": "Consolidated Circulars",
+            "tab_key": "consolidated",
+            "is_default": false,
+            "count": 1
+          },
+          {
+            "section": "cancelled",
+            "label": "Withdrawn Circulars",
+            "tab_key": "withdrawn",
+            "is_default": false,
+            "count": 45
+          }
+        ],
+        "ignored_sections": []
+      },
+      "last_attempt": "2026-11-30T15:50:01.203571+00:00",
+      "last_success": "2026-11-30T15:50:01.203571+00:00",
+      "error": null
+    },
+    {
+      "product": "nach",
+      "label": "NACH",
+      "url": "https://www.npci.org.in/circulars/nach",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:50:07.288874+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 420
+          }
+        ],
+        "ignored_sections": [
+          "Notifications"
+        ]
+      },
+      "last_attempt": "2026-11-30T15:50:07.288874+00:00",
+      "last_success": "2026-11-30T15:50:07.288874+00:00",
+      "error": null
+    },
+    {
+      "product": "netc",
+      "label": "NETC",
+      "url": "https://www.npci.org.in/circulars/netc",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:50:11.232384+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 60
+          },
+          {
+            "section": "consolidated",
+            "label": "Consolidated Circulars",
+            "tab_key": "consolidated",
+            "is_default": false,
+            "count": 1
+          },
+          {
+            "section": "cancelled",
+            "label": "Withdrawn Circulars",
+            "tab_key": "withdrawn",
+            "is_default": false,
+            "count": 4
+          }
+        ],
+        "ignored_sections": [
+          "Notifications"
+        ]
+      },
+      "last_attempt": "2026-11-30T15:50:11.232384+00:00",
+      "last_success": "2026-11-30T15:50:11.232384+00:00",
+      "error": null
+    },
+    {
+      "product": "nfs",
+      "label": "NFS",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:50:24.288236+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 739
+          },
+          {
+            "section": "consolidated",
+            "label": "Consolidated Circulars",
+            "tab_key": "consolidated",
+            "is_default": false,
+            "count": 1
+          },
+          {
+            "section": "cancelled",
+            "label": "Withdrawn Circulars",
+            "tab_key": "withdrawn",
+            "is_default": false,
+            "count": 288
+          }
+        ],
+        "ignored_sections": []
+      },
+      "last_attempt": "2026-11-30T15:50:24.288236+00:00",
+      "last_success": "2026-11-30T15:50:24.288236+00:00",
+      "error": null
+    },
+    {
+      "product": "others",
+      "label": "Others",
+      "url": "https://www.npci.org.in/circulars/others",
+      "section_coverage": {
+        "checked_at": "2026-11-30T15:50:26.300577+00:00",
+        "sections": [
+          {
+            "section": "circulars",
+            "label": "Circulars",
+            "tab_key": null,
+            "is_default": true,
+            "count": 1
+          }
+        ],
+        "ignored_sections": []
+      },
+      "last_attempt": "2026-11-30T15:50:26.300577+00:00",
+      "last_success": "2026-11-30T15:50:26.300577+00:00",
+      "error": null
+    }
+  ],
+  "settings": {
+    "id": 1,
+    "enabled": 1,
+    "interval_hours": 12
+  }
+}

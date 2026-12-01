@@ -1,0 +1,10 @@
+{
+  "status": "needs_source_review",
+  "findings": [],
+  "note": "Scanned/thin PDF: OCR and source review are needed. No content was inferred.",
+  "model": "qwen3.5:9b",
+  "source_sha256": "90f9f9e63526692fa299931ba8bce6269678bea7e122fb3d89c72644d718ef3c",
+  "listing_fingerprint": "92481b286cc4ad53ec292bdfaf0c5e3d5089f2e3ce13b401099f3b274acfa525",
+  "analysed_at": "2026-11-29T15:25:06.558448+00:00",
+  "elapsed_seconds": 1.17
+}

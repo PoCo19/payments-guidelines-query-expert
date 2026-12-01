@@ -1,0 +1,92 @@
+{
+  "id": "synthetic_qualification",
+  "kind": "checker",
+  "group": "synthetic",
+  "kept": [],
+  "flagged": [
+    {
+      "text": "Every account may hold 640 credits.",
+      "sources": [
+        "S2"
+      ],
+      "draft_index": 1,
+      "support_status": "unsupported",
+      "review_reasons": [
+        "The local model found that the cited evidence does not fully support the claim."
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "claim_index": 0,
+      "status": "unsupported",
+      "reasons": [
+        "The local model found that the cited evidence does not fully support the claim."
+      ],
+      "quotes": [
+        {
+          "citation": "S2",
+          "quote": "Birch Network notice issued 5 March 2025: The balance ceiling is increased from 320 to 640 credits for verified accounts only, effective 1 April 2025. For replenishment consent, follow the existing Cedar Network instruction dated 3 January 2024."
+        }
+      ],
+      "checker": "local_model_plus_deterministic_guards"
+    }
+  ],
+  "coverage": {
+    "status": "unavailable",
+    "findings": [],
+    "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification.",
+    "failure_kind": "invalid_response",
+    "failure_reason": "ValueError: Conflict requires multiple passages",
+    "note": "Coverage review was not completed. This answer has not passed the scope and omissions check."
+  },
+  "timing": {
+    "total_seconds": 4.406,
+    "budget_seconds": 120.0,
+    "stages": [
+      {
+        "stage": "retrieval",
+        "seconds": 0.0
+      },
+      {
+        "stage": "claim_support",
+        "seconds": 0.609
+      },
+      {
+        "stage": "coverage",
+        "seconds": 3.797
+      }
+    ],
+    "model_calls": [
+      {
+        "stage": "claim_support",
+        "status": "completed",
+        "timeout_seconds": 12.0,
+        "prompt_tokens": 385,
+        "output_tokens": 25,
+        "load_seconds": 0.001,
+        "prompt_seconds": 0.164,
+        "decode_seconds": 0.365,
+        "done_reason": "stop",
+        "seconds": 0.609
+      },
+      {
+        "stage": "coverage",
+        "status": "completed",
+        "timeout_seconds": 15.0,
+        "prompt_tokens": 660,
+        "output_tokens": 263,
+        "load_seconds": 0.001,
+        "prompt_seconds": 0.238,
+        "decode_seconds": 3.408,
+        "done_reason": "stop",
+        "seconds": 3.797
+      }
+    ]
+  },
+  "expected_supported": false,
+  "expected_findings": true,
+  "seconds": 4.406,
+  "citation_ids_resolve": null,
+  "answer_characters": null
+}

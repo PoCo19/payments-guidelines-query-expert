@@ -1,0 +1,1835 @@
+{
+  "id": "RAG-032",
+  "kind": "query",
+  "group": "additional_real",
+  "request": {
+    "mode": "generate",
+    "method": "hybrid",
+    "rerank": true,
+    "answer_style": "auto",
+    "query": "How is the linked RuPay card limit selected under circular 022?"
+  },
+  "result": {
+    "answer_blocks": [
+      {
+        "type": "paragraph",
+        "claims": [
+          {
+            "text": "Under circular 022 (NPCI/2023-24/RuPay/022), the transaction limit for a linked RuPay Credit Card on UPI is selected as the lowest of three specific values: i) the RuPay Credit Card limit set by the issuer, ii) the limit put in place by the issuer for 'RuPay Credit Card on UPI' transactions as per their risk management framework, and iii) the limit set by the customer as per RBI circular on Enhancing Security of Card Transactions dated January 15, 2020.",
+            "sources": [
+              "S1",
+              "S2"
+            ],
+            "draft_index": 1,
+            "support_status": "automated_supported"
+          }
+        ]
+      }
+    ],
+    "answer_style": "auto",
+    "formatting_source": "model_layout",
+    "flagged_claims": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S1",
+            "quote": "NPCI/2023-24/RuPay/022 16th November 2023 To, All Members – RuPay & UPI Dear Sir/Madam, Subject: Transaction limit for linked RuPay Credit Card on UPI Since the launch of RuPay Credit Card on UPI in Sept’22, it has gained high traction and growth in terms of volume and value. To further enhance customer experience and enable customers to carry out high value transactions on e-commerce, travel bookings (flight, hotel), health care services, educational institutes, etc., the below enhancement shall take place: The limit for RuPay Credit Card on UPI transactions shall be the lowest of the following:"
+          },
+          {
+            "citation": "S2",
+            "quote": "i. RuPay Credit Card limit set by the issuer ii. The limit put in place by the issuer for ‘RuPay Credit Card on UPI’ transactions as per their risk management framework. iii. Limit set by the customer, as per RBI circular on Enhancing Security of Card Transactions dated January 15, 2020. Yours faithfully, SD/- Kunal Kalawatia Chief of Products 1001A, The Capital, B Wing, 10th Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 051. T: +91 22 40009100 F: +91 22 40009101 contact@npci.org.inwww.npci.org.in CIN: U74990MH2008NPL189067"
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      }
+    ],
+    "mode": "generate",
+    "retrieval_trace": {
+      "route": "clause",
+      "scope": "related",
+      "seed_chunk_ids": [
+        "2023-RuPay-022:p1:v3c1",
+        "2023-RuPay-022:p1:v3c2",
+        "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c6",
+        "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c6",
+        "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c3",
+        "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c3",
+        "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c5",
+        "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c3"
+      ],
+      "included_chunk_ids": [
+        "2023-RuPay-022:p1:v3c1",
+        "2023-RuPay-022:p1:v3c2",
+        "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c6",
+        "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c6",
+        "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c3",
+        "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c3",
+        "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c5",
+        "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c3",
+        "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c7",
+        "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c5",
+        "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c5",
+        "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c4",
+        "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c2",
+        "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c4",
+        "npci-source-51ade7aaa1830fdb36eed71e:p7:v3c2",
+        "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c2",
+        "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c6",
+        "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2"
+      ],
+      "evidence_characters": 13094,
+      "character_budget": 18000,
+      "max_reference_hops": 1,
+      "notes": [
+        "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+        "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff."
+      ],
+      "document_coverage": {},
+      "requested_circulars": [
+        "022"
+      ],
+      "reranker": {
+        "enabled": true,
+        "model": "Xenova/ms-marco-MiniLM-L-6-v2@a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+        "candidate_count": 64,
+        "elapsed_ms": 1197
+      },
+      "candidate_stages": {
+        "before_rerank": [
+          "2023-RuPay-022:p1:v3c1",
+          "2023-RuPay-022:p1:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c6",
+          "npci-source-85a7ce8aeac85ca693b07cef:p4:v3c4",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c12",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c6",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c12",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c4",
+          "npci-source-85a7ce8aeac85ca693b07cef:p2:v3c3",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c11",
+          "npci-source-66fa61ebbe8982d61200cdb3:p1:v3c1",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c5",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c5",
+          "npci-source-85a7ce8aeac85ca693b07cef:p1:v3c1",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c3",
+          "npci-source-85a7ce8aeac85ca693b07cef:p4:v3c3",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c11",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c3",
+          "npci-source-85a7ce8aeac85ca693b07cef:p4:v3c5",
+          "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c3",
+          "2024-OC-185A:p2:v3c2",
+          "npci-source-2bc4cf9e2287ce199104c885:p1:v3c3",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c5",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c3",
+          "npci-source-85a7ce8aeac85ca693b07cef:p2:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p4:v3c6",
+          "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c1",
+          "npci-source-85a7ce8aeac85ca693b07cef:p2:v3c1",
+          "npci-source-2bc4cf9e2287ce199104c885:p1:v3c1",
+          "npci-source-85a7ce8aeac85ca693b07cef:p1:v3c2",
+          "npci-source-66fa61ebbe8982d61200cdb3:p1:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p4:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c10",
+          "npci-source-c24a7c4432d9a7ae9147ca77:p2:v3c1",
+          "npci-source-2bc4cf9e2287ce199104c885:p1:v3c2",
+          "npci-source-c24a7c4432d9a7ae9147ca77:p14:v3c15",
+          "npci-source-219d08978b99b248937e1d02:p1:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c7",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c2",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p6:v3c2",
+          "npci-source-5d1df5b936a562f4d77fe48d:p3:v3c2",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c9",
+          "npci-source-107f84a3b2f9d12d91af3c27:p1:v3c1",
+          "npci-source-55743b803953f4de80470cd8:p1:v3c1",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p5:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c9",
+          "npci-source-219d08978b99b248937e1d02:p2:v3c1",
+          "npci-source-e0bcdf246cc0b72edd0b3d0f:p1:v3c1",
+          "npci-source-c24a7c4432d9a7ae9147ca77:p7:v3c3",
+          "npci-source-5a025cae7b53389b87a6fca8:p78:v3c1",
+          "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p5:v3c8",
+          "npci-source-d5ec6000bbd7ff1f214baa63:p5:v3c5",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c4",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p2:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c4",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p5:v3c3",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p5:v3c14",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c6",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p4:v3c3",
+          "npci-source-51ade7aaa1830fdb36eed71e:p1:v3c3",
+          "npci-source-219d08978b99b248937e1d02:p1:v3c1",
+          "npci-source-c24a7c4432d9a7ae9147ca77:p14:v3c16"
+        ],
+        "after_rerank": [
+          "2023-RuPay-022:p1:v3c2",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c6",
+          "npci-source-85a7ce8aeac85ca693b07cef:p4:v3c6",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c3",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c3",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c5",
+          "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c3",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c3",
+          "2023-RuPay-022:p1:v3c1",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c6",
+          "npci-source-66fa61ebbe8982d61200cdb3:p1:v3c1",
+          "npci-source-e0bcdf246cc0b72edd0b3d0f:p1:v3c1",
+          "npci-source-219d08978b99b248937e1d02:p1:v3c1",
+          "npci-source-85a7ce8aeac85ca693b07cef:p4:v3c3",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c5",
+          "npci-source-66fa61ebbe8982d61200cdb3:p1:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p2:v3c3",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c4",
+          "npci-source-85a7ce8aeac85ca693b07cef:p1:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p1:v3c1",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c4",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c5",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c9",
+          "npci-source-219d08978b99b248937e1d02:p1:v3c2",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c12",
+          "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c6",
+          "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c1",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c4",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c7",
+          "npci-source-85a7ce8aeac85ca693b07cef:p4:v3c4",
+          "npci-source-85a7ce8aeac85ca693b07cef:p4:v3c5",
+          "npci-source-5d1df5b936a562f4d77fe48d:p3:v3c2",
+          "npci-source-c24a7c4432d9a7ae9147ca77:p2:v3c1",
+          "npci-source-85a7ce8aeac85ca693b07cef:p2:v3c1",
+          "npci-source-85a7ce8aeac85ca693b07cef:p2:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c12",
+          "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c11",
+          "npci-source-85a7ce8aeac85ca693b07cef:p4:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c9",
+          "npci-source-55743b803953f4de80470cd8:p1:v3c1",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c10",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c2",
+          "npci-source-c24a7c4432d9a7ae9147ca77:p14:v3c16",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p6:v3c2",
+          "npci-source-219d08978b99b248937e1d02:p2:v3c1",
+          "npci-source-c24a7c4432d9a7ae9147ca77:p7:v3c3",
+          "2024-OC-185A:p2:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c11",
+          "npci-source-2bc4cf9e2287ce199104c885:p1:v3c1",
+          "npci-source-51ade7aaa1830fdb36eed71e:p1:v3c3",
+          "npci-source-2bc4cf9e2287ce199104c885:p1:v3c3",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p5:v3c14",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p2:v3c2",
+          "npci-source-c24a7c4432d9a7ae9147ca77:p14:v3c15",
+          "npci-source-107f84a3b2f9d12d91af3c27:p1:v3c1",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p5:v3c3",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p5:v3c8",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p4:v3c3",
+          "npci-source-2bc4cf9e2287ce199104c885:p1:v3c2",
+          "npci-source-9a01e887aa2ee7199d96bfc4:p5:v3c2",
+          "npci-source-d5ec6000bbd7ff1f214baa63:p5:v3c5",
+          "npci-source-5a025cae7b53389b87a6fca8:p78:v3c1"
+        ],
+        "protected_seed_ids": [
+          "2023-RuPay-022:p1:v3c1",
+          "2023-RuPay-022:p1:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c6"
+        ],
+        "topic_query": "How is the linked RuPay card limit selected under  ?",
+        "table_focus_ids": [],
+        "phase_focus_ids": [],
+        "overview_change_ids": [],
+        "phase_companion_ids": []
+      },
+      "retrieval_seed_policy": "balanced",
+      "research_policy": "publisher_neutral_v2",
+      "followup_query": null,
+      "query_plan": {
+        "query": "How is the linked RuPay card limit selected under circular 022?",
+        "entity": "",
+        "entity_basis": "unspecified",
+        "requested_aspects": [
+          "limits"
+        ],
+        "product_filter": null,
+        "issue_date_cutoff": null,
+        "selected_document_ids": [],
+        "focus_terms": [
+          "022",
+          "card",
+          "circular",
+          "limit",
+          "linked",
+          "rupay",
+          "selected",
+          "under"
+        ],
+        "note": "Entity is research context, not an automatic legal-applicability decision. Unknown metadata stays eligible."
+      },
+      "evidence_map": [
+        {
+          "citation": "S1",
+          "document_id": "2023-RuPay-022",
+          "title": "RuPay I OC022 I FY 23-24 I RuPay Credit Card – Transaction limit for linked RuPay Credit Card on UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2023-11-16",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S2",
+          "document_id": "2023-RuPay-022",
+          "title": "RuPay I OC022 I FY 23-24 I RuPay Credit Card – Transaction limit for linked RuPay Credit Card on UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2023-11-16",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S3",
+          "document_id": "npci-source-85a7ce8aeac85ca693b07cef",
+          "title": "RuPay I OC019A I FY 22-23 I Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S4",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 4,
+          "section": "Document opening",
+          "aspects": [
+            "limits",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S5",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "definitions",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S6",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 4,
+          "section": "Document opening",
+          "aspects": [
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S7",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S8",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S9",
+          "document_id": "npci-source-85a7ce8aeac85ca693b07cef",
+          "title": "RuPay I OC019A I FY 22-23 I Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S10",
+          "document_id": "npci-source-85a7ce8aeac85ca693b07cef",
+          "title": "RuPay I OC019A I FY 22-23 I Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S11",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 4,
+          "section": "Document opening",
+          "aspects": [
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S12",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "definitions"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S13",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S14",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 4,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S15",
+          "document_id": "npci-source-51ade7aaa1830fdb36eed71e",
+          "title": "Annexure-B-Frequently Asked Questions for Platinum and Select Cards FY2025-26",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 7,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "exceptions",
+            "limits",
+            "timing"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "same_feature"
+        },
+        {
+          "citation": "S16",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 4,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "adjacent_context"
+        },
+        {
+          "citation": "S17",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "adjacent_context"
+        },
+        {
+          "citation": "S18",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "adjacent_context"
+        }
+      ],
+      "aspect_coverage": [
+        {
+          "aspect": "limits",
+          "label": "Limits and thresholds",
+          "citations": [
+            "S1",
+            "S2",
+            "S4",
+            "S5",
+            "S6",
+            "S11",
+            "S15"
+          ],
+          "status": "passages_found"
+        }
+      ],
+      "coverage_basis": "Heuristic passage labels; finding a passage does not prove completeness or legal applicability.",
+      "graph_context": {
+        "status": "not_applicable",
+        "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+        "topics": [],
+        "max_hops": 2,
+        "max_graph_chunks": 12,
+        "relationships": [],
+        "expected_anchor_ids": [],
+        "source_gaps": [],
+        "cautions": [],
+        "review_status": "proposed_ai_assisted",
+        "limitation": "Proposed links guide source retrieval only. No automatic supersession or current-applicability decision."
+      }
+    },
+    "sources": [
+      {
+        "id": "2023-RuPay-022:p1:v3c1",
+        "document_id": "2023-RuPay-022",
+        "page": 1,
+        "text": "NPCI/2023-24/RuPay/022 16th November 2023 To, All Members – RuPay & UPI Dear Sir/Madam, Subject: Transaction limit for linked RuPay Credit Card on UPI Since the launch of RuPay Credit Card on UPI in Sept’22, it has gained high traction and growth in terms of volume and value. To further enhance customer experience and enable customers to carry out high value transactions on e-commerce, travel bookings (flight, hotel), health care services, educational institutes, etc., the below enhancement shall take place: The limit for RuPay Credit Card on UPI transactions shall be the lowest of the following:",
+        "title": "RuPay I OC022 I FY 23-24 I RuPay Credit Card – Transaction limit for linked RuPay Credit Card on UPI",
+        "circular_number": "022",
+        "series": "RuPay",
+        "issue_date": "2023-11-16",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_022_I_FY_23_24_I_Ru_Pay_Credit_Card_Transaction_limit_for_linked_Ru_Pay_Credit_Card_on_UPI_6ab86555e4.pdf",
+        "method": "text",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay",
+          "UPI"
+        ],
+        "reference_label": "NPCI/2023-24/RuPay/022",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 95,
+        "section_id": "2023-RuPay-022:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2023-RuPay-022:p1:v3c2",
+        "feature_ids": [
+          "credit_on_upi",
+          "rupay_cards"
+        ],
+        "family": "022",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03252,
+        "citation": "S1",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "limits"
+        ]
+      },
+      {
+        "id": "2023-RuPay-022:p1:v3c2",
+        "document_id": "2023-RuPay-022",
+        "page": 1,
+        "text": "i. RuPay Credit Card limit set by the issuer ii. The limit put in place by the issuer for ‘RuPay Credit Card on UPI’ transactions as per their risk management framework. iii. Limit set by the customer, as per RBI circular on Enhancing Security of Card Transactions dated January 15, 2020. Yours faithfully, SD/- Kunal Kalawatia Chief of Products 1001A, The Capital, B Wing, 10th Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 051. T: +91 22 40009100 F: +91 22 40009101 contact@npci.org.inwww.npci.org.in CIN: U74990MH2008NPL189067",
+        "title": "RuPay I OC022 I FY 23-24 I RuPay Credit Card – Transaction limit for linked RuPay Credit Card on UPI",
+        "circular_number": "022",
+        "series": "RuPay",
+        "issue_date": "2023-11-16",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_022_I_FY_23_24_I_Ru_Pay_Credit_Card_Transaction_limit_for_linked_Ru_Pay_Credit_Card_on_UPI_6ab86555e4.pdf",
+        "method": "text",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay",
+          "UPI"
+        ],
+        "reference_label": "NPCI/2023-24/RuPay/022",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 95,
+        "end_word": 180,
+        "section_id": "2023-RuPay-022:s0",
+        "section_heading": "Document opening",
+        "clause_label": "i.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2023-RuPay-022:p1:v3c1",
+        "next_chunk_id": "",
+        "feature_ids": [
+          "credit_on_upi",
+          "rupay_cards"
+        ],
+        "family": "022",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03252,
+        "citation": "S2",
+        "rerank_score": 4.32125,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "limits"
+        ]
+      },
+      {
+        "id": "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c6",
+        "document_id": "npci-source-85a7ce8aeac85ca693b07cef",
+        "page": 3,
+        "text": "12. Merchant shall get an instant notification that the transaction carried out using linked credit card account.",
+        "title": "RuPay I OC019A I FY 22-23 I Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_019_A_I_FY_22_23_I_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_b72866b48b.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 199,
+        "end_word": 216,
+        "section_id": "npci-source-85a7ce8aeac85ca693b07cef:s0",
+        "section_heading": "Document opening",
+        "clause_label": "12.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c5",
+        "next_chunk_id": "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c7",
+        "feature_ids": [
+          "credit_on_upi",
+          "rupay_cards"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02899,
+        "citation": "S3",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c6",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 4,
+        "text": "d. Allow customers to check billed and unbilled amount, limit blocked basis pre-auth in real- time on app. Kunal Kalawatia Chief ofProducts Note: This OC is an amendment to OC-NPCI/2022-23/RuPay/019 issued on 4th October 2022. The clarifications have been made effect in point no. 1 & 4 respectively. 1001A, The Capital, B Wing, 10th Floor. BandraKuriaCompiex,Bandra(E),Mumbai4ooo51. T:+912240009100F:+912240009101 contact@npci.org.in www.npci.org.in CIN: U74990MH2008NPL189067",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 74,
+        "end_word": 135,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "d.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c5",
+        "next_chunk_id": "",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.01205,
+        "citation": "S4",
+        "rerank_score": 3.70386,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c3",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 3,
+        "text": "8. Members shall follow standard transaction limits as defined in NPCI circular NPCl/UPI/OC- 120/2021 dated 24th September 2021, and as updated from time to time.",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 52,
+        "end_word": 77,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "8.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c2",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c4",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02277,
+        "citation": "S5",
+        "rerank_score": 3.27202,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "definitions",
+          "limits"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c3",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 4,
+        "text": "a. Allow customers to avail value added services such as EMl conversion, limits management, reward update, redemption, spend analysis etc. on app.",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 22,
+        "end_word": 44,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "a.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c2",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c4",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02099,
+        "citation": "S6",
+        "rerank_score": 3.22868,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "limits"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c5",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 3,
+        "text": "11. While making a payment to a merchant, if customer has not set up a default debit account, app shall provide option for customer to select any of their linked accounts with account type to be debited.",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 162,
+        "end_word": 199,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "11.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c4",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c6",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02445,
+        "citation": "S7",
+        "rerank_score": 3.07068,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c3",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 2,
+        "text": "2. Acquirers1 shall ensure that cash withdrawal at merchants shall not be permitted Apps, PsP and Issuers? shall ensure P2P, P2PM, card to card payments shall not be permitted.",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 260,
+        "end_word": 289,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c4",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02192,
+        "citation": "S8",
+        "rerank_score": 2.91395,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c7",
+        "document_id": "npci-source-85a7ce8aeac85ca693b07cef",
+        "page": 3,
+        "text": "13. Apps and issuers shall provide functionality to check available balance, total outstanding on real time basis.",
+        "title": "RuPay I OC019A I FY 22-23 I Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_019_A_I_FY_22_23_I_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_b72866b48b.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 216,
+        "end_word": 233,
+        "section_id": "npci-source-85a7ce8aeac85ca693b07cef:s0",
+        "section_heading": "Document opening",
+        "clause_label": "13.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c6",
+        "next_chunk_id": "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c8",
+        "feature_ids": [
+          "credit_on_upi",
+          "rupay_cards"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S9",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-85a7ce8aeac85ca693b07cef",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c5",
+        "document_id": "npci-source-85a7ce8aeac85ca693b07cef",
+        "page": 3,
+        "text": "11. While making a payment to a merchant, if customer has not set up a default debit account, app shall provide option for customer to select any of their linked accounts with account type to be debited.",
+        "title": "RuPay I OC019A I FY 22-23 I Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_I_OC_019_A_I_FY_22_23_I_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_b72866b48b.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 162,
+        "end_word": 199,
+        "section_id": "npci-source-85a7ce8aeac85ca693b07cef:s0",
+        "section_heading": "Document opening",
+        "clause_label": "11.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c4",
+        "next_chunk_id": "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c6",
+        "feature_ids": [
+          "credit_on_upi",
+          "rupay_cards"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S10",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-85a7ce8aeac85ca693b07cef",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c5",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 4,
+        "text": "c. Provide due date, minimum amount due and total amount due, for credit card bill repayment",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 58,
+        "end_word": 74,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "c.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c4",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c6",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S11",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "limits"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c4",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 3,
+        "text": "9. Apps shall ensure complete transparency on transactions made by customer using credit card, by means of easily accessible transaction history (preferably also in downloadable format) and clearly visible user interface, while making the payment. Credit card issuers and apps shall send appropriate notifications / communications to the customer, during each event of credit card lifecycle for such transactions. 1o. The customer shall be able to set the default option between multiple linked accounts (including credit / CAsA3 / overdraft / prepaid) for merchant transactions.",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 77,
+        "end_word": 162,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "9.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c3",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c5",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S12",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "definitions"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c2",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 3,
+        "text": "7. Acquirers will inform and educate merchants, to enable all merchants for credit cards and",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 37,
+        "end_word": 52,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "7.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c1",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c3",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S13",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c4",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 4,
+        "text": "b. Maintain separate-mobile-number-attached to an addon card, for-the-card-holder to link it with an app.",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 44,
+        "end_word": 58,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "b.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c3",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c5",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S14",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "npci-source-51ade7aaa1830fdb36eed71e:p7:v3c2",
+        "document_id": "npci-source-51ade7aaa1830fdb36eed71e",
+        "page": 7,
+        "text": "2. Is ATM transactions covered? No, ATM transaction is not covered. successful RuPay Card induced domestic / international financial transaction at any POS (contactless / contact) or e-com, both Intra & Inter – bank i.e. on- us or off –us,(which also includes any RuPay Credit card linked UPI transaction) within 30 days prior to date of accident including accident date of RuPay Cardholders are covered. Q6. Is there any age limit for opting Permanent Total Disability Policy? Ans. Permanent Total disability Insurance policy is open to all RuPay cardholders above subject to fulfilment of the terms and conditions of the policy. Q7. Does the policy have a worldwide coverage? Ans. Yes, the Permanent Total Disability policy will cover you even if the incident has happened when out of the country. Claim will be paid in Indian rupees as per the sum insured on submission of required documentation. There is no negative list of countries. Q8. Who can be the beneficiary? Ans. Beneficiary will be the insured under this policy. Q9. What are the claim documents to be submitted in case of claim? Ans. Permanent Total Disability Claim Forms:-",
+        "title": "Annexure-B-Frequently Asked Questions for Platinum and Select Cards FY2025-26",
+        "circular_number": "",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Annexure_B_Frequently_Asked_Questions_for_Platinum_and_Select_Cards_FY_2025_26_a256f78986.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference not verified",
+        "fiscal_year": "2025-26",
+        "source_coverage": {
+          "total_pages": 10,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 54,
+        "end_word": 242,
+        "section_id": "npci-source-51ade7aaa1830fdb36eed71e:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-51ade7aaa1830fdb36eed71e:p7:v3c1",
+        "next_chunk_id": "npci-source-51ade7aaa1830fdb36eed71e:p7:v3c3",
+        "feature_ids": [
+          "credit_on_upi",
+          "rupay_cards"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S15",
+        "retrieval_reason": "same_feature",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "exceptions",
+          "limits",
+          "timing"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c2",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 4,
+        "text": "17. In the next phase, following functionality to be enabled at the app and issuer shall:",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 6,
+        "end_word": 22,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "17.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c1",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c3",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S16",
+        "retrieval_reason": "adjacent_context",
+        "via_document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c6",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 3,
+        "text": "12. Merchant shall get an instant notification that the transaction carried out using linked credit card account.",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 199,
+        "end_word": 216,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "12.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c5",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c7",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S17",
+        "retrieval_reason": "adjacent_context",
+        "via_document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 2,
+        "text": "1. During credit card on-boarding on the apps, the device binding and UPl PiN setting process shall include and be construed as customer consent for credit card enablement for all types of transactions on UPl. For international transaction enablement on UPl, the existing process from the UPI app shall apply.",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 210,
+        "end_word": 260,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c1",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c3",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S18",
+        "retrieval_reason": "adjacent_context",
+        "via_document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Under circular 022 (NPCI/2023-24/RuPay/022), the transaction limit for a linked RuPay Credit Card on UPI is selected as the lowest of three specific values: i) the RuPay Credit Card limit set by the issuer, ii) the limit put in place by the issuer for 'RuPay Credit Card on UPI' transactions as per their risk management framework, and iii) the limit set by the customer as per RBI circular on Enhancing Security of Card Transactions dated January 15, 2020.",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "draft_index": 1,
+        "support_status": "automated_supported"
+      }
+    ],
+    "warnings": [
+      "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+      "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+      "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+      "Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld for review.",
+      "Citation IDs are validated. Whether each citation supports its claim still requires review.",
+      "The answer may omit a material qualification or contain an unresolved difference in scope. Inspect the evidence review below."
+    ],
+    "answer": "Potentially incomplete draft — the advisory review flagged a possible qualification or scope gap. Inspect the evidence before reuse.",
+    "abstained": false,
+    "central_answer_status": "retained",
+    "response_status": "incomplete",
+    "coverage_check": {
+      "status": "issues_flagged",
+      "findings": [
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer cites S1 and S2 to support the claim that the limit is the lowest of three values. However, S1 (excerpts S1.1) only states 'The limit for RuPay Credit Card on UPI transactions shall be the lowest of the following:' without listing the values. The specific list (i, ii, iii) appears in S2 (excerpt S2.1). While the answer combines them, the instruction requires selecting specific excerpts that support the reason. Relying solely on S1 for the full statement is an omission because S1 does not contain the list itself; the complete evidence required to support the 'three values' claim exists only in S2.",
+          "evidence_ids": [
+            "S1.1",
+            "S2.1"
+          ],
+          "quotes": [
+            {
+              "citation": "S1",
+              "quote": "NPCI/2023-24/RuPay/022 16th November 2023 To, All Members – RuPay & UPI Dear Sir/Madam, Subject: Transaction limit for linked RuPay Credit Card on UPI Since the launch of RuPay Credit Card on UPI in Sept’22, it has gained high traction and growth in terms of volume and value. To further enhance customer experience and enable customers to carry out high value transactions on e-commerce, travel bookings (flight, hotel), health care services, educational institutes, etc., the below enhancement shall take place: The limit for RuPay Credit Card on UPI transactions shall be the lowest of the following:"
+            },
+            {
+              "citation": "S2",
+              "quote": "i. RuPay Credit Card limit set by the issuer ii. The limit put in place by the issuer for ‘RuPay Credit Card on UPI’ transactions as per their risk management framework. iii. Limit set by the customer, as per RBI circular on Enhancing Security of Card Transactions dated January 15, 2020. Yours faithfully, SD/- Kunal Kalawatia Chief of Products 1001A, The Capital, B Wing, 10th Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 051. T: +91 22 40009100 F: +91 22 40009101 contact@npci.org.inwww.npci.org.in CIN: U74990MH2008NPL189067"
+            }
+          ]
+        }
+      ],
+      "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+    },
+    "elapsed_ms": 11406,
+    "timing": {
+      "total_seconds": 11.406,
+      "budget_seconds": 120.0,
+      "stages": [
+        {
+          "stage": "retrieval",
+          "seconds": 0.015
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.047
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.093
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.0
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.016
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 1.328
+        },
+        {
+          "stage": "generation",
+          "seconds": 4.844
+        },
+        {
+          "stage": "claim_support",
+          "seconds": 1.015
+        },
+        {
+          "stage": "coverage",
+          "seconds": 4.016
+        }
+      ],
+      "model_calls": [
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 33,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.047
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.016
+        },
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 37,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.016
+        },
+        {
+          "stage": "generation",
+          "status": "completed",
+          "timeout_seconds": 60.0,
+          "prompt_tokens": 7243,
+          "output_tokens": 174,
+          "load_seconds": 0.002,
+          "prompt_seconds": 2.404,
+          "decode_seconds": 2.306,
+          "done_reason": "stop",
+          "seconds": 4.844
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 1050,
+          "output_tokens": 31,
+          "load_seconds": 0.003,
+          "prompt_seconds": 0.397,
+          "decode_seconds": 0.449,
+          "done_reason": "stop",
+          "seconds": 1.015
+        },
+        {
+          "stage": "coverage",
+          "status": "completed",
+          "timeout_seconds": 15.0,
+          "prompt_tokens": 4499,
+          "output_tokens": 178,
+          "load_seconds": 0.002,
+          "prompt_seconds": 1.467,
+          "decode_seconds": 2.412,
+          "done_reason": "stop",
+          "seconds": 4.016
+        }
+      ]
+    }
+  },
+  "seconds": 11.406,
+  "citation_ids_resolve": true,
+  "answer_characters": 457
+}

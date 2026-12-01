@@ -20,6 +20,20 @@ Complete [setup](../../HOW_TO_RUN.md) first. Two main tasks use the same evidenc
 
 Clarify ambiguous references. If evidence is unavailable, explaining the gap can be the correct result. An issue-date cutoff is not an effective-date guarantee. Temporary jobs disappear when the server restarts; saved work persists locally.
 
+## Continue a conversation
+
+Questions and answers save automatically in the conversation selector. Ask a follow-up such as “What is the wallet balance limit in that circular?” after naming one circular. Inspect **Question used for retrieval** when wording is resolved. You can also ask “Explain your second point”, “What did you mean by that?” or “Put your answer in a table.” These requests use a bounded copy of recent displayed answers to understand the reference and retrieve evidence again. If multiple references are possible, name the intended one. Older turns may be omitted from model context even though they remain saved; a notice appears when the resolver shortens history. A new explicit topic is searched independently.
+
+Use **New conversation** to clear conversational context. Saved conversations can be reopened, exported with each turn's evidence, or permanently deleted after confirmation. An interrupted turn is marked failed after restart; earlier completed turns remain available. Source excerpts are saved snapshots; opening the source reader uses the current library. If the library changed, recheck the current source before reuse.
+
+**Save answer** still copies an individual result into Saved work. Conversation history is not human approval or the independent evaluation dataset.
+
+## Find new NPCI releases
+
+Open **Source updates**. The first successful scan is a baseline, not a list of newly issued documents. Later checks label new or changed listings. Review each product's last successful check and errors. The default interval is 12 hours while the application runs; use **Check now**, pause or change the interval.
+
+Filter the listings and select **Download and preview** for a public PDF. Inspect extraction in Add documents, then follow the existing prepare/build/activate stages. Empty/scanned text and duplicates need attention; downloading alone does not make a document searchable. Only NPCI sources with official provenance are accepted in this release.
+
 ## Understand a change
 
 1. Select **Understand a change → Choose documents**.
@@ -53,3 +67,12 @@ In-product sign-off is separate from the independently reviewed 50-case project 
 | Graph degraded | Maintained links failed validation; ordinary retrieval remains available |
 
 Report failures with the exact question, filters, answer, citations, warnings, commit and original evidence supporting the correction. Keep unsuccessful results. See [current findings](../PRODUCT_MATURITY_20261028.md).
+
+
+## Presentation interface (28 November 2026)
+
+The main menus retain their existing functions. **Ask a question** holds full conversations; **Saved work** holds individual saved answers and change summaries. **Source review** checks library text and metadata, while optional **Human sign-off** records a colleague's decision on a saved response. Neither replaces independent project evaluation.
+
+Detailed automated findings are under **Evidence limitations — inspect flagged points**. The incomplete-answer notice, source warnings and check-failure states remain visible. Open the details and citations when discussing a flagged answer.
+
+**About this project** provides the presentation overview: purpose, three workflows, ingestion and retrieval flow, and current limitations. Library maintenance and retrieval checks remain under **Manage library & tools**.

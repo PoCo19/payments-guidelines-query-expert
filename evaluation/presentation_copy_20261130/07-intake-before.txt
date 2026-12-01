@@ -1,0 +1,112 @@
+Browser tab: 2, Title: "NPCI Circular Intelligence", URL: "http://127.0.0.1:8765/?view=intake".
+1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=intake
+	2 container product-navigation
+		3 link Description: NPCI Circular Intelligence home, Value: 127.0.0.1:8765/
+		4 text YOUR WORKSPACE
+		5 container Main navigation
+			6 button Ask a question
+			7 link Description: Understand a change, Value: 127.0.0.1:8765/work?kind=impact
+			8 link Description: Saved work, Value: 127.0.0.1:8765/work
+			9 button Document library
+			10 button Source updates
+			11 button (collapsed) Manage library & tools, Secondary Actions: Expand
+				12 text Manage library & tools
+			13 button About this project
+		14 text  Runs on your computer
+		15 text Research backed by circulars
+	16 container
+		17 container
+			18 text WORKSPACE /
+			19 text Add documents
+		20 text  Local AI assistant
+		21 container intake
+			22 text EXPAND THE LIBRARY
+			23 heading Add documents, Value: 1
+				24 text Add documents
+			25 text Add an NPCI PDF or Markdown file, review its text, then make it searchable. The current library stays available until you activate the new version.
+			26 content list
+				27 container
+					28 AXListMarker 1. 
+					29 text Upload and register
+				30 container
+					31 AXListMarker 2. 
+					32 text Review text
+				33 container
+					34 AXListMarker 3. 
+					35 text Build index
+				36 container
+					37 AXListMarker 4. 
+					38 text Activate
+			39 container intake-form
+				40 container
+					41 text Document file
+					42 button Document file, ID: intake-file
+				43 container
+					44 text Title
+					45 text field (settable) Title, ID: intake-title
+				46 container
+					47 text Issuer
+					48 text field Issuer, Value: NPCI, ID: intake-issuer
+				49 container
+					50 text Document type
+					51 text field (settable) Document type, ID: intake-type
+				52 container
+					53 text Official reference
+					54 text field (settable) Official reference, ID: intake-reference
+				55 container
+					56 text Products / topics, separated by commas
+					57 text field (settable) Products / topics, separated by commas, ID: intake-products
+				58 container
+					59 text Official NPCI source URL
+					60 text field (settable) Official NPCI source URL, ID: intake-url
+				61 container
+					62 text Acquired on
+					63 date field (settable) Acquired on, Value: 2026-11-30, ID: intake-retrieved
+						64 container
+							65 stepper
+							66 stepper
+							67 stepper
+						68 pop up button Show date picker Show date picker
+				69 container
+					70 text Issue date, if known
+					71 date field (settable) Issue date, if known, ID: intake-issued
+						72 container
+							73 stepper
+							74 stepper
+							75 stepper
+						76 pop up button Show date picker Show date picker
+				77 container
+					78 text Public update date, if known
+					79 date field (settable) Public update date, if known, ID: intake-updated
+						80 container
+							81 stepper
+							82 stepper
+							83 stepper
+						84 pop up button Show date picker Show date picker
+				85 container
+					86 text Source limitations
+					87 text entry area (settable) Source limitations, ID: intake-notes
+				88 container
+					89 checkbox (settable, integer) Description: Allow partial extraction after source review. Missing pages will remain flagged., Value: 0, ID: intake-partial
+					90 text  Allow partial extraction after source review. Missing pages will remain flagged.
+				91 button Upload and preview
+			92 text Up to 10 MB per file, 10 files per batch. Scanned PDFs need OCR before import. Revisions of existing documents use the reviewed command-line workflow.
+			93 heading Library versions, Value: 2
+				94 text Library versions
+			95 button Refresh versions, ID: intake-refresh
+			96 container intake-releases
+				97 container
+					98 button npci-submission-20261127
+					99 text  · previous activation
+				100 container
+					101 button payments-ocr-audit-20261015
+					102 text  · previous activation
+				103 container
+					104 button payments-oc185b-repair-20261014
+					105 text  · previous activation
+				106 container
+					107 button payments-rbi-core-20261009
+					108 text  · previous activation
+		109 text NPCI CIRCULAR INTELLIGENCE Capstone project ·  Current sources: NPCI.
+
+The focused UI element is 1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=intake

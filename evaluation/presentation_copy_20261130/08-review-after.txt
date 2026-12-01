@@ -1,0 +1,1041 @@
+Browser tab: 2, Title: "NPCI Circular Intelligence", URL: "http://127.0.0.1:8765/?view=review".
+1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=review
+	2 container product-navigation
+		3 link Description: NPCI Circular Intelligence home, Value: 127.0.0.1:8765/
+		4 text YOUR WORKSPACE
+		5 container Main navigation
+			6 button Ask a question
+			7 link Description: Understand a change, Value: 127.0.0.1:8765/work?kind=impact
+			8 link Description: Saved work, Value: 127.0.0.1:8765/work
+			9 button Document library
+			10 button Source updates
+			11 button (collapsed) Manage library & tools, Secondary Actions: Expand
+				12 text Manage library & tools
+			13 button About this project
+		14 text  Runs on your computer
+		15 text Research backed by circulars
+	16 container
+		17 container
+			18 text WORKSPACE /
+			19 text Source review
+		20 text  Local AI assistant
+		21 container review
+			22 text REVIEW THE SOURCE
+			23 heading Source review, Value: 1
+				24 text Source review
+			25 text Review extracted text, dates and document links against the original PDFs.
+			26 button (collapsed) Applying corrections, Secondary Actions: Expand
+				27 text Applying corrections
+			28 button Refresh review queue, ID: refresh-review
+			29 text 2083 pages flagged · 1813 register entries with missing metadata · 10 annotations
+			30 container review-queue
+				31 container (showing 0-500 of 2084 items)
+					32 button (expanded) Page review queue, Secondary Actions: Collapse
+						33 text Page review queue
+					34 text 2023-UPI-175 · page 4 · source priority review, currency symbol check, ocr numbers or dates · 0 corrections 
+					35 button Inspect source
+					36 text 2024-OC-208 · page 5 · source priority review, currency symbol check, ocr numbers or dates · 0 corrections 
+					37 button Inspect source
+					38 text 2025-OC-184B · page 3 · source priority review, currency symbol check, ocr numbers or dates · 0 corrections 
+					39 button Inspect source
+					40 text 2025-OC-221 · page 4 · source priority review, currency symbol check, ocr numbers or dates · 0 corrections 
+					41 button Inspect source
+					42 text npci-source-538902031dc6d048f5be2619 · page 2 · thin extracted page text, source priority review, currency symbol check, table or annexure layout · 0 corrections 
+					43 button Inspect source
+					44 text 2025-OC-229 · page 4 · currency symbol check, ocr numbers or dates · 0 corrections 
+					45 button Inspect source
+					46 text npci-source-01913227611e39bc72a8c4f9 · page 1 · currency symbol check · 0 corrections 
+					47 button Inspect source
+					48 text npci-source-026684e805d58fe258a9ae94 · page 9 · currency symbol check · 0 corrections 
+					49 button Inspect source
+					50 text npci-source-0669d7e39d814edaf0c91db8 · page 6 · currency symbol check · 0 corrections 
+					51 button Inspect source
+					52 text npci-source-0e8abe433cdd00ee890b7128 · page 1 · currency symbol check, table or annexure layout · 0 corrections 
+					53 button Inspect source
+					54 text npci-source-130c6045933df491b9f1deae · page 1 · currency symbol check · 0 corrections 
+					55 button Inspect source
+					56 text npci-source-20279139eeb289e4f532140b · page 7 · currency symbol check · 0 corrections 
+					57 button Inspect source
+					58 text npci-source-20279139eeb289e4f532140b · page 9 · currency symbol check · 0 corrections 
+					59 button Inspect source
+					60 text npci-source-3169d94b83c00c648079db8c · page 9 · currency symbol check · 0 corrections 
+					61 button Inspect source
+					62 text npci-source-35adc51fe8d6acea9bb04c45 · page 3 · currency symbol check, table or annexure layout · 0 corrections 
+					63 button Inspect source
+					64 text npci-source-3b22d47c7088435181699774 · page 1 · currency symbol check · 0 corrections 
+					65 button Inspect source
+					66 text npci-source-4b9eb42761efb212f76c4fd7 · page 1 · currency symbol check, table or annexure layout · 0 corrections 
+					67 button Inspect source
+					68 text npci-source-53892a7ed122ff8846775014 · page 17 · currency symbol check · 0 corrections 
+					69 button Inspect source
+					70 text npci-source-57aece45602febb1468eab7d · page 1 · currency symbol check · 0 corrections 
+					71 button Inspect source
+					72 text npci-source-5a1b9068ee79cfbe20813ce2 · page 2 · currency symbol check · 0 corrections 
+					73 button Inspect source
+					74 text npci-source-5aa041da8d27558a40cec0b6 · page 7 · currency symbol check · 0 corrections 
+					75 button Inspect source
+					76 text npci-source-5cab04a52d11a4ee092eca5d · page 2 · currency symbol check, table or annexure layout · 0 corrections 
+					77 button Inspect source
+					78 text npci-source-74921f2b2dc13fe17edd80d8 · page 7 · currency symbol check · 0 corrections 
+					79 button Inspect source
+					80 text npci-source-7f989725b4d63f8844f46a8c · page 1 · currency symbol check · 0 corrections 
+					81 button Inspect source
+					82 text npci-source-84096f65470fe9d0d4b0a200 · page 2 · currency symbol check, table or annexure layout · 0 corrections 
+					83 button Inspect source
+					84 text npci-source-84b0f0a304e0369444035213 · page 3 · currency symbol check · 0 corrections 
+					85 button Inspect source
+					86 text npci-source-86176183bef6bbabbdd2a777 · page 1 · currency symbol check · 0 corrections 
+					87 button Inspect source
+					88 text npci-source-8ad91d27ba5a69d5843bdf4f · page 14 · currency symbol check · 0 corrections 
+					89 button Inspect source
+					90 text npci-source-8c10bd007d08a231f1f3e9b9 · page 1 · currency symbol check · 0 corrections 
+					91 button Inspect source
+					92 text npci-source-940a5eca66591757667c565f · page 16 · currency symbol check · 0 corrections 
+					93 button Inspect source
+					94 text npci-source-940a5eca66591757667c565f · page 17 · currency symbol check · 0 corrections 
+					95 button Inspect source
+					96 text npci-source-99d698a6a85fbd771894a8a9 · page 9 · currency symbol check · 0 corrections 
+					97 button Inspect source
+					98 text npci-source-a7e800b1eb48eb37a6c4f87c · page 7 · currency symbol check · 0 corrections 
+					99 button Inspect source
+					100 text npci-source-a923f0101d79786a7f35d0c3 · page 7 · currency symbol check · 0 corrections 
+					101 button Inspect source
+					102 text npci-source-a98ebd798c1717dee6327d28 · page 1 · currency symbol check, table or annexure layout · 0 corrections 
+					103 button Inspect source
+					104 text npci-source-ac61700a05ea47670775e846 · page 5 · currency symbol check · 0 corrections 
+					105 button Inspect source
+					106 text npci-source-ac61700a05ea47670775e846 · page 10 · currency symbol check · 0 corrections 
+					107 button Inspect source
+					108 text npci-source-b225e2da509d89e57b1c1c09 · page 5 · currency symbol check · 0 corrections 
+					109 button Inspect source
+					110 text npci-source-b4094d390d840a5735c35e50 · page 1 · currency symbol check · 0 corrections 
+					111 button Inspect source
+					112 text npci-source-b84bde8ffa043628e62a1541 · page 9 · currency symbol check · 0 corrections 
+					113 button Inspect source
+					114 text npci-source-c0f5a1ec97618edf59f28eb4 · page 1 · currency symbol check · 0 corrections 
+					115 button Inspect source
+					116 text npci-source-c77af2bf3f2cc45e30f79ed4 · page 38 · currency symbol check · 0 corrections 
+					117 button Inspect source
+					118 text npci-source-ce3cfbb3d01e494f1eab2bdd · page 1 · currency symbol check · 0 corrections 
+					119 button Inspect source
+					120 text npci-source-cf4bf6683f7f889403e5a44d · page 4 · currency symbol check · 0 corrections 
+					121 button Inspect source
+					122 text npci-source-d84e3a509adcc9185e725295 · page 14 · currency symbol check · 0 corrections 
+					123 button Inspect source
+					124 text npci-source-d84e3a509adcc9185e725295 · page 15 · currency symbol check · 0 corrections 
+					125 button Inspect source
+					126 text npci-source-d90cbeadce6d4a27b5033075 · page 1 · currency symbol check · 0 corrections 
+					127 button Inspect source
+					128 text npci-source-dd18d57c65d983df06e66d25 · page 1 · currency symbol check, table or annexure layout · 0 corrections 
+					129 button Inspect source
+					130 text npci-source-dfd8b3b5d8b987616469dc05 · page 3 · currency symbol check · 0 corrections 
+					131 button Inspect source
+					132 text npci-source-e4e1abcbdfb01e89988dff4e · page 1 · currency symbol check · 0 corrections 
+					133 button Inspect source
+					134 text npci-source-e68b62cfc27ced4592cc7ec3 · page 6 · currency symbol check · 0 corrections 
+					135 button Inspect source
+					136 text npci-source-e68b62cfc27ced4592cc7ec3 · page 7 · currency symbol check · 0 corrections 
+					137 button Inspect source
+					138 text npci-source-ebc56da0cf0b0bda75859b53 · page 2 · currency symbol check · 0 corrections 
+					139 button Inspect source
+					140 text npci-source-ec27e21df14783dbc8631c7a · page 1 · currency symbol check · 0 corrections 
+					141 button Inspect source
+					142 text npci-source-f1d92cf19c7e5f31feb1c210 · page 13 · currency symbol check · 0 corrections 
+					143 button Inspect source
+					144 text npci-source-f72e7b8cb87c97841d83c0f1 · page 1 · currency symbol check, table or annexure layout · 0 corrections 
+					145 button Inspect source
+					146 text 2023-UPI-175 · page 3 · source priority review, ocr numbers or dates · 0 corrections 
+					147 button Inspect source
+					148 text 2023-UPI-175 · page 5 · source priority review, ocr numbers or dates · 0 corrections 
+					149 button Inspect source
+					150 text 2023-UPI-175 · page 6 · source priority review, ocr numbers or dates · 0 corrections 
+					151 button Inspect source
+					152 text 2024-OC-197 · page 2 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					153 button Inspect source
+					154 text 2024-OC-198 · page 2 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					155 button Inspect source
+					156 text 2025-OC-208A · page 2 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					157 button Inspect source
+					158 text 2025-OC-208A · page 3 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					159 button Inspect source
+					160 text 2025-OC-208A · page 4 · source priority review, ocr numbers or dates · 0 corrections 
+					161 button Inspect source
+					162 text 2025-OC-216 · page 2 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					163 button Inspect source
+					164 text 2025-OC-216 · page 3 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					165 button Inspect source
+					166 text 2025-OC-222 · page 2 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					167 button Inspect source
+					168 text 2025-OC-222A · page 2 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					169 button Inspect source
+					170 text 2025-OC-229 · page 3 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					171 button Inspect source
+					172 text 2025-OC-229 · page 5 · source priority review, ocr numbers or dates · 0 corrections 
+					173 button Inspect source
+					174 text 2026-OC-208C · page 6 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					175 button Inspect source
+					176 text 2026-OC-229A · page 3 · source priority review, ocr numbers or dates · 0 corrections 
+					177 button Inspect source
+					178 text 2026-OC-229A · page 4 · source priority review, ocr numbers or dates · 0 corrections 
+					179 button Inspect source
+					180 text 2026-OC-229A · page 5 · source priority review, ocr numbers or dates · 0 corrections 
+					181 button Inspect source
+					182 text 2026-OC-229A · page 6 · source priority review, ocr numbers or dates · 0 corrections 
+					183 button Inspect source
+					184 text 2026-OC-229A · page 7 · source priority review, ocr numbers or dates · 0 corrections 
+					185 button Inspect source
+					186 text 2026-OC-234 · page 2 · source priority review, ocr numbers or dates, table or annexure layout · 0 corrections 
+					187 button Inspect source
+					188 text npci-source-02a0bed1190fe3227ff63bf2 · page 3 · thin extracted page text, source priority review · 0 corrections 
+					189 button Inspect source
+					190 text npci-source-0858b31d46e0bd3fc43e34fe · page 52 · thin extracted page text, source priority review · 0 corrections 
+					191 button Inspect source
+					192 text npci-source-095fdd7949c69c270d7f036b · page 1 · missing extracted page text, source priority review · 0 corrections 
+					193 button Inspect source
+					194 text npci-source-095fdd7949c69c270d7f036b · page 3 · missing extracted page text, source priority review · 0 corrections 
+					195 button Inspect source
+					196 text npci-source-095fdd7949c69c270d7f036b · page 4 · missing extracted page text, source priority review · 0 corrections 
+					197 button Inspect source
+					198 text npci-source-0f4094bceee7bee9cf31182e · page 2 · missing extracted page text, source priority review · 0 corrections 
+					199 button Inspect source
+					200 text npci-source-0fb0234a7159acdf4d4df6fd · page 8 · thin extracted page text, source priority review · 0 corrections 
+					201 button Inspect source
+					202 text npci-source-10d5fd9c2f9dc4d6e0cc85f5 · page 2 · thin extracted page text, source priority review · 0 corrections 
+					203 button Inspect source
+					204 text npci-source-10d5fd9c2f9dc4d6e0cc85f5 · page 3 · thin extracted page text, source priority review · 0 corrections 
+					205 button Inspect source
+					206 text npci-source-18f8f3adad42c75cbe36af53 · page 8 · thin extracted page text, source priority review · 0 corrections 
+					207 button Inspect source
+					208 text npci-source-2296e4b363dc76e122aee41a · page 3 · thin extracted page text, source priority review · 0 corrections 
+					209 button Inspect source
+					210 text npci-source-293635f4027ef322aabafd2e · page 1 · missing extracted page text, source priority review · 0 corrections 
+					211 button Inspect source
+					212 text npci-source-30dd2f2d2ee5881949db73a4 · page 5 · thin extracted page text, source priority review · 0 corrections 
+					213 button Inspect source
+					214 text npci-source-30dd2f2d2ee5881949db73a4 · page 10 · thin extracted page text, source priority review · 0 corrections 
+					215 button Inspect source
+					216 text npci-source-311a177fcf285ffb4855bbe2 · page 3 · thin extracted page text, source priority review · 0 corrections 
+					217 button Inspect source
+					218 text npci-source-33ccce4a40eea041ee28bc19 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					219 button Inspect source
+					220 text npci-source-3a487013da9e90a719667b89 · page 3 · missing extracted page text, source priority review · 0 corrections 
+					221 button Inspect source
+					222 text npci-source-3a487013da9e90a719667b89 · page 4 · missing extracted page text, source priority review · 0 corrections 
+					223 button Inspect source
+					224 text npci-source-3a7d9392ffe0d6df03fda9a1 · page 3 · thin extracted page text, source priority review, table or annexure layout · 0 corrections 
+					225 button Inspect source
+					226 text npci-source-3ff3183773e21dd27e0149c3 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					227 button Inspect source
+					228 text npci-source-454ef611a7487b901b47863b · page 2 · missing extracted page text, source priority review · 0 corrections 
+					229 button Inspect source
+					230 text npci-source-4b9eb42761efb212f76c4fd7 · page 3 · missing extracted page text, source priority review · 0 corrections 
+					231 button Inspect source
+					232 text npci-source-5a025cae7b53389b87a6fca8 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					233 button Inspect source
+					234 text npci-source-5a025cae7b53389b87a6fca8 · page 2 · missing extracted page text, source priority review · 0 corrections 
+					235 button Inspect source
+					236 text npci-source-5a025cae7b53389b87a6fca8 · page 4 · thin extracted page text, source priority review · 0 corrections 
+					237 button Inspect source
+					238 text npci-source-5a025cae7b53389b87a6fca8 · page 12 · thin extracted page text, source priority review · 0 corrections 
+					239 button Inspect source
+					240 text npci-source-5a025cae7b53389b87a6fca8 · page 14 · thin extracted page text, source priority review · 0 corrections 
+					241 button Inspect source
+					242 text npci-source-5a025cae7b53389b87a6fca8 · page 15 · thin extracted page text, source priority review · 0 corrections 
+					243 button Inspect source
+					244 text npci-source-5a025cae7b53389b87a6fca8 · page 16 · thin extracted page text, source priority review · 0 corrections 
+					245 button Inspect source
+					246 text npci-source-5a025cae7b53389b87a6fca8 · page 17 · thin extracted page text, source priority review · 0 corrections 
+					247 button Inspect source
+					248 text npci-source-5a025cae7b53389b87a6fca8 · page 18 · thin extracted page text, source priority review · 0 corrections 
+					249 button Inspect source
+					250 text npci-source-5a025cae7b53389b87a6fca8 · page 20 · thin extracted page text, source priority review · 0 corrections 
+					251 button Inspect source
+					252 text npci-source-5a025cae7b53389b87a6fca8 · page 23 · thin extracted page text, source priority review · 0 corrections 
+					253 button Inspect source
+					254 text npci-source-5a025cae7b53389b87a6fca8 · page 26 · thin extracted page text, source priority review · 0 corrections 
+					255 button Inspect source
+					256 text npci-source-5a025cae7b53389b87a6fca8 · page 32 · thin extracted page text, source priority review · 0 corrections 
+					257 button Inspect source
+					258 text npci-source-5a025cae7b53389b87a6fca8 · page 36 · thin extracted page text, source priority review · 0 corrections 
+					259 button Inspect source
+					260 text npci-source-5a025cae7b53389b87a6fca8 · page 37 · thin extracted page text, source priority review · 0 corrections 
+					261 button Inspect source
+					262 text npci-source-5a025cae7b53389b87a6fca8 · page 40 · thin extracted page text, source priority review · 0 corrections 
+					263 button Inspect source
+					264 text npci-source-5a025cae7b53389b87a6fca8 · page 43 · thin extracted page text, source priority review · 0 corrections 
+					265 button Inspect source
+					266 text npci-source-5a025cae7b53389b87a6fca8 · page 48 · thin extracted page text, source priority review · 0 corrections 
+					267 button Inspect source
+					268 text npci-source-5a025cae7b53389b87a6fca8 · page 63 · thin extracted page text, source priority review · 0 corrections 
+					269 button Inspect source
+					270 text npci-source-5a025cae7b53389b87a6fca8 · page 88 · thin extracted page text, source priority review · 0 corrections 
+					271 button Inspect source
+					272 text npci-source-5a025cae7b53389b87a6fca8 · page 96 · thin extracted page text, source priority review · 0 corrections 
+					273 button Inspect source
+					274 text npci-source-5a025cae7b53389b87a6fca8 · page 101 · thin extracted page text, source priority review · 0 corrections 
+					275 button Inspect source
+					276 text npci-source-5a025cae7b53389b87a6fca8 · page 103 · missing extracted page text, source priority review · 0 corrections 
+					277 button Inspect source
+					278 text npci-source-5a9dac2d261a3adbd61f71e0 · page 19 · thin extracted page text, source priority review · 0 corrections 
+					279 button Inspect source
+					280 text npci-source-5b529508081d017e7bfec69e · page 3 · missing extracted page text, source priority review · 0 corrections 
+					281 button Inspect source
+					282 text npci-source-5b529508081d017e7bfec69e · page 4 · missing extracted page text, source priority review · 0 corrections 
+					283 button Inspect source
+					284 text npci-source-67d7560cc70c4f27556b6818 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					285 button Inspect source
+					286 text npci-source-67f7eda1aa3771e41ed97a6d · page 2 · missing extracted page text, source priority review · 0 corrections 
+					287 button Inspect source
+					288 text npci-source-67f7eda1aa3771e41ed97a6d · page 3 · missing extracted page text, source priority review · 0 corrections 
+					289 button Inspect source
+					290 text npci-source-680383eaeba46e180074b2a4 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					291 button Inspect source
+					292 text npci-source-6c700b36dd75a74ab72a8d9b · page 2 · thin extracted page text, source priority review · 0 corrections 
+					293 button Inspect source
+					294 text npci-source-6e2ce381b8b8b395f6604545 · page 2 · missing extracted page text, source priority review · 0 corrections 
+					295 button Inspect source
+					296 text npci-source-7482c5eda4ec609d9f7ba7f7 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					297 button Inspect source
+					298 text npci-source-7482c5eda4ec609d9f7ba7f7 · page 2 · thin extracted page text, source priority review · 0 corrections 
+					299 button Inspect source
+					300 text npci-source-7a9eba11a91cf3aa5ad447e7 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					301 button Inspect source
+					302 text npci-source-7bd425cf8fcac8b131a23e86 · page 3 · missing extracted page text, source priority review · 0 corrections 
+					303 button Inspect source
+					304 text npci-source-7f0abc3598da8178748ecf0c · page 3 · missing extracted page text, source priority review · 0 corrections 
+					305 button Inspect source
+					306 text npci-source-7fd8eb441003df600034f435 · page 2 · thin extracted page text, source priority review · 0 corrections 
+					307 button Inspect source
+					308 text npci-source-878c333d56580316589e2d6c · page 2 · missing extracted page text, source priority review · 0 corrections 
+					309 button Inspect source
+					310 text npci-source-878c333d56580316589e2d6c · page 3 · missing extracted page text, source priority review · 0 corrections 
+					311 button Inspect source
+					312 text npci-source-8b215f1aff15852201271a8a · page 3 · missing extracted page text, source priority review · 0 corrections 
+					313 button Inspect source
+					314 text npci-source-9222f02b4aa7dd78210164b3 · page 8 · missing extracted page text, source priority review · 0 corrections 
+					315 button Inspect source
+					316 text npci-source-9222f02b4aa7dd78210164b3 · page 9 · missing extracted page text, source priority review · 0 corrections 
+					317 button Inspect source
+					318 text npci-source-9222f02b4aa7dd78210164b3 · page 10 · missing extracted page text, source priority review · 0 corrections 
+					319 button Inspect source
+					320 text npci-source-9222f02b4aa7dd78210164b3 · page 11 · missing extracted page text, source priority review · 0 corrections 
+					321 button Inspect source
+					322 text npci-source-929baaef9239bb6fe0d1c4f4 · page 2 · missing extracted page text, source priority review · 0 corrections 
+					323 button Inspect source
+					324 text npci-source-961534f4f9a4c2da7f46ddfe · page 1 · missing extracted page text, source priority review · 0 corrections 
+					325 button Inspect source
+					326 text npci-source-9c73658139f51d404d038af0 · page 2 · missing extracted page text, source priority review · 0 corrections 
+					327 button Inspect source
+					328 text npci-source-9d51c3ba9587b55b25320dd6 · page 3 · thin extracted page text, source priority review, table or annexure layout · 0 corrections 
+					329 button Inspect source
+					330 text npci-source-9df3cffb32fe1d1161ff32fb · page 2 · missing extracted page text, source priority review · 0 corrections 
+					331 button Inspect source
+					332 text npci-source-9dfe32bc39390661e8e0d668 · page 2 · thin extracted page text, source priority review · 0 corrections 
+					333 button Inspect source
+					334 text npci-source-9ffe4846ab816c3cd9d8bef4 · page 2 · missing extracted page text, source priority review · 0 corrections 
+					335 button Inspect source
+					336 text npci-source-a206db5a401440e064211594 · page 4 · missing extracted page text, source priority review · 0 corrections 
+					337 button Inspect source
+					338 text npci-source-a209ff3c7a895919c188ac10 · page 2 · missing extracted page text, source priority review · 0 corrections 
+					339 button Inspect source
+					340 text npci-source-a92ccc087e7011dd9310e2b7 · page 1 · thin extracted page text, source priority review · 0 corrections 
+					341 button Inspect source
+					342 text npci-source-b2a7aefe794573c7529ca220 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					343 button Inspect source
+					344 text npci-source-b2a7aefe794573c7529ca220 · page 2 · missing extracted page text, source priority review · 0 corrections 
+					345 button Inspect source
+					346 text npci-source-b44e66c8659d4494f0466bdc · page 2 · thin extracted page text, source priority review · 0 corrections 
+					347 button Inspect source
+					348 text npci-source-b8a63787c6704d67393db2f9 · page 1 · thin extracted page text, source priority review · 0 corrections 
+					349 button Inspect source
+					350 text npci-source-b8cae9420faabf1d037c04dc · page 2 · thin extracted page text, source priority review · 0 corrections 
+					351 button Inspect source
+					352 text npci-source-b9f3cf769e48ba4858c59a83 · page 4 · missing extracted page text, source priority review · 0 corrections 
+					353 button Inspect source
+					354 text npci-source-c1f87a10eb141c0e5272f6fd · page 1 · thin extracted page text, source priority review · 0 corrections 
+					355 button Inspect source
+					356 text npci-source-c1f87a10eb141c0e5272f6fd · page 16 · thin extracted page text, source priority review · 0 corrections 
+					357 button Inspect source
+					358 text npci-source-c2d53ca6fc5834b62c28de23 · page 4 · missing extracted page text, source priority review · 0 corrections 
+					359 button Inspect source
+					360 text npci-source-c77af2bf3f2cc45e30f79ed4 · page 37 · thin extracted page text, source priority review · 0 corrections 
+					361 button Inspect source
+					362 text npci-source-c77af2bf3f2cc45e30f79ed4 · page 39 · missing extracted page text, source priority review · 0 corrections 
+					363 button Inspect source
+					364 text npci-source-c77af2bf3f2cc45e30f79ed4 · page 40 · missing extracted page text, source priority review · 0 corrections 
+					365 button Inspect source
+					366 text npci-source-c77af2bf3f2cc45e30f79ed4 · page 41 · missing extracted page text, source priority review · 0 corrections 
+					367 button Inspect source
+					368 text npci-source-c77af2bf3f2cc45e30f79ed4 · page 42 · missing extracted page text, source priority review · 0 corrections 
+					369 button Inspect source
+					370 text npci-source-c77af2bf3f2cc45e30f79ed4 · page 43 · missing extracted page text, source priority review · 0 corrections 
+					371 button Inspect source
+					372 text npci-source-c85cda693f1cca48991b6f73 · page 2 · thin extracted page text, source priority review · 0 corrections 
+					373 button Inspect source
+					374 text npci-source-c8f9ecdb9944cbda98b03d95 · page 2 · thin extracted page text, source priority review, table or annexure layout · 0 corrections 
+					375 button Inspect source
+					376 text npci-source-c8f9ecdb9944cbda98b03d95 · page 3 · thin extracted page text, source priority review · 0 corrections 
+					377 button Inspect source
+					378 text npci-source-c8f9ecdb9944cbda98b03d95 · page 4 · thin extracted page text, source priority review · 0 corrections 
+					379 button Inspect source
+					380 text npci-source-c8f9ecdb9944cbda98b03d95 · page 5 · thin extracted page text, source priority review · 0 corrections 
+					381 button Inspect source
+					382 text npci-source-cfd912f94c943cf3e01e54ef · page 2 · missing extracted page text, source priority review · 0 corrections 
+					383 button Inspect source
+					384 text npci-source-d30375012e4930554738c59f · page 2 · missing extracted page text, source priority review · 0 corrections 
+					385 button Inspect source
+					386 text npci-source-dd18d57c65d983df06e66d25 · page 2 · missing extracted page text, source priority review · 0 corrections 
+					387 button Inspect source
+					388 text npci-source-e6a53b6aee4cc46c061dff08 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					389 button Inspect source
+					390 text npci-source-ebc94f696cfdefede9970674 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					391 button Inspect source
+					392 text npci-source-f0978110c7c8a9c2f57bcde6 · page 3 · missing extracted page text, source priority review · 0 corrections 
+					393 button Inspect source
+					394 text npci-source-f0978110c7c8a9c2f57bcde6 · page 4 · missing extracted page text, source priority review · 0 corrections 
+					395 button Inspect source
+					396 text npci-source-f140e6ce8d809aa38602c00f · page 9 · thin extracted page text, source priority review · 0 corrections 
+					397 button Inspect source
+					398 text npci-source-f16840ceda0e394e8c46836b · page 1 · missing extracted page text, source priority review · 0 corrections 
+					399 button Inspect source
+					400 text npci-source-f23fc158187488d415d59af2 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					401 button Inspect source
+					402 text npci-source-fab3a34ac071afcf365afbd5 · page 1 · missing extracted page text, source priority review · 0 corrections 
+					403 button Inspect source
+					404 text 2023-Product-Compliance-PCOMP-002 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					405 button Inspect source
+					406 text 2023-Product-Compliance-PCOMP-002 · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					407 button Inspect source
+					408 text 2023-Product-Compliance-PCOMP-002 · page 3 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					409 button Inspect source
+					410 text 2023-Product-Compliance-PCOMP-005 · page 2 · table or annexure layout · 0 corrections 
+					411 button Inspect source
+					412 text 2023-Product-Compliance-PCOMP-Q2Q3 · page 2 · table or annexure layout · 0 corrections 
+					413 button Inspect source
+					414 text 2023-Product-Compliance-PCOMP-Q4 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					415 button Inspect source
+					416 text 2023-Product-Compliance-PCOMP-Q4 · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					417 button Inspect source
+					418 text 2023-Product-Compliance-PCOMP-Q4 · page 3 · ocr numbers or dates · 0 corrections 
+					419 button Inspect source
+					420 text 2023-UPI-100A · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					421 button Inspect source
+					422 text 2023-UPI-100A · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					423 button Inspect source
+					424 text 2023-UPI-133A · page 1 · ocr numbers or dates · 0 corrections 
+					425 button Inspect source
+					426 text 2023-UPI-151A · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					427 button Inspect source
+					428 text 2023-UPI-151A · page 2 · ocr numbers or dates · 0 corrections 
+					429 button Inspect source
+					430 text 2023-UPI-151A · page 3 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					431 button Inspect source
+					432 text 2023-UPI-160 · page 1 · ocr numbers or dates · 0 corrections 
+					433 button Inspect source
+					434 text 2023-UPI-161 · page 1 · ocr numbers or dates · 0 corrections 
+					435 button Inspect source
+					436 text 2023-UPI-161 · page 2 · ocr numbers or dates · 0 corrections 
+					437 button Inspect source
+					438 text 2023-UPI-163 · page 1 · ocr numbers or dates · 0 corrections 
+					439 button Inspect source
+					440 text 2023-UPI-163 · page 2 · ocr numbers or dates · 0 corrections 
+					441 button Inspect source
+					442 text 2023-UPI-163A · page 1 · ocr numbers or dates · 0 corrections 
+					443 button Inspect source
+					444 text 2023-UPI-165 · page 1 · ocr numbers or dates · 0 corrections 
+					445 button Inspect source
+					446 text 2023-UPI-165 · page 2 · ocr numbers or dates · 0 corrections 
+					447 button Inspect source
+					448 text 2023-UPI-168 · page 1 · ocr numbers or dates · 0 corrections 
+					449 button Inspect source
+					450 text 2023-UPI-169 · page 1 · ocr numbers or dates · 0 corrections 
+					451 button Inspect source
+					452 text 2023-UPI-170 · page 1 · ocr numbers or dates · 0 corrections 
+					453 button Inspect source
+					454 text 2023-UPI-170A · page 1 · ocr numbers or dates · 0 corrections 
+					455 button Inspect source
+					456 text 2023-UPI-171 · page 1 · ocr numbers or dates · 0 corrections 
+					457 button Inspect source
+					458 text 2023-UPI-171 · page 2 · ocr numbers or dates · 0 corrections 
+					459 button Inspect source
+					460 text 2023-UPI-171 · page 3 · ocr numbers or dates · 0 corrections 
+					461 button Inspect source
+					462 text 2023-UPI-172 · page 1 · ocr numbers or dates · 0 corrections 
+					463 button Inspect source
+					464 text 2023-UPI-173 · page 1 · ocr numbers or dates · 0 corrections 
+					465 button Inspect source
+					466 text 2023-UPI-175 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					467 button Inspect source
+					468 text 2023-UPI-175 · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					469 button Inspect source
+					470 text 2023-UPI-175 · page 7 · ocr numbers or dates · 0 corrections 
+					471 button Inspect source
+					472 text 2023-UPI-177 · page 1 · ocr numbers or dates · 0 corrections 
+					473 button Inspect source
+					474 text 2023-UPI-177 · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					475 button Inspect source
+					476 text 2023-UPI-177 · page 3 · ocr numbers or dates · 0 corrections 
+					477 button Inspect source
+					478 text 2023-UPI-179 · page 1 · ocr numbers or dates · 0 corrections 
+					479 button Inspect source
+					480 text 2023-UPI-179 · page 2 · ocr numbers or dates · 0 corrections 
+					481 button Inspect source
+					482 text 2023-UPI-180 · page 1 · ocr numbers or dates · 0 corrections 
+					483 button Inspect source
+					484 text 2023-UPI-181 · page 1 · ocr numbers or dates · 0 corrections 
+					485 button Inspect source
+					486 text 2023-UPI-181 · page 2 · ocr numbers or dates · 0 corrections 
+					487 button Inspect source
+					488 text 2023-UPI-182 · page 1 · ocr numbers or dates · 0 corrections 
+					489 button Inspect source
+					490 text 2023-UPI-182 · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					491 button Inspect source
+					492 text 2023-UPI-183 · page 1 · ocr numbers or dates · 0 corrections 
+					493 button Inspect source
+					494 text 2023-UPI-184 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					495 button Inspect source
+					496 text 2023-UPI-184 · page 2 · ocr numbers or dates · 0 corrections 
+					497 button Inspect source
+					498 text 2023-UPI-184 · page 3 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					499 button Inspect source
+					500 text 2023-UPI-185 · page 1 · ocr numbers or dates · 0 corrections 
+					501 button Inspect source
+					502 text 2023-UPI-186 · page 1 · ocr numbers or dates · 0 corrections 
+					503 button Inspect source
+					504 text 2023-UPI-186 · page 2 · ocr numbers or dates · 0 corrections 
+					505 button Inspect source
+					506 text 2023-UPI-187 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					507 button Inspect source
+					508 text 2024-OC-107A · page 1 · ocr numbers or dates · 0 corrections 
+					509 button Inspect source
+					510 text 2024-OC-170B · page 1 · ocr numbers or dates · 0 corrections 
+					511 button Inspect source
+					512 text 2024-OC-181B · page 1 · ocr numbers or dates · 0 corrections 
+					513 button Inspect source
+					514 text 2024-OC-185A · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					515 button Inspect source
+					516 text 2024-OC-185A · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					517 button Inspect source
+					518 text 2024-OC-190 · page 2 · table or annexure layout · 0 corrections 
+					519 button Inspect source
+					520 text 2024-OC-190 · page 4 · table or annexure layout · 0 corrections 
+					521 button Inspect source
+					522 text 2024-OC-190 · page 5 · table or annexure layout · 0 corrections 
+					523 button Inspect source
+					524 text 2024-OC-190 · page 6 · table or annexure layout · 0 corrections 
+					525 button Inspect source
+					526 text 2024-OC-192 · page 1 · ocr numbers or dates · 0 corrections 
+					527 button Inspect source
+					528 text 2024-OC-193 · page 1 · ocr numbers or dates · 0 corrections 
+					529 button Inspect source
+					530 text 2024-OC-194 · page 1 · ocr numbers or dates · 0 corrections 
+					531 button Inspect source
+					532 text 2024-OC-194 · page 2 · ocr numbers or dates · 0 corrections 
+					533 button Inspect source
+					534 text 2024-OC-197 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					535 button Inspect source
+					536 text 2024-OC-198 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					537 button Inspect source
+					538 text 2024-OC-199 · page 1 · ocr numbers or dates · 0 corrections 
+					539 button Inspect source
+					540 text 2024-OC-200 · page 1 · ocr numbers or dates · 0 corrections 
+					541 button Inspect source
+					542 text 2024-OC-200 · page 2 · ocr numbers or dates · 0 corrections 
+					543 button Inspect source
+					544 text 2024-OC-200 · page 3 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					545 button Inspect source
+					546 text 2024-OC-201 · page 1 · ocr numbers or dates · 0 corrections 
+					547 button Inspect source
+					548 text 2024-OC-201 · page 2 · ocr numbers or dates · 3 corrections 
+					549 button Inspect source
+					550 text 2024-OC-204 · page 1 · ocr numbers or dates · 0 corrections 
+					551 button Inspect source
+					552 text 2024-OC-205 · page 1 · ocr numbers or dates · 0 corrections 
+					553 button Inspect source
+					554 text 2024-OC-205 · page 2 · ocr numbers or dates · 0 corrections 
+					555 button Inspect source
+					556 text 2024-OC-206 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					557 button Inspect source
+					558 text 2024-OC-206 · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					559 button Inspect source
+					560 text 2024-OC-206 · page 3 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					561 button Inspect source
+					562 text 2024-OC-206 · page 4 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					563 button Inspect source
+					564 text 2024-OC-206 · page 5 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					565 button Inspect source
+					566 text 2024-OC-206 · page 6 · ocr numbers or dates · 0 corrections 
+					567 button Inspect source
+					568 text 2024-OC-207 · page 1 · ocr numbers or dates · 0 corrections 
+					569 button Inspect source
+					570 text 2024-OC-208 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					571 button Inspect source
+					572 text 2024-OC-208 · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					573 button Inspect source
+					574 text 2024-OC-208 · page 3 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					575 button Inspect source
+					576 text 2024-OC-208 · page 4 · ocr numbers or dates · 0 corrections 
+					577 button Inspect source
+					578 text 2024-OC-208 · page 6 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					579 button Inspect source
+					580 text 2024-OC-208 · page 7 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					581 button Inspect source
+					582 text 2024-OC-208 · page 8 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					583 button Inspect source
+					584 text 2024-OC-209 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					585 button Inspect source
+					586 text 2024-OC-209 · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					587 button Inspect source
+					588 text 2024-OC-210 · page 1 · ocr numbers or dates · 0 corrections 
+					589 button Inspect source
+					590 text 2024-OC-76A · page 1 · ocr numbers or dates · 0 corrections 
+					591 button Inspect source
+					592 text 2024-OC-PCOMP-001 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					593 button Inspect source
+					594 text 2024-OC-PCOMP-002 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					595 button Inspect source
+					596 text 2024-OC-PCOMP-006 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					597 button Inspect source
+					598 text 2025-OC-101A · page 1 · ocr numbers or dates · 0 corrections 
+					599 button Inspect source
+					600 text 2025-OC-115E · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					601 button Inspect source
+					602 text 2025-OC-115E · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					603 button Inspect source
+					604 text 2025-OC-138B · page 1 · ocr numbers or dates · 0 corrections 
+					605 button Inspect source
+					606 text 2025-OC-141D · page 1 · ocr numbers or dates · 0 corrections 
+					607 button Inspect source
+					608 text 2025-OC-169A · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					609 button Inspect source
+					610 text 2025-OC-169A · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					611 button Inspect source
+					612 text 2025-OC-171A · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					613 button Inspect source
+					614 text 2025-OC-171A · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					615 button Inspect source
+					616 text 2025-OC-184B · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					617 button Inspect source
+					618 text 2025-OC-184B · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					619 button Inspect source
+					620 text 2025-OC-185B · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					621 button Inspect source
+					622 text 2025-OC-185B · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					623 button Inspect source
+					624 text 2025-OC-193A · page 1 · ocr numbers or dates · 0 corrections 
+					625 button Inspect source
+					626 text 2025-OC-193A · page 2 · ocr numbers or dates · 0 corrections 
+					627 button Inspect source
+					628 text 2025-OC-193B · page 1 · ocr numbers or dates · 0 corrections 
+					629 button Inspect source
+					630 text 2025-OC-193C · page 1 · ocr numbers or dates · 0 corrections 
+					631 button Inspect source
+					632 text 2025-OC-201A · page 1 · ocr numbers or dates · 0 corrections 
+					633 button Inspect source
+					634 text 2025-OC-201B · page 1 · ocr numbers or dates · 0 corrections 
+					635 button Inspect source
+					636 text 2025-OC-201B · page 2 · ocr numbers or dates · 0 corrections 
+					637 button Inspect source
+					638 text 2025-OC-201B · page 3 · ocr numbers or dates · 0 corrections 
+					639 button Inspect source
+					640 text 2025-OC-206A · page 1 · table or annexure layout · 0 corrections 
+					641 button Inspect source
+					642 text 2025-OC-206A · page 2 · table or annexure layout · 0 corrections 
+					643 button Inspect source
+					644 text 2025-OC-206A · page 3 · table or annexure layout · 0 corrections 
+					645 button Inspect source
+					646 text 2025-OC-208A · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					647 button Inspect source
+					648 text 2025-OC-208A · page 5 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					649 button Inspect source
+					650 text 2025-OC-208A · page 6 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					651 button Inspect source
+					652 text 2025-OC-208B · page 1 · ocr numbers or dates · 0 corrections 
+					653 button Inspect source
+					654 text 2025-OC-211 · page 1 · table or annexure layout · 0 corrections 
+					655 button Inspect source
+					656 text 2025-OC-212 · page 1 · ocr numbers or dates · 0 corrections 
+					657 button Inspect source
+					658 text 2025-OC-214 · page 1 · ocr numbers or dates · 0 corrections 
+					659 button Inspect source
+					660 text 2025-OC-215 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					661 button Inspect source
+					662 text 2025-OC-215 · page 2 · ocr numbers or dates · 0 corrections 
+					663 button Inspect source
+					664 text 2025-OC-215 · page 3 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					665 button Inspect source
+					666 text 2025-OC-215A · page 1 · ocr numbers or dates · 0 corrections 
+					667 button Inspect source
+					668 text 2025-OC-215A · page 2 · ocr numbers or dates · 0 corrections 
+					669 button Inspect source
+					670 text 2025-OC-215A · page 3 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					671 button Inspect source
+					672 text 2025-OC-215A · page 4 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					673 button Inspect source
+					674 text 2025-OC-216 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					675 button Inspect source
+					676 text 2025-OC-217 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					677 button Inspect source
+					678 text 2025-OC-217 · page 2 · ocr numbers or dates · 0 corrections 
+					679 button Inspect source
+					680 text 2025-OC-220 · page 1 · ocr numbers or dates · 0 corrections 
+					681 button Inspect source
+					682 text 2025-OC-221 · page 1 · ocr numbers or dates · 0 corrections 
+					683 button Inspect source
+					684 text 2025-OC-221 · page 2 · ocr numbers or dates · 0 corrections 
+					685 button Inspect source
+					686 text 2025-OC-221 · page 3 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					687 button Inspect source
+					688 text 2025-OC-222 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					689 button Inspect source
+					690 text 2025-OC-222A · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					691 button Inspect source
+					692 text 2025-OC-223 · page 1 · ocr numbers or dates · 0 corrections 
+					693 button Inspect source
+					694 text 2025-OC-223 · page 2 · ocr numbers or dates · 0 corrections 
+					695 button Inspect source
+					696 text 2025-OC-224 · page 1 · ocr numbers or dates · 0 corrections 
+					697 button Inspect source
+					698 text 2025-OC-224 · page 2 · ocr numbers or dates · 0 corrections 
+					699 button Inspect source
+					700 text 2025-OC-225 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					701 button Inspect source
+					702 text 2025-OC-225 · page 2 · ocr numbers or dates · 0 corrections 
+					703 button Inspect source
+					704 text 2025-OC-226 · page 1 · ocr numbers or dates · 0 corrections 
+					705 button Inspect source
+					706 text 2025-OC-226 · page 2 · ocr numbers or dates · 0 corrections 
+					707 button Inspect source
+					708 text 2025-OC-227 · page 1 · ocr numbers or dates · 0 corrections 
+					709 button Inspect source
+					710 text 2025-OC-227 · page 2 · ocr numbers or dates · 0 corrections 
+					711 button Inspect source
+					712 text 2025-OC-228 · page 1 · ocr numbers or dates · 0 corrections 
+					713 button Inspect source
+					714 text 2025-OC-228 · page 2 · ocr numbers or dates · 0 corrections 
+					715 button Inspect source
+					716 text 2025-OC-229 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					717 button Inspect source
+					718 text 2025-OC-229 · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					719 button Inspect source
+					720 text 2025-OC-39A · page 1 · ocr numbers or dates · 0 corrections 
+					721 button Inspect source
+					722 text 2025-OC-76C · page 1 · ocr numbers or dates · 0 corrections 
+					723 button Inspect source
+					724 text 2025-OC-76C · page 2 · ocr numbers or dates · 0 corrections 
+					725 button Inspect source
+					726 text 2025-OC-PCOMP-001 · page 1 · ocr numbers or dates · 0 corrections 
+					727 button Inspect source
+					728 text 2026-OC-100B · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					729 button Inspect source
+					730 text 2026-OC-100B · page 2 · table or annexure layout · 0 corrections 
+					731 button Inspect source
+					732 text 2026-OC-100B · page 20 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					733 button Inspect source
+					734 text 2026-OC-115F · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					735 button Inspect source
+					736 text 2026-OC-115F · page 2 · table or annexure layout · 0 corrections 
+					737 button Inspect source
+					738 text 2026-OC-128A · page 1 · ocr numbers or dates · 0 corrections 
+					739 button Inspect source
+					740 text 2026-OC-128A · page 2 · ocr numbers or dates · 0 corrections 
+					741 button Inspect source
+					742 text 2026-OC-177A · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					743 button Inspect source
+					744 text 2026-OC-186A · page 1 · ocr numbers or dates · 1 corrections 
+					745 button Inspect source
+					746 text 2026-OC-186A · page 2 · ocr numbers or dates · 1 corrections 
+					747 button Inspect source
+					748 text 2026-OC-208C · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					749 button Inspect source
+					750 text 2026-OC-208C · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					751 button Inspect source
+					752 text 2026-OC-208C · page 3 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					753 button Inspect source
+					754 text 2026-OC-208C · page 4 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					755 button Inspect source
+					756 text 2026-OC-208C · page 5 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					757 button Inspect source
+					758 text 2026-OC-226A · page 1 · ocr numbers or dates · 0 corrections 
+					759 button Inspect source
+					760 text 2026-OC-227A · page 1 · ocr numbers or dates · 0 corrections 
+					761 button Inspect source
+					762 text 2026-OC-227A · page 2 · ocr numbers or dates · 0 corrections 
+					763 button Inspect source
+					764 text 2026-OC-229A · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					765 button Inspect source
+					766 text 2026-OC-229A · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					767 button Inspect source
+					768 text 2026-OC-232 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					769 button Inspect source
+					770 text 2026-OC-234 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					771 button Inspect source
+					772 text 2026-OC-235 · page 1 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					773 button Inspect source
+					774 text 2026-OC-235 · page 2 · ocr numbers or dates, table or annexure layout · 0 corrections 
+					775 button Inspect source
+					776 text 2026-OC-PCOMP-001 · page 1 · ocr numbers or dates · 0 corrections 
+					777 button Inspect source
+					778 text npci-source-0053c544c63089029ae225cd · page 1 · table or annexure layout · 0 corrections 
+					779 button Inspect source
+					780 text npci-source-00f74398fda8416819768032 · page 1 · table or annexure layout · 0 corrections 
+					781 button Inspect source
+					782 text npci-source-00f74398fda8416819768032 · page 2 · table or annexure layout · 0 corrections 
+					783 button Inspect source
+					784 text npci-source-0137d8e5c782c7930aa5589e · page 1 · table or annexure layout · 0 corrections 
+					785 button Inspect source
+					786 text npci-source-01d080cfeff513c2cea8e5f8 · page 1 · table or annexure layout · 0 corrections 
+					787 button Inspect source
+					788 text npci-source-026202b259e688c66ee6a7cf · page 2 · table or annexure layout · 0 corrections 
+					789 button Inspect source
+					790 text npci-source-026202b259e688c66ee6a7cf · page 4 · table or annexure layout · 0 corrections 
+					791 button Inspect source
+					792 text npci-source-026684e805d58fe258a9ae94 · page 2 · table or annexure layout · 0 corrections 
+					793 button Inspect source
+					794 text npci-source-026684e805d58fe258a9ae94 · page 3 · table or annexure layout · 0 corrections 
+					795 button Inspect source
+					796 text npci-source-026684e805d58fe258a9ae94 · page 10 · table or annexure layout · 0 corrections 
+					797 button Inspect source
+					798 text npci-source-026684e805d58fe258a9ae94 · page 11 · table or annexure layout · 0 corrections 
+					799 button Inspect source
+					800 text npci-source-026684e805d58fe258a9ae94 · page 12 · table or annexure layout · 0 corrections 
+					801 button Inspect source
+					802 text npci-source-026684e805d58fe258a9ae94 · page 13 · table or annexure layout · 0 corrections 
+					803 button Inspect source
+					804 text npci-source-02a0bed1190fe3227ff63bf2 · page 5 · table or annexure layout · 0 corrections 
+					805 button Inspect source
+					806 text npci-source-02a0bed1190fe3227ff63bf2 · page 6 · table or annexure layout · 0 corrections 
+					807 button Inspect source
+					808 text npci-source-02c1440832c340aaafc83002 · page 1 · table or annexure layout · 0 corrections 
+					809 button Inspect source
+					810 text npci-source-02c1440832c340aaafc83002 · page 2 · table or annexure layout · 0 corrections 
+					811 button Inspect source
+					812 text npci-source-02c1440832c340aaafc83002 · page 3 · table or annexure layout · 0 corrections 
+					813 button Inspect source
+					814 text npci-source-02f3fdeaedf22c35c39e296d · page 2 · table or annexure layout · 0 corrections 
+					815 button Inspect source
+					816 text npci-source-02fd711dd4f0dd979c26c688 · page 1 · table or annexure layout · 0 corrections 
+					817 button Inspect source
+					818 text npci-source-02fd711dd4f0dd979c26c688 · page 2 · table or annexure layout · 0 corrections 
+					819 button Inspect source
+					820 text npci-source-02fd711dd4f0dd979c26c688 · page 4 · table or annexure layout · 0 corrections 
+					821 button Inspect source
+					822 text npci-source-043d8eb881fd37f099f6abbd · page 1 · table or annexure layout · 0 corrections 
+					823 button Inspect source
+					824 text npci-source-05bbdb9f3d4510d42861a48b · page 1 · table or annexure layout · 0 corrections 
+					825 button Inspect source
+					826 text npci-source-05bbdb9f3d4510d42861a48b · page 2 · table or annexure layout · 0 corrections 
+					827 button Inspect source
+					828 text npci-source-05bbdb9f3d4510d42861a48b · page 4 · table or annexure layout · 0 corrections 
+					829 button Inspect source
+					830 text npci-source-063c719bca3bfe930303e3c7 · page 1 · table or annexure layout · 0 corrections 
+					831 button Inspect source
+					832 text npci-source-063c719bca3bfe930303e3c7 · page 3 · table or annexure layout · 0 corrections 
+					833 button Inspect source
+					834 text npci-source-063c719bca3bfe930303e3c7 · page 5 · table or annexure layout · 0 corrections 
+					835 button Inspect source
+					836 text npci-source-063c719bca3bfe930303e3c7 · page 7 · table or annexure layout · 0 corrections 
+					837 button Inspect source
+					838 text npci-source-063c719bca3bfe930303e3c7 · page 8 · table or annexure layout · 0 corrections 
+					839 button Inspect source
+					840 text npci-source-070d3793f159647c09fbaedb · page 1 · table or annexure layout · 0 corrections 
+					841 button Inspect source
+					842 text npci-source-070d3793f159647c09fbaedb · page 2 · table or annexure layout · 0 corrections 
+					843 button Inspect source
+					844 text npci-source-0712410308d1efa44b97d6f2 · page 1 · table or annexure layout · 0 corrections 
+					845 button Inspect source
+					846 text npci-source-0731ac52f93f35af0cbd9736 · page 1 · table or annexure layout · 0 corrections 
+					847 button Inspect source
+					848 text npci-source-0759592bea49e1fafbcc0cf3 · page 1 · table or annexure layout · 0 corrections 
+					849 button Inspect source
+					850 text npci-source-0759592bea49e1fafbcc0cf3 · page 3 · table or annexure layout · 0 corrections 
+					851 button Inspect source
+					852 text npci-source-077888e56a6bc3c6124a928f · page 1 · table or annexure layout · 0 corrections 
+					853 button Inspect source
+					854 text npci-source-07949d4ba777fec74a3189fd · page 1 · table or annexure layout · 0 corrections 
+					855 button Inspect source
+					856 text npci-source-07949d4ba777fec74a3189fd · page 2 · table or annexure layout · 0 corrections 
+					857 button Inspect source
+					858 text npci-source-0858b31d46e0bd3fc43e34fe · page 4 · table or annexure layout · 0 corrections 
+					859 button Inspect source
+					860 text npci-source-0858b31d46e0bd3fc43e34fe · page 7 · table or annexure layout · 0 corrections 
+					861 button Inspect source
+					862 text npci-source-0858b31d46e0bd3fc43e34fe · page 8 · table or annexure layout · 0 corrections 
+					863 button Inspect source
+					864 text npci-source-0858b31d46e0bd3fc43e34fe · page 10 · table or annexure layout · 0 corrections 
+					865 button Inspect source
+					866 text npci-source-0858b31d46e0bd3fc43e34fe · page 22 · table or annexure layout · 0 corrections 
+					867 button Inspect source
+					868 text npci-source-0858b31d46e0bd3fc43e34fe · page 23 · table or annexure layout · 0 corrections 
+					869 button Inspect source
+					870 text npci-source-0858b31d46e0bd3fc43e34fe · page 24 · table or annexure layout · 0 corrections 
+					871 button Inspect source
+					872 text npci-source-0858b31d46e0bd3fc43e34fe · page 30 · table or annexure layout · 0 corrections 
+					873 button Inspect source
+					874 text npci-source-0858b31d46e0bd3fc43e34fe · page 31 · table or annexure layout · 0 corrections 
+					875 button Inspect source
+					876 text npci-source-0858b31d46e0bd3fc43e34fe · page 32 · table or annexure layout · 0 corrections 
+					877 button Inspect source
+					878 text npci-source-0858b31d46e0bd3fc43e34fe · page 51 · table or annexure layout · 0 corrections 
+					879 button Inspect source
+					880 text npci-source-0858b31d46e0bd3fc43e34fe · page 53 · table or annexure layout · 0 corrections 
+					881 button Inspect source
+					882 text npci-source-0858b31d46e0bd3fc43e34fe · page 56 · table or annexure layout · 0 corrections 
+					883 button Inspect source
+					884 text npci-source-0858b31d46e0bd3fc43e34fe · page 58 · table or annexure layout · 0 corrections 
+					885 button Inspect source
+					886 text npci-source-0858b31d46e0bd3fc43e34fe · page 60 · table or annexure layout · 0 corrections 
+					887 button Inspect source
+					888 text npci-source-0858b31d46e0bd3fc43e34fe · page 61 · table or annexure layout · 0 corrections 
+					889 button Inspect source
+					890 text npci-source-0858b31d46e0bd3fc43e34fe · page 62 · table or annexure layout · 0 corrections 
+					891 button Inspect source
+					892 text npci-source-0858b31d46e0bd3fc43e34fe · page 66 · table or annexure layout · 0 corrections 
+					893 button Inspect source
+					894 text npci-source-0858b31d46e0bd3fc43e34fe · page 67 · table or annexure layout · 0 corrections 
+					895 button Inspect source
+					896 text npci-source-0858b31d46e0bd3fc43e34fe · page 70 · table or annexure layout · 0 corrections 
+					897 button Inspect source
+					898 text npci-source-0858b31d46e0bd3fc43e34fe · page 71 · table or annexure layout · 0 corrections 
+					899 button Inspect source
+					900 text npci-source-0858b31d46e0bd3fc43e34fe · page 76 · table or annexure layout · 0 corrections 
+					901 button Inspect source
+					902 text npci-source-0858b31d46e0bd3fc43e34fe · page 80 · table or annexure layout · 0 corrections 
+					903 button Inspect source
+					904 text npci-source-0858b31d46e0bd3fc43e34fe · page 81 · table or annexure layout · 0 corrections 
+					905 button Inspect source
+					906 text npci-source-0858b31d46e0bd3fc43e34fe · page 82 · table or annexure layout · 0 corrections 
+					907 button Inspect source
+					908 text npci-source-0858b31d46e0bd3fc43e34fe · page 83 · table or annexure layout · 0 corrections 
+					909 button Inspect source
+					910 text npci-source-0858b31d46e0bd3fc43e34fe · page 84 · table or annexure layout · 0 corrections 
+					911 button Inspect source
+					912 text npci-source-0858b31d46e0bd3fc43e34fe · page 85 · table or annexure layout · 0 corrections 
+					913 button Inspect source
+					914 text npci-source-0858b31d46e0bd3fc43e34fe · page 86 · table or annexure layout · 0 corrections 
+					915 button Inspect source
+					916 text npci-source-0858b31d46e0bd3fc43e34fe · page 87 · table or annexure layout · 0 corrections 
+					917 button Inspect source
+					918 text npci-source-0858b31d46e0bd3fc43e34fe · page 88 · table or annexure layout · 0 corrections 
+					919 button Inspect source
+					920 text npci-source-0858b31d46e0bd3fc43e34fe · page 89 · table or annexure layout · 0 corrections 
+					921 button Inspect source
+					922 text npci-source-0858b31d46e0bd3fc43e34fe · page 90 · table or annexure layout · 0 corrections 
+					923 button Inspect source
+					924 text npci-source-0858b31d46e0bd3fc43e34fe · page 91 · table or annexure layout · 0 corrections 
+					925 button Inspect source
+					926 text npci-source-0858b31d46e0bd3fc43e34fe · page 92 · table or annexure layout · 0 corrections 
+					927 button Inspect source
+					928 text npci-source-0858b31d46e0bd3fc43e34fe · page 93 · table or annexure layout · 0 corrections 
+					929 button Inspect source
+					930 text npci-source-0858b31d46e0bd3fc43e34fe · page 94 · table or annexure layout · 0 corrections 
+					931 button Inspect source
+					932 text npci-source-0858b31d46e0bd3fc43e34fe · page 95 · table or annexure layout · 0 corrections 
+					933 button Inspect source
+					934 text npci-source-0858b31d46e0bd3fc43e34fe · page 96 · table or annexure layout · 0 corrections 
+					935 button Inspect source
+					936 text npci-source-0858b31d46e0bd3fc43e34fe · page 97 · table or annexure layout · 0 corrections 
+					937 button Inspect source
+					938 text npci-source-0858b31d46e0bd3fc43e34fe · page 98 · table or annexure layout · 0 corrections 
+					939 button Inspect source
+					940 text npci-source-0858b31d46e0bd3fc43e34fe · page 99 · table or annexure layout · 0 corrections 
+					941 button Inspect source
+					942 text npci-source-0858b31d46e0bd3fc43e34fe · page 105 · table or annexure layout · 0 corrections 
+					943 button Inspect source
+					944 text npci-source-0858b31d46e0bd3fc43e34fe · page 106 · table or annexure layout · 0 corrections 
+					945 button Inspect source
+					946 text npci-source-0858b31d46e0bd3fc43e34fe · page 107 · table or annexure layout · 0 corrections 
+					947 button Inspect source
+					948 text npci-source-0858b31d46e0bd3fc43e34fe · page 108 · table or annexure layout · 0 corrections 
+					949 button Inspect source
+					950 text npci-source-0858b31d46e0bd3fc43e34fe · page 110 · table or annexure layout · 0 corrections 
+					951 button Inspect source
+					952 text npci-source-0858b31d46e0bd3fc43e34fe · page 113 · table or annexure layout · 0 corrections 
+					953 button Inspect source
+					954 text npci-source-0858b31d46e0bd3fc43e34fe · page 114 · table or annexure layout · 0 corrections 
+					955 button Inspect source
+					956 text npci-source-0858b31d46e0bd3fc43e34fe · page 121 · table or annexure layout · 0 corrections 
+					957 button Inspect source
+					958 text npci-source-0858b31d46e0bd3fc43e34fe · page 122 · table or annexure layout · 0 corrections 
+					959 button Inspect source
+					960 text npci-source-0858b31d46e0bd3fc43e34fe · page 123 · table or annexure layout · 0 corrections 
+					961 button Inspect source
+					962 text npci-source-0858b31d46e0bd3fc43e34fe · page 125 · table or annexure layout · 0 corrections 
+					963 button Inspect source
+					964 text npci-source-0858b31d46e0bd3fc43e34fe · page 126 · table or annexure layout · 0 corrections 
+					965 button Inspect source
+					966 text npci-source-0858b31d46e0bd3fc43e34fe · page 128 · table or annexure layout · 0 corrections 
+					967 button Inspect source
+					968 text npci-source-0858b31d46e0bd3fc43e34fe · page 129 · table or annexure layout · 0 corrections 
+					969 button Inspect source
+					970 text npci-source-0858b31d46e0bd3fc43e34fe · page 130 · table or annexure layout · 0 corrections 
+					971 button Inspect source
+					972 text npci-source-0858b31d46e0bd3fc43e34fe · page 134 · table or annexure layout · 0 corrections 
+					973 button Inspect source
+					974 text npci-source-0858b31d46e0bd3fc43e34fe · page 135 · table or annexure layout · 0 corrections 
+					975 button Inspect source
+					976 text npci-source-0858b31d46e0bd3fc43e34fe · page 136 · table or annexure layout · 0 corrections 
+					977 button Inspect source
+					978 text npci-source-0858b31d46e0bd3fc43e34fe · page 140 · table or annexure layout · 0 corrections 
+					979 button Inspect source
+					980 text npci-source-0858b31d46e0bd3fc43e34fe · page 142 · table or annexure layout · 0 corrections 
+					981 button Inspect source
+					982 text npci-source-0858b31d46e0bd3fc43e34fe · page 143 · table or annexure layout · 0 corrections 
+					983 button Inspect source
+					984 text npci-source-0858b31d46e0bd3fc43e34fe · page 144 · table or annexure layout · 0 corrections 
+					985 button Inspect source
+					986 text npci-source-0858b31d46e0bd3fc43e34fe · page 145 · table or annexure layout · 0 corrections 
+					987 button Inspect source
+					988 text npci-source-0858b31d46e0bd3fc43e34fe · page 146 · table or annexure layout · 0 corrections 
+					989 button Inspect source
+					990 text npci-source-0858b31d46e0bd3fc43e34fe · page 148 · table or annexure layout · 0 corrections 
+					991 button Inspect source
+					992 text npci-source-0858b31d46e0bd3fc43e34fe · page 150 · table or annexure layout · 0 corrections 
+					993 button Inspect source
+					994 text npci-source-0858b31d46e0bd3fc43e34fe · page 151 · table or annexure layout · 0 corrections 
+					995 button Inspect source
+					996 text npci-source-0858b31d46e0bd3fc43e34fe · page 152 · table or annexure layout · 0 corrections 
+					997 button Inspect source
+					998 text npci-source-0858b31d46e0bd3fc43e34fe · page 153 · table or annexure layout · 0 corrections 
+					999 button Inspect source
+					1000 text npci-source-0858b31d46e0bd3fc43e34fe · page 154 · table or annexure layout · 0 corrections 
+					1001 button Inspect source
+					1002 text npci-source-0858b31d46e0bd3fc43e34fe · page 155 · table or annexure layout · 0 corrections 
+					1003 button Inspect source
+					1004 text npci-source-0858b31d46e0bd3fc43e34fe · page 168 · table or annexure layout · 0 corrections 
+					1005 button Inspect source
+					1006 text npci-source-0858b31d46e0bd3fc43e34fe · page 170 · table or annexure layout · 0 corrections 
+					1007 button Inspect source
+					1008 text npci-source-0858b31d46e0bd3fc43e34fe · page 171 · table or annexure layout · 0 corrections 
+					1009 button Inspect source
+					1010 text npci-source-0858b31d46e0bd3fc43e34fe · page 176 · table or annexure layout · 0 corrections 
+					1011 button Inspect source
+					1012 text npci-source-0858b31d46e0bd3fc43e34fe · page 177 · table or annexure layout · 0 corrections 
+					1013 button Inspect source
+					1014 text npci-source-085b4a4dceaf0af84ada1d3c · page 3 · table or annexure layout · 0 corrections 
+					1015 button Inspect source
+					1016 text npci-source-0860db66414dac1128e4cf77 · page 1 · table or annexure layout · 0 corrections 
+					1017 button Inspect source
+					1018 text npci-source-0860db66414dac1128e4cf77 · page 2 · table or annexure layout · 0 corrections 
+					1019 button Inspect source
+					1020 text npci-source-0886efdbac71af19c3278e58 · page 1 · table or annexure layout · 0 corrections 
+					1021 button Inspect source
+					1022 text npci-source-0886efdbac71af19c3278e58 · page 2 · table or annexure layout · 0 corrections 
+					1023 button Inspect source
+					1024 text npci-source-0892d394ea5b199e46ddc61b · page 2 · table or annexure layout · 0 corrections 
+					1025 button Inspect source
+					1026 text npci-source-091d76ca642a6fc45631ef35 · page 1 · table or annexure layout · 0 corrections 
+					1027 button Inspect source
+					1028 text npci-source-095fdd7949c69c270d7f036b · page 2 · table or annexure layout · 0 corrections 
+					1029 button Inspect source
+					1030 text npci-source-097cd5a1710a3840922172a5 · page 1 · table or annexure layout · 0 corrections 
+					1031 button Inspect source
+				1032 button (collapsed) Register metadata gaps, Secondary Actions: Expand
+					1033 text Register metadata gaps
+			1034 button (collapsed) Record a source review, Secondary Actions: Expand
+				1035 text Record a source review
+			1036 button (collapsed) Annotation audit trail, Secondary Actions: Expand
+				1037 text Annotation audit trail
+		1038 text NPCI CIRCULAR INTELLIGENCE Capstone project
+
+The focused UI element is 1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=review

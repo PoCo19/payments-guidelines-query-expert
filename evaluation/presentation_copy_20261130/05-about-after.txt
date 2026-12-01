@@ -1,0 +1,60 @@
+Browser tab: 2, Title: "NPCI Circular Intelligence", URL: "http://127.0.0.1:8765/?view=about".
+1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=about
+	2 container product-navigation
+		3 link Description: NPCI Circular Intelligence home, Value: 127.0.0.1:8765/
+		4 text YOUR WORKSPACE
+		5 container Main navigation
+			6 button Ask a question
+			7 link Description: Understand a change, Value: 127.0.0.1:8765/work?kind=impact
+			8 link Description: Saved work, Value: 127.0.0.1:8765/work
+			9 button Document library
+			10 button Source updates
+			11 button (collapsed) Manage library & tools, Secondary Actions: Expand
+				12 text Manage library & tools
+			13 button About this project
+		14 text  Runs on your computer
+		15 text Research backed by circulars
+	16 container
+		17 container
+			18 text WORKSPACE /
+			19 text About this project
+		20 text  Local AI assistant
+		21 container about
+			22 text ABOUT THE PROJECT
+			23 heading About this project, Value: 1
+				24 text About this project
+			25 text Research NPCI requirements through cited answers, document comparisons and source monitoring.
+			26 container stats
+				27 text 1562
+				28 container
+					29 text Documents with text
+					30 text Stored in the collection
+				31 text 4826
+				32 container
+					33 text Indexed pages
+					34 text Linked to their circulars
+				35 text 359
+				36 container
+					37 text Without indexed text
+					38 text Inventory records
+			39 heading Three ways to work, Value: 3
+				40 text Three ways to work
+			41 content list
+				42 container
+					43 AXListMarker • 
+					44 text Ask a question:  get a cited answer and ask follow-ups within the same conversation.
+				45 container
+					46 AXListMarker • 
+					47 text Understand a change:  compare selected circulars and save a summary of changes, conditions and unresolved questions.
+				48 container
+					49 AXListMarker • 
+					50 text Source updates:  check official NPCI listings and review documents before adding them to the library.
+			51 button (collapsed) How it works, Secondary Actions: Expand
+				52 text How it works
+			53 button (collapsed) Coverage and limitations, Secondary Actions: Expand
+				54 text Coverage and limitations
+			55 button (collapsed) Model and index details, Secondary Actions: Expand
+				56 text Model and index details
+		57 text NPCI CIRCULAR INTELLIGENCE Capstone project
+
+The focused UI element is 1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=about

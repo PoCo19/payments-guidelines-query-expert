@@ -1,0 +1,16 @@
+{
+  "base_commit": "4c98a1bbcf041da874ee178bd68d9a5eae1e7587",
+  "dataset_sha256": "3a5379f230efed7af77f156ead610c23db8188a301cf4bbc8410429552052948",
+  "runtime_matches_final_run": true,
+  "python_tests": 485,
+  "javascript_suites": 4,
+  "independent_review": "deferred",
+  "github_publication": false,
+  "answer_quality_acceptance": "not_passed",
+  "remaining": [
+    "Broad explanation scope",
+    "Complete source history",
+    "Ongoing qualification retention",
+    "Advisory warning precision and availability"
+  ]
+}

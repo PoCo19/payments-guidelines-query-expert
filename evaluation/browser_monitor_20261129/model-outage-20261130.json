@@ -1,0 +1,6 @@
+{
+  "status": "unavailable",
+  "error": "ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "analysed_at": "2026-11-30T15:50:54.971310+00:00",
+  "listing_fingerprint": "9eaaf2d139c514eaac1e9c580cfc207e78f6bacff34d7051aa6b408a0eafec8d"
+}

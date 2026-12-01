@@ -1,0 +1,114 @@
+{
+  "settings": {
+    "id": 1,
+    "enabled": 1,
+    "interval_hours": 12
+  },
+  "last_run": {
+    "id": "db5f989ac58f43dd957cc8239a1c95dd",
+    "started": 1795798663.2569587,
+    "status": "completed",
+    "finished": "2026-11-27T16:57:49.126333+00:00"
+  },
+  "next_check_epoch": 1795841863.2569587,
+  "sources": [
+    {
+      "product": "upi",
+      "label": "UPI",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "last_attempt": "2026-11-27T16:57:43.621553+00:00",
+      "last_success": "2026-11-27T16:57:43.621553+00:00",
+      "error": null
+    },
+    {
+      "product": "rupay",
+      "label": "RuPay",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "last_attempt": "2026-11-27T16:57:45.206765+00:00",
+      "last_success": "2026-11-27T16:57:45.206765+00:00",
+      "error": null
+    },
+    {
+      "product": "aeps",
+      "label": "AePS",
+      "url": "https://www.npci.org.in/circulars/aeps",
+      "last_attempt": "2026-11-27T16:57:45.456424+00:00",
+      "last_success": "2026-11-27T16:57:45.456424+00:00",
+      "error": null
+    },
+    {
+      "product": "bhim-aadhaar",
+      "label": "BHIM Aadhaar",
+      "url": "https://www.npci.org.in/circulars/bhim-aadhaar",
+      "last_attempt": "2026-11-27T16:57:45.639120+00:00",
+      "last_success": "2026-11-27T16:57:45.639120+00:00",
+      "error": null
+    },
+    {
+      "product": "cts",
+      "label": "CTS",
+      "url": "https://www.npci.org.in/circulars/cts",
+      "last_attempt": "2026-11-27T16:57:46.015766+00:00",
+      "last_success": "2026-11-27T16:57:46.015766+00:00",
+      "error": null
+    },
+    {
+      "product": "e-kyc-setu-system",
+      "label": "e-KYC Setu",
+      "url": "https://www.npci.org.in/circulars/e-kyc-setu-system",
+      "last_attempt": "2026-11-27T16:57:46.137691+00:00",
+      "last_success": "2026-11-27T16:57:46.137691+00:00",
+      "error": null
+    },
+    {
+      "product": "e-rupi",
+      "label": "e-RUPI",
+      "url": "https://www.npci.org.in/circulars/e-rupi",
+      "last_attempt": "2026-11-27T16:57:46.271736+00:00",
+      "last_success": "2026-11-27T16:57:46.271736+00:00",
+      "error": null
+    },
+    {
+      "product": "imps",
+      "label": "IMPS",
+      "url": "https://www.npci.org.in/circulars/imps",
+      "last_attempt": "2026-11-27T16:57:46.556120+00:00",
+      "last_success": "2026-11-27T16:57:46.556120+00:00",
+      "error": null
+    },
+    {
+      "product": "nach",
+      "label": "NACH",
+      "url": "https://www.npci.org.in/circulars/nach",
+      "last_attempt": "2026-11-27T16:57:47.389979+00:00",
+      "last_success": "2026-11-27T16:57:47.389979+00:00",
+      "error": null
+    },
+    {
+      "product": "netc",
+      "label": "NETC",
+      "url": "https://www.npci.org.in/circulars/netc",
+      "last_attempt": "2026-11-27T16:57:47.519448+00:00",
+      "last_success": "2026-11-27T16:57:47.519448+00:00",
+      "error": null
+    },
+    {
+      "product": "nfs",
+      "label": "NFS",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "last_attempt": "2026-11-27T16:57:49.004789+00:00",
+      "last_success": "2026-11-27T16:57:49.004789+00:00",
+      "error": null
+    },
+    {
+      "product": "others",
+      "label": "Others",
+      "url": "https://www.npci.org.in/circulars/others",
+      "last_attempt": "2026-11-27T16:57:49.121176+00:00",
+      "last_success": "2026-11-27T16:57:49.121176+00:00",
+      "error": null
+    }
+  ],
+  "schedule_note": "Scheduled while this app is running. Missed checks run after restart. Checks monitor listing metadata, not silent edits to PDF bytes at unchanged URLs."
+}
+DOCUMENT_COUNT 2344

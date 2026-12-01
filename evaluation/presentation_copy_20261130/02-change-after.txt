@@ -1,0 +1,45 @@
+Browser tab: 2, Title: "Saved work · NPCI Circular Intelligence", URL: "http://127.0.0.1:8765/work?kind=impact".
+1 AXWebArea Saved work · NPCI Circular Intelligence, URL: 127.0.0.1:8765/work?kind=impact
+	2 container product-navigation
+		3 link Description: NPCI Circular Intelligence home, Value: 127.0.0.1:8765/
+		4 text YOUR WORKSPACE
+		5 container Main navigation
+			6 link Description: Ask a question, Value: 127.0.0.1:8765/?view=explore
+			7 link Description: Understand a change, Value: 127.0.0.1:8765/work?kind=impact
+			8 link Description: Saved work, Value: 127.0.0.1:8765/work
+			9 link Description: Document library, Value: 127.0.0.1:8765/?view=library
+			10 link Description: Source updates, Value: 127.0.0.1:8765/?view=monitor
+			11 button (collapsed) Manage library & tools, Secondary Actions: Expand
+				12 text Manage library & tools
+			13 link Description: About this project, Value: 127.0.0.1:8765/?view=about
+		14 text  Runs on your computer
+		15 text Research backed by circulars
+	16 container
+		17 text WORKSPACE   /   
+		18 text Understand a change
+		19 text Saved on this computer
+		20 container workspace-heading
+			21 text UNDERSTAND A CHANGE
+			22 heading Understand what changed., Value: 1, ID: workflow-title
+				23 text Understand what changed.
+			24 button Choose documents, ID: new-work
+			25 text Compare circulars to understand changes, conditions and dates.
+			26 container flow-strip
+				27 text 1   Choose documents 2   Confirm comparison 3   Read the change summary
+		28 container saved-panel
+			29 heading Saved change summaries, Value: 2, ID: saved-title
+				30 text Saved change summaries
+			31 button Refresh, ID: refresh-work
+			32 container
+				33 text Search saved work
+				34 search text field (settable) Search saved work, ID: work-search
+			35 button (collapsed) Filter saved work, Secondary Actions: Expand
+				36 text Filter saved work
+			37 container work-list
+				38 button Compare the biometric transaction limit and retained authentication conditions in OC226A and OC226.
+				39 text Change summary · Updated Oct 27, 2026, 11:24 PM
+				40 text Evidence or settings changed — sign-off needs revalidation
+		41 button (collapsed) Source coverage & system status, Secondary Actions: Expand
+			42 text Source coverage & system status
+
+The focused UI element is 1 AXWebArea Saved work · NPCI Circular Intelligence, URL: 127.0.0.1:8765/work?kind=impact

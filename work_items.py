@@ -46,8 +46,9 @@ def runtime_models(engine, force=False):
 
 def snapshot(engine, result):
     ids = sorted({s['document_id'] for s in result.get('sources', [])})
+    if hasattr(engine,'refresh_lifecycle'):engine.refresh_lifecycle()
     return dict(corpus=engine.fingerprint,
-        sources={key: digest(dict(document=engine.by_id.get(key),
+        sources={key: digest(dict(document=dict(engine.by_id.get(key) or {},**({'withdrawal':engine.withdrawn_sources[key]} if key in getattr(engine,'withdrawn_sources',{}) else {})),
             pages=[p for p in engine.pages if p['document_id'] == key])) for key in ids},
         models={k: engine.config.get(k) for k in ('generation_model', 'embedding_model', 'context_length', 'max_output_tokens')},
         installed_models=runtime_models(engine),

@@ -1,0 +1,1821 @@
+{
+  "id": "PAY-015",
+  "kind": "query",
+  "group": "additional_real",
+  "request": {
+    "mode": "generate",
+    "method": "hybrid",
+    "rerank": true,
+    "answer_style": "auto",
+    "query": "Is the FASTag/NCMC pre-debit notification exemption an exemption from post-transaction notifications too?"
+  },
+  "result": {
+    "answer_blocks": [
+      {
+        "type": "paragraph",
+        "claims": [
+          {
+            "text": "The exemption from pre-debit notification for FASTag/NCMC auto-replenishment does not extend to post-transaction notifications, which issuers must still send as per Circular RBI/DPSS/2026-27/396.",
+            "sources": [
+              "S2",
+              "S7"
+            ],
+            "draft_index": 1,
+            "support_status": "automated_supported",
+            "repair_applied": true,
+            "covered_draft_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "answer_style": "auto",
+    "formatting_source": "model_layout",
+    "flagged_claims": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S2",
+            "quote": "## 6. Pre-transaction Notification (a) An issuer shall send a pre-transaction notification to the customer, at least 24 hours prior to the actual charge / debit. (b) The pre-transaction notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date / time of debit, reference number of e-mandate, reason for debit, i.e., e-mandate registered by the customer. (c) The issuer shall provider a customer with a facility to opt-out of any particular transaction or the e-mandate. Any such opt-out shall be validated by the issuer using AFA. An intimation to this effect shall be sent to the customer. (d) Pre-transaction notification is not required for e-mandates registered to auto-replenish balances of FASTag, and National Common Mobility Card (NCMC)."
+          },
+          {
+            "citation": "S7",
+            "quote": "## 7. Post-transaction notification An issuer shall send a post-transaction notification to the customer. This notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date and time of debit, reference number of transaction and e-mandate, reason for debit, i.e., e-mandate registered by the customer, and details on grievance redressal [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374#F1)] ."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards",
+        "repair_applied": true
+      },
+      {
+        "claim_index": 1,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S2",
+            "quote": "## 6. Pre-transaction Notification (a) An issuer shall send a pre-transaction notification to the customer, at least 24 hours prior to the actual charge / debit. (b) The pre-transaction notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date / time of debit, reference number of e-mandate, reason for debit, i.e., e-mandate registered by the customer. (c) The issuer shall provider a customer with a facility to opt-out of any particular transaction or the e-mandate. Any such opt-out shall be validated by the issuer using AFA. An intimation to this effect shall be sent to the customer. (d) Pre-transaction notification is not required for e-mandates registered to auto-replenish balances of FASTag, and National Common Mobility Card (NCMC)."
+          },
+          {
+            "citation": "S7",
+            "quote": "## 7. Post-transaction notification An issuer shall send a post-transaction notification to the customer. This notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date and time of debit, reference number of transaction and e-mandate, reason for debit, i.e., e-mandate registered by the customer, and details on grievance redressal [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374#F1)] ."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards",
+        "repair_applied": true
+      }
+    ],
+    "mode": "generate",
+    "retrieval_trace": {
+      "route": "clause",
+      "scope": "related",
+      "seed_chunk_ids": [
+        "2024-OC-207:p1:v3c5",
+        "rbi:e-mandates:2026-04-21:p1:v3c8",
+        "2024-OC-207:p1:v3c6",
+        "2024-OC-207:p2:v3c1",
+        "npci-source-ede614019fb2bb1fff724e50:p5:v3c2",
+        "npci-source-82d3d77ff7e47062a2325650:p4:v3c1"
+      ],
+      "included_chunk_ids": [
+        "2024-OC-207:p1:v3c5",
+        "rbi:e-mandates:2026-04-21:p1:v3c8",
+        "2024-OC-207:p1:v3c6",
+        "2024-OC-207:p2:v3c1",
+        "npci-source-ede614019fb2bb1fff724e50:p5:v3c2",
+        "npci-source-82d3d77ff7e47062a2325650:p4:v3c1",
+        "rbi:e-mandates:2026-04-21:p1:v3c9",
+        "2024-OC-207:p1:v3c4",
+        "rbi:e-mandates:2026-04-21:p1:v3c7",
+        "npci-source-ede614019fb2bb1fff724e50:p5:v3c3",
+        "npci-source-ede614019fb2bb1fff724e50:p5:v3c1",
+        "npci-source-82d3d77ff7e47062a2325650:p4:v3c2",
+        "npci-source-82d3d77ff7e47062a2325650:p3:v3c3",
+        "npci-source-92d050bf2cd0e823c2392797:p1:v3c2"
+      ],
+      "evidence_characters": 14984,
+      "character_budget": 18000,
+      "max_reference_hops": 1,
+      "notes": [
+        "Official RBI HTML converted to Markdown. One logical page; physical PDF pagination is unavailable. The linked PDF did not return a PDF during acquisition.",
+        "The official HTML body, including its embedded annex/repeal tables and footnotes, is retained. Separate linked documents and downloadable forms are not included; follow their original source links.",
+        "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff."
+      ],
+      "document_coverage": {},
+      "requested_circulars": [],
+      "reranker": {
+        "enabled": true,
+        "model": "Xenova/ms-marco-MiniLM-L-6-v2@a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+        "candidate_count": 64,
+        "elapsed_ms": 1330
+      },
+      "candidate_stages": {
+        "before_rerank": [
+          "2024-OC-207:p1:v3c5",
+          "rbi:e-mandates:2026-04-21:p1:v3c8",
+          "2024-OC-207:p1:v3c6",
+          "npci-source-82d3d77ff7e47062a2325650:p4:v3c1",
+          "rbi:e-mandates:2026-04-21:p1:v3c9",
+          "2024-OC-207:p2:v3c1",
+          "npci-source-219d08978b99b248937e1d02:p1:v3c2",
+          "2024-OC-207:p1:v3c4",
+          "2024-OC-207:p1:v3c3",
+          "npci-source-777daaa59208a4e0b61fe58e:p4:v3c6",
+          "2024-OC-207:p1:v3c2",
+          "npci-source-f3ffee60559490d817105d82:p1:v3c2",
+          "npci-source-84096f65470fe9d0d4b0a200:p3:v3c1",
+          "npci-source-e1de425638eb4be25371f707:p1:v3c3",
+          "npci-source-c105a071f13b68399a188b87:p3:v3c11",
+          "npci-source-a59dadf6ae2242208f4b5a0e:p6:v3c3",
+          "npci-source-78da67a403ad4716255e68d3:p2:v3c5",
+          "npci-source-219d08978b99b248937e1d02:p2:v3c2",
+          "npci-source-777daaa59208a4e0b61fe58e:p4:v3c12",
+          "npci-source-777daaa59208a4e0b61fe58e:p8:v3c4",
+          "npci-source-ae6bf20d4a90d24bfaeb31ba:p1:v3c1",
+          "npci-source-50ca4950362d8ab4ba1e0b38:p3:v3c2",
+          "npci-source-b542a19e5bfadab6af10cdbb:p1:v3c1",
+          "npci-source-5c1c22fafe1c5de01eb0c963:p3:v3c2",
+          "npci-source-b542a19e5bfadab6af10cdbb:p1:v3c2",
+          "npci-source-e13c09beb03047ab6acfeb76:p3:v3c2",
+          "npci-source-36fbd3ab95b2161c10f62b8b:p1:v3c1",
+          "npci-source-777daaa59208a4e0b61fe58e:p5:v3c2",
+          "npci-source-ede614019fb2bb1fff724e50:p5:v3c2",
+          "npci-source-3a487013da9e90a719667b89:p7:v3c2",
+          "npci-source-82d3d77ff7e47062a2325650:p3:v3c3",
+          "npci-source-777daaa59208a4e0b61fe58e:p5:v3c12",
+          "npci-source-6295474bc50f1e3a8b2e532d:p4:v3c1",
+          "npci-source-f9591c01c2ac7964770f8536:p2:v3c1",
+          "2024-OC-207:p1:v3c1",
+          "npci-source-777daaa59208a4e0b61fe58e:p7:v3c10",
+          "npci-source-803b61d4b92a76b0af86b92c:p5:v3c1",
+          "2023-UPI-171:p2:v3c10",
+          "npci-source-1a72caf5750f81357ec49a87:p1:v3c1",
+          "npci-source-e1de425638eb4be25371f707:p3:v3c2",
+          "2023-UPI-171:p2:v3c7",
+          "npci-source-777daaa59208a4e0b61fe58e:p6:v3c1",
+          "npci-source-e13c09beb03047ab6acfeb76:p1:v3c1",
+          "npci-source-219d08978b99b248937e1d02:p3:v3c1",
+          "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c1",
+          "npci-source-5c38e0018bbb17e8c7efafbe:p6:v3c2",
+          "npci-source-5c38e0018bbb17e8c7efafbe:p6:v3c1",
+          "npci-source-b8f04ead3ac28748d8eeb2c0:p1:v3c1",
+          "2024-OC-205:p1:v3c2",
+          "npci-source-e13c09beb03047ab6acfeb76:p1:v3c2",
+          "npci-source-1a72caf5750f81357ec49a87:p4:v3c1",
+          "npci-source-abf5a73530bc2c04bcd46abf:p1:v3c1",
+          "npci-source-777daaa59208a4e0b61fe58e:p5:v3c4",
+          "npci-source-219d08978b99b248937e1d02:p2:v3c3",
+          "npci-source-c77af2bf3f2cc45e30f79ed4:p22:v3c2",
+          "npci-source-777daaa59208a4e0b61fe58e:p2:v3c11",
+          "npci-source-bddf3670fd83f94a04fd20c1:p1:v3c1",
+          "npci-source-c77af2bf3f2cc45e30f79ed4:p5:v3c1",
+          "npci-source-777daaa59208a4e0b61fe58e:p5:v3c13",
+          "npci-source-69c60de9cac7a16e3c13ec34:p2:v3c2",
+          "2025-OC-228:p1:v3c8",
+          "npci-source-36fbd3ab95b2161c10f62b8b:p1:v3c3",
+          "npci-source-b8f04ead3ac28748d8eeb2c0:p5:v3c1",
+          "npci-source-abf5a73530bc2c04bcd46abf:p1:v3c2"
+        ],
+        "after_rerank": [
+          "2024-OC-207:p1:v3c5",
+          "rbi:e-mandates:2026-04-21:p1:v3c8",
+          "2024-OC-207:p1:v3c6",
+          "2024-OC-207:p2:v3c1",
+          "rbi:e-mandates:2026-04-21:p1:v3c9",
+          "npci-source-82d3d77ff7e47062a2325650:p4:v3c1",
+          "npci-source-ede614019fb2bb1fff724e50:p5:v3c2",
+          "npci-source-219d08978b99b248937e1d02:p2:v3c3",
+          "npci-source-777daaa59208a4e0b61fe58e:p4:v3c6",
+          "npci-source-e1de425638eb4be25371f707:p1:v3c3",
+          "2024-OC-207:p1:v3c2",
+          "2024-OC-205:p1:v3c2",
+          "npci-source-219d08978b99b248937e1d02:p1:v3c2",
+          "2024-OC-207:p1:v3c3",
+          "npci-source-c105a071f13b68399a188b87:p3:v3c11",
+          "2024-OC-207:p1:v3c4",
+          "npci-source-219d08978b99b248937e1d02:p2:v3c2",
+          "npci-source-b542a19e5bfadab6af10cdbb:p1:v3c1",
+          "npci-source-b542a19e5bfadab6af10cdbb:p1:v3c2",
+          "npci-source-5c38e0018bbb17e8c7efafbe:p6:v3c2",
+          "npci-source-6295474bc50f1e3a8b2e532d:p4:v3c1",
+          "npci-source-803b61d4b92a76b0af86b92c:p5:v3c1",
+          "npci-source-219d08978b99b248937e1d02:p3:v3c1",
+          "npci-source-ae6bf20d4a90d24bfaeb31ba:p1:v3c1",
+          "npci-source-78da67a403ad4716255e68d3:p2:v3c5",
+          "npci-source-777daaa59208a4e0b61fe58e:p5:v3c2",
+          "npci-source-5c1c22fafe1c5de01eb0c963:p3:v3c2",
+          "npci-source-777daaa59208a4e0b61fe58e:p7:v3c10",
+          "2024-OC-207:p1:v3c1",
+          "npci-source-f3ffee60559490d817105d82:p1:v3c2",
+          "npci-source-777daaa59208a4e0b61fe58e:p2:v3c11",
+          "npci-source-a59dadf6ae2242208f4b5a0e:p6:v3c3",
+          "npci-source-777daaa59208a4e0b61fe58e:p4:v3c12",
+          "npci-source-777daaa59208a4e0b61fe58e:p8:v3c4",
+          "npci-source-84096f65470fe9d0d4b0a200:p3:v3c1",
+          "npci-source-5c38e0018bbb17e8c7efafbe:p6:v3c1",
+          "npci-source-69c60de9cac7a16e3c13ec34:p2:v3c2",
+          "2023-UPI-171:p2:v3c10",
+          "npci-source-e1de425638eb4be25371f707:p3:v3c2",
+          "npci-source-c77af2bf3f2cc45e30f79ed4:p5:v3c1",
+          "2023-UPI-171:p2:v3c7",
+          "npci-source-e13c09beb03047ab6acfeb76:p3:v3c2",
+          "npci-source-777daaa59208a4e0b61fe58e:p5:v3c12",
+          "npci-source-e13c09beb03047ab6acfeb76:p1:v3c1",
+          "2025-OC-228:p1:v3c8",
+          "npci-source-777daaa59208a4e0b61fe58e:p6:v3c1",
+          "npci-source-777daaa59208a4e0b61fe58e:p5:v3c4",
+          "npci-source-bddf3670fd83f94a04fd20c1:p1:v3c1",
+          "npci-source-82d3d77ff7e47062a2325650:p3:v3c3",
+          "npci-source-36fbd3ab95b2161c10f62b8b:p1:v3c1",
+          "npci-source-e13c09beb03047ab6acfeb76:p1:v3c2",
+          "npci-source-50ca4950362d8ab4ba1e0b38:p3:v3c2",
+          "npci-source-36fbd3ab95b2161c10f62b8b:p1:v3c3",
+          "npci-source-777daaa59208a4e0b61fe58e:p5:v3c13",
+          "npci-source-c77af2bf3f2cc45e30f79ed4:p22:v3c2",
+          "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c1",
+          "npci-source-f9591c01c2ac7964770f8536:p2:v3c1",
+          "npci-source-b8f04ead3ac28748d8eeb2c0:p1:v3c1",
+          "npci-source-3a487013da9e90a719667b89:p7:v3c2",
+          "npci-source-1a72caf5750f81357ec49a87:p1:v3c1",
+          "npci-source-1a72caf5750f81357ec49a87:p4:v3c1",
+          "npci-source-b8f04ead3ac28748d8eeb2c0:p5:v3c1",
+          "npci-source-abf5a73530bc2c04bcd46abf:p1:v3c1",
+          "npci-source-abf5a73530bc2c04bcd46abf:p1:v3c2"
+        ],
+        "protected_seed_ids": [
+          "2024-OC-207:p1:v3c5",
+          "rbi:e-mandates:2026-04-21:p1:v3c8",
+          "2024-OC-207:p1:v3c6"
+        ],
+        "topic_query": "Is the FASTag/NCMC pre-debit notification exemption an exemption from post-transaction notifications too?",
+        "table_focus_ids": [],
+        "phase_focus_ids": [
+          "rbi:e-mandates:2026-04-21:p1:v3c8"
+        ],
+        "overview_change_ids": [],
+        "phase_companion_ids": [
+          "rbi:e-mandates:2026-04-21:p1:v3c9"
+        ]
+      },
+      "retrieval_seed_policy": "balanced",
+      "research_policy": "publisher_neutral_v2",
+      "followup_query": null,
+      "query_plan": {
+        "query": "Is the FASTag/NCMC pre-debit notification exemption an exemption from post-transaction notifications too?",
+        "entity": "",
+        "entity_basis": "unspecified",
+        "requested_aspects": [
+          "exceptions"
+        ],
+        "product_filter": null,
+        "issue_date_cutoff": null,
+        "selected_document_ids": [],
+        "focus_terms": [
+          "exemption",
+          "fastag",
+          "from",
+          "ncmc",
+          "notification",
+          "notifications",
+          "post-transaction",
+          "pre-debit",
+          "too"
+        ],
+        "note": "Entity is research context, not an automatic legal-applicability decision. Unknown metadata stays eligible."
+      },
+      "evidence_map": [
+        {
+          "citation": "S1",
+          "document_id": "2024-OC-207",
+          "title": "Auto- replenishment of NETC FASTag and RuPay NCMC with UPI AutoPay",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "exceptions"
+          ],
+          "applicability": {},
+          "issue_date": "2024-09-23",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S2",
+          "document_id": "rbi:e-mandates:2026-04-21",
+          "title": "Digital Payments – E-mandate Framework, 2026",
+          "source_group": "rbi",
+          "document_type": "Framework / Directions",
+          "page": 1,
+          "section": "6. Pre-transaction Notification",
+          "aspects": [
+            "requirements",
+            "limits",
+            "changes"
+          ],
+          "applicability": {
+            "entities": [
+              "payment system providers",
+              "payment system participants"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall be applicable to all Payment System Providers and Payment System Participants in respect of processing of recurring transactions, domestic or cross-border, using cards / PPI / UPI.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2026-04-21",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S3",
+          "document_id": "2024-OC-207",
+          "title": "Auto- replenishment of NETC FASTag and RuPay NCMC with UPI AutoPay",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {},
+          "issue_date": "2024-09-23",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S4",
+          "document_id": "2024-OC-207",
+          "title": "Auto- replenishment of NETC FASTag and RuPay NCMC with UPI AutoPay",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "exceptions"
+          ],
+          "applicability": {},
+          "issue_date": "2024-09-23",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S5",
+          "document_id": "npci-source-ede614019fb2bb1fff724e50",
+          "title": "Circular 78 - Reconciliation and handling declined / timed out transactions in UPI for One-time mandate block",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 5,
+          "section": "Annex",
+          "aspects": [
+            "requirements",
+            "limits",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S6",
+          "document_id": "npci-source-82d3d77ff7e47062a2325650",
+          "title": "Annexure-A-RBI-circular-Processing-of-emandates-on-cards-fo",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 4,
+          "section": "Annex",
+          "aspects": [
+            "requirements",
+            "exceptions",
+            "limits",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S7",
+          "document_id": "rbi:e-mandates:2026-04-21",
+          "title": "Digital Payments – E-mandate Framework, 2026",
+          "source_group": "rbi",
+          "document_type": "Framework / Directions",
+          "page": 1,
+          "section": "7. Post-transaction notification",
+          "aspects": [
+            "requirements",
+            "limits",
+            "changes"
+          ],
+          "applicability": {
+            "entities": [
+              "payment system providers",
+              "payment system participants"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall be applicable to all Payment System Providers and Payment System Participants in respect of processing of recurring transactions, domestic or cross-border, using cards / PPI / UPI.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2026-04-21",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "requested_phase_context"
+        },
+        {
+          "citation": "S8",
+          "document_id": "2024-OC-207",
+          "title": "Auto- replenishment of NETC FASTag and RuPay NCMC with UPI AutoPay",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2024-09-23",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S9",
+          "document_id": "rbi:e-mandates:2026-04-21",
+          "title": "Digital Payments – E-mandate Framework, 2026",
+          "source_group": "rbi",
+          "document_type": "Framework / Directions",
+          "page": 1,
+          "section": "5. Processing of first transaction and subsequent recurring transactions",
+          "aspects": [
+            "requirements",
+            "exceptions",
+            "limits"
+          ],
+          "applicability": {
+            "entities": [
+              "payment system providers",
+              "payment system participants"
+            ],
+            "page": 1,
+            "quote": "The provisions of these Directions shall be applicable to all Payment System Providers and Payment System Participants in respect of processing of recurring transactions, domestic or cross-border, using cards / PPI / UPI.",
+            "basis": "operator_labels_with_source_quote_not_independently_verified"
+          },
+          "issue_date": "2026-04-21",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "intake_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S10",
+          "document_id": "npci-source-ede614019fb2bb1fff724e50",
+          "title": "Circular 78 - Reconciliation and handling declined / timed out transactions in UPI for One-time mandate block",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 5,
+          "section": "Annex",
+          "aspects": [
+            "definitions"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S11",
+          "document_id": "npci-source-ede614019fb2bb1fff724e50",
+          "title": "Circular 78 - Reconciliation and handling declined / timed out transactions in UPI for One-time mandate block",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 5,
+          "section": "Annex",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S12",
+          "document_id": "npci-source-82d3d77ff7e47062a2325650",
+          "title": "Annexure-A-RBI-circular-Processing-of-emandates-on-cards-fo",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 4,
+          "section": "Annex",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "exceptions",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S13",
+          "document_id": "npci-source-82d3d77ff7e47062a2325650",
+          "title": "Annexure-A-RBI-circular-Processing-of-emandates-on-cards-fo",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Annex",
+          "aspects": [
+            "requirements",
+            "exceptions",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S14",
+          "document_id": "npci-source-92d050bf2cd0e823c2392797",
+          "title": "04-Jun-2020 - Product Bulletin - Issuance of RuPay Contactless Cards & Tokenization",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "same_feature"
+        }
+      ],
+      "aspect_coverage": [
+        {
+          "aspect": "exceptions",
+          "label": "Exceptions and conditions",
+          "citations": [
+            "S1",
+            "S4",
+            "S6",
+            "S9",
+            "S12",
+            "S13"
+          ],
+          "status": "passages_found"
+        }
+      ],
+      "coverage_basis": "Heuristic passage labels; finding a passage does not prove completeness or legal applicability.",
+      "graph_context": {
+        "status": "not_applicable",
+        "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+        "topics": [],
+        "max_hops": 2,
+        "max_graph_chunks": 12,
+        "relationships": [],
+        "expected_anchor_ids": [],
+        "source_gaps": [],
+        "cautions": [],
+        "review_status": "proposed_ai_assisted",
+        "limitation": "Proposed links guide source retrieval only. No automatic supersession or current-applicability decision."
+      }
+    },
+    "sources": [
+      {
+        "id": "2024-OC-207:p1:v3c5",
+        "document_id": "2024-OC-207",
+        "page": 1,
+        "text": "b) Exemption from 24-Hours prior Pre-Debit Notification (PDN) for auto- replenishment of NETC FASTag and RuPay NCMC. in the Circular RBI/2024-25/64 CO.DPSS.POLC.No.S528/02-14-003/2024-25 issued by Reserve Bank of India (RBI), dated 22\" August 2024",
+        "title": "Auto- replenishment of NETC FASTag and RuPay NCMC with UPI AutoPay",
+        "circular_number": "207",
+        "series": "UPI",
+        "issue_date": "2024-09-23",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_207_Auto_replenishment_of_NETC_FAS_Tag_and_Ru_Pay_NCMC_with_UPI_Auto_Pay_375b0d066f.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 92,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 207",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 145,
+        "end_word": 178,
+        "section_id": "2024-OC-207:s0",
+        "section_heading": "Document opening",
+        "clause_label": "b)",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-207:p1:v3c4",
+        "next_chunk_id": "2024-OC-207:p1:v3c6",
+        "feature_ids": [
+          "autopay",
+          "netc_ncmc"
+        ],
+        "family": "207",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03279,
+        "citation": "S1",
+        "rerank_score": 5.30555,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "exceptions"
+        ]
+      },
+      {
+        "id": "rbi:e-mandates:2026-04-21:p1:v3c8",
+        "document_id": "rbi:e-mandates:2026-04-21",
+        "page": 1,
+        "text": "## 6. Pre-transaction Notification (a) An issuer shall send a pre-transaction notification to the customer, at least 24 hours prior to the actual charge / debit. (b) The pre-transaction notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date / time of debit, reference number of e-mandate, reason for debit, i.e., e-mandate registered by the customer. (c) The issuer shall provider a customer with a facility to opt-out of any particular transaction or the e-mandate. Any such opt-out shall be validated by the issuer using AFA. An intimation to this effect shall be sent to the customer. (d) Pre-transaction notification is not required for e-mandates registered to auto-replenish balances of FASTag, and National Common Mobility Card (NCMC).",
+        "title": "Digital Payments – E-mandate Framework, 2026",
+        "circular_number": "RBI/DPSS/2026-27/396",
+        "series": "E-mandates",
+        "issue_date": "2026-04-21",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "E-mandates",
+          "UPI",
+          "PPI",
+          "Cards"
+        ],
+        "reference_label": "RBI/DPSS/2026-27/396",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Framework / Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 476,
+        "end_word": 598,
+        "section_id": "rbi:e-mandates:2026-04-21:s8",
+        "section_heading": "6. Pre-transaction Notification",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:e-mandates:2026-04-21:p1:v3c7",
+        "next_chunk_id": "rbi:e-mandates:2026-04-21:p1:v3c9",
+        "feature_ids": [
+          "autopay",
+          "netc_ncmc"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03226,
+        "citation": "S2",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "payment system providers",
+            "payment system participants"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall be applicable to all Payment System Providers and Payment System Participants in respect of processing of recurring transactions, domestic or cross-border, using cards / PPI / UPI.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "2024-OC-207:p1:v3c6",
+        "document_id": "2024-OC-207",
+        "page": 1,
+        "text": "3. All other instructions provided under the e-mandate framework shall continue to remain applicable In line with the above communications, the auto-replenishment of NETC FASTag (MCC 4784) and RuPay NCMC (MCC 7412) is permitted without 24-hrs Pre-Debited Notification under JOO1A, The Capital, B Wing, 10\" Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 051. T: +91 22 40009100 F: +91 22 40009101 www.npci.org.in CIN: U74990MH2008NPL189067 contact@npci.org.in",
+        "title": "Auto- replenishment of NETC FASTag and RuPay NCMC with UPI AutoPay",
+        "circular_number": "207",
+        "series": "UPI",
+        "issue_date": "2024-09-23",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_207_Auto_replenishment_of_NETC_FAS_Tag_and_Ru_Pay_NCMC_with_UPI_Auto_Pay_375b0d066f.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 92,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 207",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 178,
+        "end_word": 244,
+        "section_id": "2024-OC-207:s0",
+        "section_heading": "Document opening",
+        "clause_label": "3.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-207:p1:v3c5",
+        "next_chunk_id": "2024-OC-207:p2:v3c1",
+        "feature_ids": [
+          "autopay",
+          "netc_ncmc"
+        ],
+        "family": "207",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03126,
+        "citation": "S3",
+        "rerank_score": 1.92424,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      },
+      {
+        "id": "2024-OC-207:p2:v3c1",
+        "document_id": "2024-OC-207",
+        "page": 2,
+        "text": "ardier wesfer aprart frre NATIONAL PAYMENTS CORPORATION OF INDIA UPI Autopay framework. Ail UP] Members shall remove the PDN validation for any UPI Autopay execution only for the mentioned MCCs. NETC FASTag and RuPay NCMC Issuer Banks to ensure that the auto-replenishment done under exception of Pre-Debit Notification as per the said guidelines shall be used only for the intended purposes of NETC FASTag and RuPay NCMC only. All UPI remitter banks, Payer PSP Banks, and concerned ecosystem stakeholders shall implement the same with immediate effect. This directive must be communicated to all relevant stakeholders for appropriate actions. Thanking You, SD/- Kunal Kalawatia Chief of Producis",
+        "title": "Auto- replenishment of NETC FASTag and RuPay NCMC with UPI AutoPay",
+        "circular_number": "207",
+        "series": "UPI",
+        "issue_date": "2024-09-23",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_207_Auto_replenishment_of_NETC_FAS_Tag_and_Ru_Pay_NCMC_with_UPI_Auto_Pay_375b0d066f.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 90,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 207",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 106,
+        "section_id": "2024-OC-207:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-207:p1:v3c6",
+        "next_chunk_id": "",
+        "feature_ids": [
+          "autopay",
+          "netc_ncmc"
+        ],
+        "family": "207",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "payer_psp",
+          "remitter_bank",
+          "issuer_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02822,
+        "citation": "S4",
+        "rerank_score": 1.33416,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "exceptions"
+        ]
+      },
+      {
+        "id": "npci-source-ede614019fb2bb1fff724e50:p5:v3c2",
+        "document_id": "npci-source-ede614019fb2bb1fff724e50",
+        "page": 5,
+        "text": "8. SMs alerts to the customer for all the mandate transaction type Member banks to send post transaction alert / notification to customers for all mandate type transactions of Create/Update/Revoke/Debit and any actions initiated after reconciliation is done. This notification to shall, at the minimum, inform about the payee details, transaction reference number, transaction amount, mandate type, date/time of debit, etc.",
+        "title": "Circular 78 - Reconciliation and handling declined / timed out transactions in UPI for One-time mandate block",
+        "circular_number": "78",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Circular_78_Reconciliation_and_Handling_declined_timedout_transaction_in_UPI_for_One_Time_Mandate_block_transaction_type_82b9b99e50.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 78",
+        "fiscal_year": "2020-21",
+        "source_coverage": {
+          "total_pages": 5,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 4,
+        "end_word": 65,
+        "section_id": "npci-source-ede614019fb2bb1fff724e50:s1",
+        "section_heading": "Annex",
+        "clause_label": "8.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-ede614019fb2bb1fff724e50:p5:v3c1",
+        "next_chunk_id": "npci-source-ede614019fb2bb1fff724e50:p5:v3c3",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.01471,
+        "citation": "S5",
+        "rerank_score": -2.52861,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "npci-source-82d3d77ff7e47062a2325650:p4:v3c1",
+        "document_id": "npci-source-82d3d77ff7e47062a2325650",
+        "page": 4,
+        "text": "4 for changing this mode of receiving pre-transaction notification, shall also be provided to the cardholder. 9. The pre-transaction notification shall, at the minimum, inform the cardholder about the name of the merchant, transaction amount, date / time of debit, reference number of transaction/ e-mandate, reason for debit, i.e., e-mandate registered by the cardholder. 10. On receipt of the pre-transaction notification, the cardholder shall have the facility to opt- out of that particular transaction or the e-mandate. Any such opt-out shall entail AFA validation by the issuer. On receipt of intimation of such an opt-out, the issuer shall ensure that the particular transaction is not effected / further recurring transactions are not effected (as the case may be). A confirmation intimation to this effect shall be sent to the cardholder. Post-transaction notification 11. In line with the extant instructions, the issuer shall send post-transaction alert / notification to the cardholder. This notification shall, at the minimum, inform the cardholder about the name of the merchant, transaction amount, date / time of debit, reference number of transaction / e- mandate, reason for debit, i.e., e-mandate registered by the cardholder. Transaction limit and velocity check 12. The cap / limit for e-mandate based recurring transactions without AFA will be ` 2,000/- per transaction. Transactions above this cap shall be subject to AFA",
+        "title": "Annexure-A-RBI-circular-Processing-of-emandates-on-cards-fo",
+        "circular_number": "",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Annexure_A_RBI_circular_Processing_of_emandates_on_cards_for_recurring_transactions_dated_21st_Aug_2019_43211e1a1a.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference not verified",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 5,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 0,
+        "end_word": 220,
+        "section_id": "npci-source-82d3d77ff7e47062a2325650:s1",
+        "section_heading": "Annex",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-82d3d77ff7e47062a2325650:p3:v3c3",
+        "next_chunk_id": "npci-source-82d3d77ff7e47062a2325650:p4:v3c2",
+        "feature_ids": [
+          "autopay",
+          "rupay_cards"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03055,
+        "citation": "S6",
+        "rerank_score": -0.21687,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "exceptions",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "rbi:e-mandates:2026-04-21:p1:v3c9",
+        "document_id": "rbi:e-mandates:2026-04-21",
+        "page": 1,
+        "text": "## 7. Post-transaction notification An issuer shall send a post-transaction notification to the customer. This notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date and time of debit, reference number of transaction and e-mandate, reason for debit, i.e., e-mandate registered by the customer, and details on grievance redressal [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374#F1)] .",
+        "title": "Digital Payments – E-mandate Framework, 2026",
+        "circular_number": "RBI/DPSS/2026-27/396",
+        "series": "E-mandates",
+        "issue_date": "2026-04-21",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "E-mandates",
+          "UPI",
+          "PPI",
+          "Cards"
+        ],
+        "reference_label": "RBI/DPSS/2026-27/396",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Framework / Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 598,
+        "end_word": 654,
+        "section_id": "rbi:e-mandates:2026-04-21:s9",
+        "section_heading": "7. Post-transaction notification",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:e-mandates:2026-04-21:p1:v3c8",
+        "next_chunk_id": "rbi:e-mandates:2026-04-21:p1:v3c10",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S7",
+        "retrieval_reason": "requested_phase_context",
+        "via_document_id": "rbi:e-mandates:2026-04-21",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "payment system providers",
+            "payment system participants"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall be applicable to all Payment System Providers and Payment System Participants in respect of processing of recurring transactions, domestic or cross-border, using cards / PPI / UPI.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "2024-OC-207:p1:v3c4",
+        "document_id": "2024-OC-207",
+        "page": 1,
+        "text": "a) To include auto-replenishment of NETC FASTag and RuPay NCMC, as and when the balance falls below a threshold set by the customer, under the e- mandate framework.",
+        "title": "Auto- replenishment of NETC FASTag and RuPay NCMC with UPI AutoPay",
+        "circular_number": "207",
+        "series": "UPI",
+        "issue_date": "2024-09-23",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/NPCI_UPI_OC_207_Auto_replenishment_of_NETC_FAS_Tag_and_Ru_Pay_NCMC_with_UPI_Auto_Pay_375b0d066f.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 92,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 207",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 117,
+        "end_word": 145,
+        "section_id": "2024-OC-207:s0",
+        "section_heading": "Document opening",
+        "clause_label": "a)",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-207:p1:v3c3",
+        "next_chunk_id": "2024-OC-207:p1:v3c5",
+        "feature_ids": [
+          "autopay",
+          "netc_ncmc"
+        ],
+        "family": "207",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S8",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2024-OC-207",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "limits"
+        ]
+      },
+      {
+        "id": "rbi:e-mandates:2026-04-21:p1:v3c7",
+        "document_id": "rbi:e-mandates:2026-04-21",
+        "page": 1,
+        "text": "## 5. Processing of first transaction and subsequent recurring transactions (a) The first transaction under an e-mandate shall require AFA validation. If the first transaction is processed along with registration of the e-mandate, then AFA validation may be combined. (b) Payments under e-mandates shall not be subject to any other limits / controls set by the customer.",
+        "title": "Digital Payments – E-mandate Framework, 2026",
+        "circular_number": "RBI/DPSS/2026-27/396",
+        "series": "E-mandates",
+        "issue_date": "2026-04-21",
+        "listed_update_date": null,
+        "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374",
+        "method": "markdown_logical_page",
+        "review_status": "intake_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "E-mandates",
+          "UPI",
+          "PPI",
+          "Cards"
+        ],
+        "reference_label": "RBI/DPSS/2026-27/396",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "page_basis": "logical_markdown"
+        },
+        "metadata_quality": "operator_supplied_not_independently_verified",
+        "issuer": "RBI",
+        "document_type": "Framework / Directions",
+        "source_archive_retrieved_on": "2026-10-09",
+        "revision_of": null,
+        "start_word": 419,
+        "end_word": 476,
+        "section_id": "rbi:e-mandates:2026-04-21:s7",
+        "section_heading": "5. Processing of first transaction and subsequent recurring transactions",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "rbi:e-mandates:2026-04-21:p1:v3c6",
+        "next_chunk_id": "rbi:e-mandates:2026-04-21:p1:v3c8",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S9",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "rbi:e-mandates:2026-04-21",
+        "relation": null,
+        "source_group": "rbi",
+        "applicability": {
+          "entities": [
+            "payment system providers",
+            "payment system participants"
+          ],
+          "page": 1,
+          "quote": "The provisions of these Directions shall be applicable to all Payment System Providers and Payment System Participants in respect of processing of recurring transactions, domestic or cross-border, using cards / PPI / UPI.",
+          "basis": "operator_labels_with_source_quote_not_independently_verified"
+        },
+        "evidence_aspects": [
+          "requirements",
+          "exceptions",
+          "limits"
+        ]
+      },
+      {
+        "id": "npci-source-ede614019fb2bb1fff724e50:p5:v3c3",
+        "document_id": "npci-source-ede614019fb2bb1fff724e50",
+        "page": 5,
+        "text": "9. Maker&Checker Banks to reconcile all mandate transactions with proper maker and checker process as defined in this document. ****",
+        "title": "Circular 78 - Reconciliation and handling declined / timed out transactions in UPI for One-time mandate block",
+        "circular_number": "78",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Circular_78_Reconciliation_and_Handling_declined_timedout_transaction_in_UPI_for_One_Time_Mandate_block_transaction_type_82b9b99e50.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 78",
+        "fiscal_year": "2020-21",
+        "source_coverage": {
+          "total_pages": 5,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 65,
+        "end_word": 85,
+        "section_id": "npci-source-ede614019fb2bb1fff724e50:s1",
+        "section_heading": "Annex",
+        "clause_label": "9.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-ede614019fb2bb1fff724e50:p5:v3c2",
+        "next_chunk_id": "",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S10",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-ede614019fb2bb1fff724e50",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "definitions"
+        ]
+      },
+      {
+        "id": "npci-source-ede614019fb2bb1fff724e50:p5:v3c1",
+        "document_id": "npci-source-ede614019fb2bb1fff724e50",
+        "page": 5,
+        "text": "NPCI NATIONALPAYMENTS CORPORATION OFINDIA",
+        "title": "Circular 78 - Reconciliation and handling declined / timed out transactions in UPI for One-time mandate block",
+        "circular_number": "78",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Circular_78_Reconciliation_and_Handling_declined_timedout_transaction_in_UPI_for_One_Time_Mandate_block_transaction_type_82b9b99e50.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 78",
+        "fiscal_year": "2020-21",
+        "source_coverage": {
+          "total_pages": 5,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 0,
+        "end_word": 4,
+        "section_id": "npci-source-ede614019fb2bb1fff724e50:s1",
+        "section_heading": "Annex",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-ede614019fb2bb1fff724e50:p4:v3c5",
+        "next_chunk_id": "npci-source-ede614019fb2bb1fff724e50:p5:v3c2",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S11",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-ede614019fb2bb1fff724e50",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "npci-source-82d3d77ff7e47062a2325650:p4:v3c2",
+        "document_id": "npci-source-82d3d77ff7e47062a2325650",
+        "page": 4,
+        "text": "by the cardholder. Transaction limit and velocity check 12. The cap / limit for e-mandate based recurring transactions without AFA will be ` 2,000/- per transaction. Transactions above this cap shall be subject to AFA as hitherto. 13. The limit of ` 2,000/- per transaction is applicable for all categories of merchants who accept repetitive payments based on such e-mandates. 14. Suitable velocity checks and other risk mitigation procedures shall be put in place by issuers. Withdrawal of e-mandate 15. The issuer shall provide the cardholder an online facility to withdraw any e-mandate at any point of time following which no further recurring transactions shall be allowed for the withdrawn e-mandate. (Note: The exception to this will be a pipeline transaction for which pre-transaction notification has already been sent to the cardholder, but the debit has not been communicated to or received by the cardholder, and the e-mandate withdrawal happens during the interregnum.) Information about this facility to withdraw e-mandate at any point of time, shall be clearly communicated to the cardholder at the time of registration and later on whenever felt necessary. 16. The withdrawal of any e-mandate by the cardholder shall entail AFA validation by the issuer. 17. In respect of withdrawn e-mandate/s, the acquirers shall ensure that the merchants on- boarded by them, delete all details, including",
+        "title": "Annexure-A-RBI-circular-Processing-of-emandates-on-cards-fo",
+        "circular_number": "",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Annexure_A_RBI_circular_Processing_of_emandates_on_cards_for_recurring_transactions_dated_21st_Aug_2019_43211e1a1a.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference not verified",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 5,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 185,
+        "end_word": 405,
+        "section_id": "npci-source-82d3d77ff7e47062a2325650:s1",
+        "section_heading": "Annex",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-82d3d77ff7e47062a2325650:p4:v3c1",
+        "next_chunk_id": "npci-source-82d3d77ff7e47062a2325650:p4:v3c3",
+        "feature_ids": [
+          "autopay",
+          "rupay_cards"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S12",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-82d3d77ff7e47062a2325650",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "exceptions",
+          "limits"
+        ]
+      },
+      {
+        "id": "npci-source-82d3d77ff7e47062a2325650:p3:v3c3",
+        "document_id": "npci-source-82d3d77ff7e47062a2325650",
+        "page": 3,
+        "text": "value of the recurring transaction; in the case of the latter, the cardholder shall clearly specify the maximum value of recurring transactions, subject to the overall cap fixed by the RBI (currently ` 2,000/- per transaction). 5. Any modification in existing e-mandate shall entail AFA validation by the issuer. Processing of first transaction and subsequent recurring transactions 6. While processing the first transaction in e-mandate based recurring transaction series, AFA validation shall be performed. If the first transaction is being performed along with the registration of e-mandate, then AFA validation may be combined. All such AFA validation shall be as per extant instructions of the RBI. 7. Subsequent recurring transactions shall be performed only for those cards which have been successfully registered and for which the first transaction was successfully authenticated and authorised. These subsequent transactions may be performed without AFA. Pre-transaction notification 8. As a risk mitigant and customer facilitation measure, the issuer shall send a pre- transaction notification to the cardholder, at least 24 hours prior to the actual charge / debit to the card. While registering e-mandate on the card, the cardholder shall be given facility to choose a mode among available options (SMS, email, etc.) for receiving the pre-transaction notification from the issuer in a clear, unambiguous manner and in an understandable language. The facility",
+        "title": "Annexure-A-RBI-circular-Processing-of-emandates-on-cards-fo",
+        "circular_number": "",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Annexure_A_RBI_circular_Processing_of_emandates_on_cards_for_recurring_transactions_dated_21st_Aug_2019_43211e1a1a.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference not verified",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 5,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 186,
+        "end_word": 405,
+        "section_id": "npci-source-82d3d77ff7e47062a2325650:s1",
+        "section_heading": "Annex",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-82d3d77ff7e47062a2325650:p3:v3c2",
+        "next_chunk_id": "npci-source-82d3d77ff7e47062a2325650:p4:v3c1",
+        "feature_ids": [
+          "autopay",
+          "rupay_cards"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S13",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-82d3d77ff7e47062a2325650",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "exceptions",
+          "limits"
+        ]
+      },
+      {
+        "id": "npci-source-92d050bf2cd0e823c2392797:p1:v3c2",
+        "document_id": "npci-source-92d050bf2cd0e823c2392797",
+        "page": 1,
+        "text": "Cards (with NCMC Offline functionality), matched off with the ongoing, fast tracked rollout of contactless acceptance for RuPay. Government of India has also stressed the need to issue such cards to every citizen as a default option for all variants i.e. Debit, Credit and Prepaid. With an emphasis on enhanced security, we urge members to on board RuPay tokenization platform to minimize exposure of sensitive data and therefore reducing risk of compromise or accidental exposure and unauthorized access to sensitive data. Below mentioned are some salient features of RuPay Tokenization: • Better security as original card details are not exposed in payment eco-system and the data is kept secured at network secure vault • New Contactless Card Issuance is not required and existing Card can be tokenized for Contactless transaction using the phone • Multiple cards can be provisioned in same application and One card can be provisioned to multiple devices/apps as per customer convenience",
+        "title": "04-Jun-2020 - Product Bulletin - Issuance of RuPay Contactless Cards & Tokenization",
+        "circular_number": "",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/04_Jun_2020_Product_Bulletin_Issuance_of_Ru_Pay_Contactless_Cards_and_Tokenization_55e4a5116a.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "RuPay"
+        ],
+        "reference_label": "Reference not verified",
+        "fiscal_year": "2020-21",
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": false,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 185,
+        "end_word": 340,
+        "section_id": "npci-source-92d050bf2cd0e823c2392797:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-92d050bf2cd0e823c2392797:p1:v3c1",
+        "next_chunk_id": "npci-source-92d050bf2cd0e823c2392797:p2:v3c1",
+        "feature_ids": [
+          "netc_ncmc",
+          "rupay_cards"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S14",
+        "retrieval_reason": "same_feature",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "The exemption from pre-debit notification for FASTag/NCMC auto-replenishment does not extend to post-transaction notifications, which issuers must still send as per Circular RBI/DPSS/2026-27/396.",
+        "sources": [
+          "S2",
+          "S7"
+        ],
+        "draft_index": 1,
+        "support_status": "automated_supported",
+        "repair_applied": true,
+        "covered_draft_indices": [
+          1,
+          2
+        ]
+      }
+    ],
+    "warnings": [
+      "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+      "Official RBI HTML converted to Markdown. One logical page; physical PDF pagination is unavailable. The linked PDF did not return a PDF during acquisition.",
+      "The official HTML body, including its embedded annex/repeal tables and footnotes, is retained. Separate linked documents and downloadable forms are not included; follow their original source links.",
+      "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+      "Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld for review.",
+      "Citation IDs are validated. Whether each citation supports its claim still requires review.",
+      "The answer may omit a material qualification or contain an unresolved difference in scope. Inspect the evidence review below."
+    ],
+    "answer": "Potentially incomplete draft — the advisory review flagged a possible qualification or scope gap. Inspect the evidence before reuse.",
+    "abstained": false,
+    "claim_repairs": [
+      {
+        "original": {
+          "text": "The exemption from pre-debit notification for FASTag/NCMC auto-replenishment does not extend to post-transaction notifications, as issuers are required to send a separate post-transaction alert for all mandate transactions.",
+          "sources": [
+            "S7",
+            "S5"
+          ],
+          "draft_index": 1,
+          "support_status": "uncertain",
+          "review_reasons": [
+            "The cited notification rule concerns a different event phase. A pre-transaction exemption does not establish a post-transaction exemption, or vice versa."
+          ]
+        },
+        "status": "accepted",
+        "evidence_citations": [
+          "S2",
+          "S7",
+          "S5",
+          "S6",
+          "S4",
+          "S1"
+        ],
+        "candidate": {
+          "text": "The exemption from pre-debit notification for FASTag/NCMC auto-replenishment does not extend to post-transaction notifications, which issuers must still send as per Circular RBI/DPSS/2026-27/396.",
+          "sources": [
+            "S2",
+            "S7"
+          ],
+          "draft_index": 1
+        },
+        "checks": [
+          {
+            "claim_index": 0,
+            "status": "supported",
+            "reasons": [
+              "The local model accepted the selected evidence as support."
+            ],
+            "quotes": [
+              {
+                "citation": "S2",
+                "quote": "## 6. Pre-transaction Notification (a) An issuer shall send a pre-transaction notification to the customer, at least 24 hours prior to the actual charge / debit. (b) The pre-transaction notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date / time of debit, reference number of e-mandate, reason for debit, i.e., e-mandate registered by the customer. (c) The issuer shall provider a customer with a facility to opt-out of any particular transaction or the e-mandate. Any such opt-out shall be validated by the issuer using AFA. An intimation to this effect shall be sent to the customer. (d) Pre-transaction notification is not required for e-mandates registered to auto-replenish balances of FASTag, and National Common Mobility Card (NCMC)."
+              },
+              {
+                "citation": "S7",
+                "quote": "## 7. Post-transaction notification An issuer shall send a post-transaction notification to the customer. This notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date and time of debit, reference number of transaction and e-mandate, reason for debit, i.e., e-mandate registered by the customer, and details on grievance redressal [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374#F1)] ."
+              }
+            ],
+            "checker": "local_model_plus_deterministic_guards"
+          }
+        ],
+        "original_check": {
+          "claim_index": 0,
+          "status": "uncertain",
+          "reasons": [
+            "The cited notification rule concerns a different event phase. A pre-transaction exemption does not establish a post-transaction exemption, or vice versa."
+          ],
+          "quotes": [],
+          "checker": "local_model_plus_deterministic_guards"
+        }
+      },
+      {
+        "original": {
+          "text": "Post-transaction notifications must inform the customer about merchant name, transaction amount, date/time of debit, reference number, and reason for debit, regardless of the pre-debit notification exemption.",
+          "sources": [
+            "S7",
+            "S6"
+          ],
+          "draft_index": 2,
+          "support_status": "uncertain",
+          "review_reasons": [
+            "The local model accepted the selected evidence as support.",
+            "Selected supporting excerpts: The cited notification rule concerns a different event phase. A pre-transaction exemption does not establish a post-transaction exemption, or vice versa."
+          ]
+        },
+        "status": "accepted",
+        "evidence_citations": [
+          "S2",
+          "S7",
+          "S6",
+          "S5",
+          "S12",
+          "S13"
+        ],
+        "candidate": {
+          "text": "The exemption from pre-debit notification for FASTag/NCMC auto-replenishment does not extend to post-transaction notifications, which issuers must still send as per Circular RBI/DPSS/2026-27/396.",
+          "sources": [
+            "S2",
+            "S7"
+          ],
+          "draft_index": 2
+        },
+        "checks": [
+          {
+            "claim_index": 0,
+            "status": "supported",
+            "reasons": [
+              "The local model accepted the selected evidence as support."
+            ],
+            "quotes": [
+              {
+                "citation": "S2",
+                "quote": "## 6. Pre-transaction Notification (a) An issuer shall send a pre-transaction notification to the customer, at least 24 hours prior to the actual charge / debit. (b) The pre-transaction notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date / time of debit, reference number of e-mandate, reason for debit, i.e., e-mandate registered by the customer. (c) The issuer shall provider a customer with a facility to opt-out of any particular transaction or the e-mandate. Any such opt-out shall be validated by the issuer using AFA. An intimation to this effect shall be sent to the customer. (d) Pre-transaction notification is not required for e-mandates registered to auto-replenish balances of FASTag, and National Common Mobility Card (NCMC)."
+              },
+              {
+                "citation": "S7",
+                "quote": "## 7. Post-transaction notification An issuer shall send a post-transaction notification to the customer. This notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date and time of debit, reference number of transaction and e-mandate, reason for debit, i.e., e-mandate registered by the customer, and details on grievance redressal [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374#F1)] ."
+              }
+            ],
+            "checker": "local_model_plus_deterministic_guards"
+          }
+        ],
+        "duplicate_of_draft_index": 1,
+        "original_check": {
+          "claim_index": 1,
+          "status": "uncertain",
+          "reasons": [
+            "The local model accepted the selected evidence as support.",
+            "Selected supporting excerpts: The cited notification rule concerns a different event phase. A pre-transaction exemption does not establish a post-transaction exemption, or vice versa."
+          ],
+          "quotes": [
+            {
+              "citation": "S7",
+              "quote": "## 7. Post-transaction notification An issuer shall send a post-transaction notification to the customer. This notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date and time of debit, reference number of transaction and e-mandate, reason for debit, i.e., e-mandate registered by the customer, and details on grievance redressal [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374#F1)] ."
+            }
+          ],
+          "checker": "local_model_plus_deterministic_guards"
+        }
+      }
+    ],
+    "central_answer_status": "retained",
+    "response_status": "incomplete",
+    "coverage_check": {
+      "status": "issues_flagged",
+      "findings": [
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer claims the pre-debit exemption does not extend to post-transaction notifications, citing S2 and S7. However, S2 (Section 6) explicitly exempts FASTag/NCMC auto-replenishment from pre-transaction notification (S2.1), while S7 (Section 7) mandates post-transaction notifications for all e-mandates without distinguishing exceptions (S7.1). The answer relies on S2 and S7 to support its claim, but S2 does not mention post-transaction exemptions, whereas S7 imposes a general requirement. This creates an apparent conflict between the answer's assertion and the explicit text of S7 which applies broadly.",
+          "evidence_ids": [
+            "S2.1",
+            "S7.1"
+          ],
+          "quotes": [
+            {
+              "citation": "S2",
+              "quote": "## 6. Pre-transaction Notification (a) An issuer shall send a pre-transaction notification to the customer, at least 24 hours prior to the actual charge / debit. (b) The pre-transaction notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date / time of debit, reference number of e-mandate, reason for debit, i.e., e-mandate registered by the customer. (c) The issuer shall provider a customer with a facility to opt-out of any particular transaction or the e-mandate. Any such opt-out shall be validated by the issuer using AFA. An intimation to this effect shall be sent to the customer. (d) Pre-transaction notification is not required for e-mandates registered to auto-replenish balances of FASTag, and National Common Mobility Card (NCMC)."
+            },
+            {
+              "citation": "S7",
+              "quote": "## 7. Post-transaction notification An issuer shall send a post-transaction notification to the customer. This notification shall, at the minimum, inform the customer about the merchant’s name, transaction amount, date and time of debit, reference number of transaction and e-mandate, reason for debit, i.e., e-mandate registered by the customer, and details on grievance redressal [[1](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374#F1)] ."
+            }
+          ]
+        },
+        {
+          "kind": "scope_unclear",
+          "reason": "The answer states issuers must send post-transaction notifications 'as per Circular RBI/DPSS/2026-27/396' (citing S2 and S7). However, S5 and S6 also mandate post-transaction alerts for all mandate transactions (S5.1, S6.1) without explicitly excluding FASTag/NCMC auto-replenishment. The answer does not clarify whether the exemption in S2 applies only to pre-debit notifications or if it implicitly affects post-transaction requirements under other circulars like S5 or S6, leading to scope ambiguity.",
+          "evidence_ids": [
+            "S5.1",
+            "S6.1"
+          ],
+          "quotes": [
+            {
+              "citation": "S5",
+              "quote": "8. SMs alerts to the customer for all the mandate transaction type Member banks to send post transaction alert / notification to customers for all mandate type transactions of Create/Update/Revoke/Debit and any actions initiated after reconciliation is done. This notification to shall, at the minimum, inform about the payee details, transaction reference number, transaction amount, mandate type, date/time of debit, etc."
+            },
+            {
+              "citation": "S6",
+              "quote": "4 for changing this mode of receiving pre-transaction notification, shall also be provided to the cardholder. 9. The pre-transaction notification shall, at the minimum, inform the cardholder about the name of the merchant, transaction amount, date / time of debit, reference number of transaction/ e-mandate, reason for debit, i.e., e-mandate registered by the cardholder. 10. On receipt of the pre-transaction notification, the cardholder shall have the facility to opt- out of that particular transaction or the e-mandate. Any such opt-out shall entail AFA validation by the issuer. On receipt of intimation of such an opt-out, the issuer shall ensure that the particular transaction is not effected / further recurring transactions are not effected (as the case may be). A confirmation intimation to this effect shall be sent to the cardholder. Post-transaction notification 11. In line with the extant instructions, the issuer shall send post-transaction alert / notification to the cardholder. This notification shall, at the minimum, inform the cardholder about the name of the merchant, transaction amount, date / time of debit, reference number of transaction / e- mandate, reason for debit, i.e., e-mandate registered by the cardholder. Transaction limit and velocity check 12. The cap / limit for e-mandate based recurring transactions without AFA will be ` 2,000/- per transaction. Transactions above this cap shall be subject to AFA"
+            }
+          ]
+        }
+      ],
+      "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+    },
+    "elapsed_ms": 18906,
+    "timing": {
+      "total_seconds": 18.906,
+      "budget_seconds": 120.0,
+      "stages": [
+        {
+          "stage": "retrieval",
+          "seconds": 0.015
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.031
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 1.516
+        },
+        {
+          "stage": "generation",
+          "seconds": 4.375
+        },
+        {
+          "stage": "claim_support",
+          "seconds": 6.922
+        },
+        {
+          "stage": "coverage",
+          "seconds": 6.031
+        }
+      ],
+      "model_calls": [
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 42,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.016
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.031
+        },
+        {
+          "stage": "generation",
+          "status": "completed",
+          "timeout_seconds": 60.0,
+          "prompt_tokens": 7355,
+          "output_tokens": 136,
+          "load_seconds": 0.002,
+          "prompt_seconds": 2.386,
+          "decode_seconds": 1.842,
+          "done_reason": "stop",
+          "seconds": 4.375
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 1109,
+          "output_tokens": 31,
+          "load_seconds": 0.001,
+          "prompt_seconds": 0.331,
+          "decode_seconds": 0.449,
+          "done_reason": "stop",
+          "seconds": 0.937
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 1882,
+          "output_tokens": 93,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.63,
+          "decode_seconds": 1.353,
+          "done_reason": "stop",
+          "seconds": 2.063
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 1098,
+          "output_tokens": 39,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.323,
+          "decode_seconds": 0.574,
+          "done_reason": "stop",
+          "seconds": 1.016
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 2253,
+          "output_tokens": 94,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.739,
+          "decode_seconds": 1.33,
+          "done_reason": "stop",
+          "seconds": 2.156
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 1098,
+          "output_tokens": 39,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.068,
+          "decode_seconds": 0.55,
+          "done_reason": "stop",
+          "seconds": 0.75
+        },
+        {
+          "stage": "coverage",
+          "status": "completed",
+          "timeout_seconds": 15.0,
+          "prompt_tokens": 4856,
+          "output_tokens": 328,
+          "load_seconds": 0.002,
+          "prompt_seconds": 1.561,
+          "decode_seconds": 4.357,
+          "done_reason": "stop",
+          "seconds": 6.031
+        }
+      ]
+    }
+  },
+  "seconds": 18.906,
+  "citation_ids_resolve": true,
+  "answer_characters": 195
+}

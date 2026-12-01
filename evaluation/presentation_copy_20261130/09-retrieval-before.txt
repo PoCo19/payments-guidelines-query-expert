@@ -1,0 +1,41 @@
+Browser tab: 2, Title: "NPCI Circular Intelligence", URL: "http://127.0.0.1:8765/?view=experiments".
+1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=experiments
+	2 container product-navigation
+		3 link Description: NPCI Circular Intelligence home, Value: 127.0.0.1:8765/
+		4 text YOUR WORKSPACE
+		5 container Main navigation
+			6 button Ask a question
+			7 link Description: Understand a change, Value: 127.0.0.1:8765/work?kind=impact
+			8 link Description: Saved work, Value: 127.0.0.1:8765/work
+			9 button Document library
+			10 button Source updates
+			11 button (collapsed) Manage library & tools, Secondary Actions: Expand
+				12 text Manage library & tools
+			13 button About this project
+		14 text  Runs on your computer
+		15 text Research backed by circulars
+	16 container
+		17 container
+			18 text WORKSPACE /
+			19 text Retrieval checks
+		20 text  Local AI assistant
+		21 container experiments
+			22 text PROJECT TOOLS
+			23 heading Retrieval checks, Value: 1
+				24 text Retrieval checks
+			25 text See whether retrieval finds the expected documents before evaluating generated answers.
+			26 text These development checks test whether search retrieves expected documents. They do not score answer accuracy or replace independent evaluation.
+			27 container
+				28 text Retrieval method 
+				29 pop up button (collapsed, settable) Retrieval method, Value: Keyword search (BM25), ID: evaluation-method, Secondary Actions: Expand
+					30 menu
+						31 (selected) Keyword search (BM25)
+						32 Semantic search (embeddings)
+						33 Combined search (hybrid)
+			34 button Run retrieval checks ↗, ID: evaluate
+			35 heading Evaluation status, Value: 3
+				36 text Evaluation status
+			37 text Experiment records are kept separately from these quick checks. The evaluation questions are AI-assisted; independent source and answer review remains pending.
+		38 text NPCI CIRCULAR INTELLIGENCE Capstone project ·  Current sources: NPCI.
+
+The focused UI element is 1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=experiments

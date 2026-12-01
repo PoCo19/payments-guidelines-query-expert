@@ -99,8 +99,13 @@ def verify_runtime(destination, manifest, config_path=None):
     engine = Engine(data_dir=destination, config=dict(config, vector_backend='json'))
     if engine.fingerprint != manifest['corpus_fingerprint'] or engine.registry.fingerprint != manifest['registry_fingerprint']:
         raise ValueError('Reconstructed corpus/registry differs from the frozen handoff')
-    cases, _ = load_cases(ROOT / 'evaluation/payments_cases_v1.json')
-    validate_anchors(cases, engine)
+    cases = []
+    if manifest.get('source_scope') != 'npci':
+        cases, _ = load_cases(ROOT / 'evaluation/payments_cases_v1.json')
+        validate_anchors(cases, engine)
+    else:
+        from npci_scope import is_npci
+        if not all(is_npci(d) for d in engine.docs):raise ValueError('Non-NPCI source in submission archive')
     for name, expected in manifest['reproducibility_files'].items():
         if sha((ROOT / name).read_bytes()) != expected:
             raise ValueError('Pinned configuration, dependency or dataset changed: ' + name)
@@ -133,10 +138,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=['restore', 'verify', 'models'])
     parser.add_argument('--workbench', action='store_true',help='Use the current workbench source release and portable configuration')
+    parser.add_argument('--npci', action='store_true',help='Use the NPCI-only submission snapshot')
     args = parser.parse_args()
     package=ROOT/'handoff/workbench-20261027' if args.workbench else PACKAGE
     config_path=ROOT/'config.workbench.json' if args.workbench else ROOT/'config.handoff.json'
-    destination = ROOT / (read(config_path)['data_dir'] if args.workbench else DESTINATION)
+    if args.npci:package=ROOT/'handoff/npci-20261127';config_path=ROOT/'config.npci.json'
+    destination = ROOT / (read(config_path)['data_dir'] if args.workbench or args.npci else DESTINATION)
     manifest = restore(destination,package) if args.command == 'restore' else verify_package(package)
     result = verify_models(manifest,config_path) if args.command == 'models' else verify_runtime(destination, manifest,config_path)
     print(json.dumps(dict(status='passed', command=args.command, **result), indent=2))

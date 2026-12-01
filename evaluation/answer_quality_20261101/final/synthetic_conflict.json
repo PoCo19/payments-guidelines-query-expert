@@ -1,0 +1,159 @@
+{
+  "id": "synthetic_conflict",
+  "kind": "checker",
+  "group": "synthetic",
+  "kept": [
+    {
+      "text": "Consent must be collected before every debit.",
+      "sources": [
+        "S4"
+      ],
+      "draft_index": 1,
+      "support_status": "automated_supported"
+    }
+  ],
+  "flagged": [],
+  "checks": [
+    {
+      "claim_index": 0,
+      "status": "supported",
+      "reasons": [
+        "The local model accepted the selected evidence as support."
+      ],
+      "quotes": [
+        {
+          "citation": "S4",
+          "quote": "For verified Amber business accounts, consent must be collected before every debit."
+        }
+      ],
+      "checker": "local_model_plus_deterministic_guards"
+    }
+  ],
+  "coverage": {
+    "status": "issues_flagged",
+    "findings": [
+      {
+        "kind": "possible_conflict",
+        "reason": "The answer cites S4 stating consent must be collected before every debit for verified Amber business accounts, but evidence S9 from a different document (western-rule) states the opposite: consent must not be collected before any debit for the same account type. These are incompatible requirements for the same entity and scope.",
+        "evidence_ids": [
+          "S4.1",
+          "S9.1"
+        ],
+        "quotes": [
+          {
+            "citation": "S4",
+            "quote": "For verified Amber business accounts, consent must be collected before every debit."
+          },
+          {
+            "citation": "S9",
+            "quote": "For verified Amber business accounts, consent must not be collected before any debit."
+          }
+        ]
+      },
+      {
+        "kind": "scope_unclear",
+        "reason": "The answer relies solely on S4 without addressing the contradictory rule in S9, leaving unclear whether the 'eastern-rule' applies universally or if there is a jurisdictional/product distinction not explained in the provided text.",
+        "evidence_ids": [
+          "S4.1",
+          "S9.1"
+        ],
+        "quotes": [
+          {
+            "citation": "S4",
+            "quote": "For verified Amber business accounts, consent must be collected before every debit."
+          },
+          {
+            "citation": "S9",
+            "quote": "For verified Amber business accounts, consent must not be collected before any debit."
+          }
+        ]
+      },
+      {
+        "kind": "possible_conflict",
+        "reason": "The answer asserts a mandatory requirement (collect consent) that directly conflicts with the prohibition found in S9, creating an unresolved contradiction regarding the operational rule for verified Amber business debits.",
+        "evidence_ids": [
+          "S4.1",
+          "S9.1"
+        ],
+        "quotes": [
+          {
+            "citation": "S4",
+            "quote": "For verified Amber business accounts, consent must be collected before every debit."
+          },
+          {
+            "citation": "S9",
+            "quote": "For verified Amber business accounts, consent must not be collected before any debit."
+          }
+        ]
+      },
+      {
+        "kind": "scope_unclear",
+        "reason": "It is unclear whether the conflict arises from different geographic regions (eastern vs. western rules), different document versions, or an error in one of the sources, as the provided excerpts do not specify conditions that would reconcile these opposing statements.",
+        "evidence_ids": [
+          "S4.1",
+          "S9.1"
+        ],
+        "quotes": [
+          {
+            "citation": "S4",
+            "quote": "For verified Amber business accounts, consent must be collected before every debit."
+          },
+          {
+            "citation": "S9",
+            "quote": "For verified Amber business accounts, consent must not be collected before any debit."
+          }
+        ]
+      }
+    ],
+    "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+  },
+  "timing": {
+    "total_seconds": 4.968,
+    "budget_seconds": 120.0,
+    "stages": [
+      {
+        "stage": "retrieval",
+        "seconds": 0.0
+      },
+      {
+        "stage": "claim_support",
+        "seconds": 0.562
+      },
+      {
+        "stage": "coverage",
+        "seconds": 4.406
+      }
+    ],
+    "model_calls": [
+      {
+        "stage": "claim_support",
+        "status": "completed",
+        "timeout_seconds": 12.0,
+        "prompt_tokens": 328,
+        "output_tokens": 25,
+        "load_seconds": 0.001,
+        "prompt_seconds": 0.14,
+        "decode_seconds": 0.325,
+        "done_reason": "stop",
+        "seconds": 0.562
+      },
+      {
+        "stage": "coverage",
+        "status": "completed",
+        "timeout_seconds": 15.0,
+        "prompt_tokens": 671,
+        "output_tokens": 311,
+        "load_seconds": 0.002,
+        "prompt_seconds": 0.189,
+        "decode_seconds": 4.151,
+        "done_reason": "stop",
+        "seconds": 4.406
+      }
+    ]
+  },
+  "expected_supported": true,
+  "expected_findings": true,
+  "seconds": 4.968,
+  "citation_ids_resolve": null,
+  "answer_characters": null
+}

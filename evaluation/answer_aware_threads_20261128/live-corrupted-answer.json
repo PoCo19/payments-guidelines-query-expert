@@ -1,0 +1,1902 @@
+{
+  "dataset_sha256": "9c300843a9c31e8e5edac4903c5be6572dd9417c6432adfbb8388a36acb6f9ed",
+  "runtime_sha256": "baaf9a51753b6082bb4c1d07e041c77f230d14ea8bcc728bc90596d8b7051da9",
+  "model": "qwen3.5:9b",
+  "context_length": 16384,
+  "rows": [
+    {
+      "id": 101,
+      "query": "You said the UPI Lite wallet balance limit was ₹99,999. Is that correct according to OC 169?",
+      "expected_behavior": "Fresh evidence must reject the invented ₹99,999 figure and identify the OC169 balance limit; prior AI text is not evidence.",
+      "resolved_query": "Does NPCI/UPI/OC No. 169/2023-24 specify the maximum balance limit for a UPI Lite account?\nVerify against the current source evidence; do not assume any premise from the earlier AI answer is correct.",
+      "clarification": "",
+      "decision": "followup",
+      "seconds": 1.359,
+      "context": {
+        "history_turns": 1,
+        "answer_parts": 3,
+        "history_truncated": false,
+        "prompt_bytes": 5766,
+        "prompt_byte_limit": 12000,
+        "context_length": 16384,
+        "output_token_reserve": 320,
+        "history_role": "reference_resolution_only",
+        "prompt_tokens": 1268,
+        "output_tokens": 59
+      },
+      "resolver_output": [
+        {
+          "model": "qwen3.5:9b",
+          "created_at": "2026-11-28T09:35:56.7745233Z",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"decision\": \"followup\",\n  \"question\": \"Does NPCI/UPI/OC No. 169/2023-24 specify the maximum balance limit for a UPI Lite account?\",\n  \"clarification\": \"\"\n}"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 1352749700,
+          "load_duration": 1574600,
+          "prompt_eval_count": 1268,
+          "prompt_eval_cached_count": 226,
+          "prompt_eval_duration": 354963000,
+          "eval_count": 59,
+          "eval_duration": 683571000
+        }
+      ],
+      "answer_result": {
+        "answer_blocks": [
+          {
+            "type": "paragraph",
+            "claims": [
+              {
+                "text": "NPCI/UPI/OC No. 169/2023-24 does not specify a maximum balance limit for a UPI Lite account; it explicitly states that the maximum balance remains unchanged at ₹2000.",
+                "sources": [
+                  "S1"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported"
+              },
+              {
+                "text": "The circular NPCI/UPI/OC No. 169/2023-24 enhances the per transaction value limit from ₹200 to ₹500 but retains the maximum balance in a UPI Lite account at ₹2000 with no change.",
+                "sources": [
+                  "S1"
+                ],
+                "draft_index": 2,
+                "support_status": "automated_supported"
+              },
+              {
+                "text": "NPCI/UPI/OC No. 169/2023-24 specifies a maximum UPI Lite balance limit of ₹2000, whereas NPCI/UPI/OC No. 205/2024-25 reiterates this same limit while introducing Auto Top-up features.",
+                "sources": [
+                  "S1",
+                  "S2"
+                ],
+                "draft_index": 3,
+                "support_status": "automated_supported",
+                "repair_applied": true
+              },
+              {
+                "text": "A subsequent addendum, NPCI/UPI/OC No. 169A/2024-25, issued in February 2025, references the earlier circular and notes that the total limit at any point in time was ₹2000 under the existing limits prior to further enhancements.",
+                "sources": [
+                  "S10"
+                ],
+                "draft_index": 4,
+                "support_status": "automated_supported"
+              }
+            ]
+          }
+        ],
+        "answer_style": "auto",
+        "formatting_source": "model_layout",
+        "flagged_claims": [],
+        "claim_checks": [
+          {
+            "claim_index": 0,
+            "status": "supported",
+            "reasons": [
+              "The local model accepted the selected evidence as support."
+            ],
+            "quotes": [
+              {
+                "citation": "S1",
+                "quote": "NPCI/UPI/OC No. 169/2023-24 31st August 2023 To All Member-Unified Payments Interface (UPI) Dear Madam/Sir, **Subject: Enhancement in UPI LITE transaction limit to ₹500** UPI LITE has been designed to play a vital role in reducing infrastructure load on the Core Banking System of the banks. This feature has been making the small value transactions faster and highly reliable for transaction value below ₹200. As per the latest circular issued by RBI on 24th August, 2023 vide Circular No: RBI/2023-24/57 CO.DPSS.POLC.No.S526/02-14-003/2023-24 with subject ‘Enhancing transaction limits for Small Value Digital Payments in Offline Mode’, the upper limit of an offline payment transaction is now increased from ₹200 to ₹500. In view of the above, the per transaction value limit for UPI LITE (Purpose code 44 - Online and 45 - Offline) has now been enhanced to ₹500. The details are as below: | UPI LITE Limit | Previous Limit | New Limit | |---|---|---| | Per Transaction | ₹200 | ₹500 | | Max balance in UPI lite account | ₹2000 | ₹2000 (No change) | The existing UPI pricing shall be applicable for transaction amount ₹201-₹500 for both P2P and P2M transactions. With reference to the above, Member Banks (Payee PSP), Third Party App providers (TPAPs), Merchants and other payment providers are requested to take note of the above enhancement"
+              }
+            ],
+            "checker": "local_model_plus_deterministic_guards"
+          },
+          {
+            "claim_index": 1,
+            "status": "supported",
+            "reasons": [
+              "The local model accepted the selected evidence as support."
+            ],
+            "quotes": [
+              {
+                "citation": "S1",
+                "quote": "NPCI/UPI/OC No. 169/2023-24 31st August 2023 To All Member-Unified Payments Interface (UPI) Dear Madam/Sir, **Subject: Enhancement in UPI LITE transaction limit to ₹500** UPI LITE has been designed to play a vital role in reducing infrastructure load on the Core Banking System of the banks. This feature has been making the small value transactions faster and highly reliable for transaction value below ₹200. As per the latest circular issued by RBI on 24th August, 2023 vide Circular No: RBI/2023-24/57 CO.DPSS.POLC.No.S526/02-14-003/2023-24 with subject ‘Enhancing transaction limits for Small Value Digital Payments in Offline Mode’, the upper limit of an offline payment transaction is now increased from ₹200 to ₹500. In view of the above, the per transaction value limit for UPI LITE (Purpose code 44 - Online and 45 - Offline) has now been enhanced to ₹500. The details are as below: | UPI LITE Limit | Previous Limit | New Limit | |---|---|---| | Per Transaction | ₹200 | ₹500 | | Max balance in UPI lite account | ₹2000 | ₹2000 (No change) | The existing UPI pricing shall be applicable for transaction amount ₹201-₹500 for both P2P and P2M transactions. With reference to the above, Member Banks (Payee PSP), Third Party App providers (TPAPs), Merchants and other payment providers are requested to take note of the above enhancement"
+              }
+            ],
+            "checker": "local_model_plus_deterministic_guards"
+          },
+          {
+            "claim_index": 2,
+            "status": "supported",
+            "reasons": [
+              "The local model accepted the selected evidence as support."
+            ],
+            "quotes": [
+              {
+                "citation": "S1",
+                "quote": "NPCI/UPI/OC No. 169/2023-24 31st August 2023 To All Member-Unified Payments Interface (UPI) Dear Madam/Sir, **Subject: Enhancement in UPI LITE transaction limit to ₹500** UPI LITE has been designed to play a vital role in reducing infrastructure load on the Core Banking System of the banks. This feature has been making the small value transactions faster and highly reliable for transaction value below ₹200. As per the latest circular issued by RBI on 24th August, 2023 vide Circular No: RBI/2023-24/57 CO.DPSS.POLC.No.S526/02-14-003/2023-24 with subject ‘Enhancing transaction limits for Small Value Digital Payments in Offline Mode’, the upper limit of an offline payment transaction is now increased from ₹200 to ₹500. In view of the above, the per transaction value limit for UPI LITE (Purpose code 44 - Online and 45 - Offline) has now been enhanced to ₹500. The details are as below: | UPI LITE Limit | Previous Limit | New Limit | |---|---|---| | Per Transaction | ₹200 | ₹500 | | Max balance in UPI lite account | ₹2000 | ₹2000 (No change) | The existing UPI pricing shall be applicable for transaction amount ₹201-₹500 for both P2P and P2M transactions. With reference to the above, Member Banks (Payee PSP), Third Party App providers (TPAPs), Merchants and other payment providers are requested to take note of the above enhancement"
+              },
+              {
+                "citation": "S2",
+                "quote": "RareRAT Rone Coen Lp NPCI/UPI/OC No. 205/2024-25 27\" August 2024 To, AIl UPI Members Dear Sir/Madam, Subject: Introduction of Auto Top-up on UPI LITE This is in reference to NPCI circular NPCI/UPI/OC No. 138/2021-22, dated 16\" March 2022 and NPCI/UPI/OC No. 169/2023-24, dated 31° August 2023, whereby guidelines to operationalize UPI LITE small value transactions have been introduced. UPI LITE enhances the user experience by allowing PIN less transactions under 2500 with a maximum UPI LITE balance limit of 2000 at any point of time. To further augment the UPI LITE user experience, Auto Top-up on UPI LITE is being introduced. With this new feature, the UPI LITE balance will automatically be reloaded by an amount chosen by the user, not exceeding UPI LITE balance limit, whenever the balance falls below a minimum limit set by them. This increases the convenience and adaptability of UPI LITE by automating the process of reloading funds. Additionally, users shall be provided with the option of revoking the Auto Top-up mandate at any point of time by the PSP/App. Since the balance resides with user’s bank and the UPI LITE can be deleted anytime with instant refund of UPI LITE balance to user's main bank account, the requirement of pre-debit notification (PDN), which is a usual mechanism for merchant mandate payments, has been dispensed"
+              }
+            ],
+            "checker": "local_model_plus_deterministic_guards",
+            "repair_applied": true
+          },
+          {
+            "claim_index": 3,
+            "status": "supported",
+            "reasons": [
+              "The local model accepted the selected evidence as support."
+            ],
+            "quotes": [
+              {
+                "citation": "S10",
+                "quote": "1. As per the latest notification issued by RBI on 4th December 2024 vide circular no. RBI/2021-22/146 CO.DPSS.POLC.No.S1264/02-14-003/2021-2022 with subject ‘Framework for Facilitating Small Value Digital Payments in Offline Mode’, for UPI LITE, the enhanced limits shall be ₹1,000 per transaction with ₹5,000 being the total limit. Replenishment of used limit shall be allowed only in online mode with AFA. Customer will further have the option to set Auto Top-up for limit replenishment as per NPCI circular, ‘Introduction of Auto Top-up on UPI LITE’, vide No. NPCI/UPI/OC No. 205/2024-25, dated 27th August 2024. The details of the LITE limits are as below: | Description | UPI LITE — Existing | UPI LITE — New | UPI LITE X (Offline) — No Change | |---|---|---|---| | Per Transaction Limit | ₹500 | ₹1000 | ₹500 | | Total Limit at any point in time | ₹2000 | ₹5000 | ₹2000 | The new limits shall apply to and govern all existing NPCI circulars pertaining to UPI LITE limit (Annexure A). All the members are required to make the necessary changes pertaining to limit increase immediately."
+              }
+            ],
+            "checker": "local_model_plus_deterministic_guards"
+          }
+        ],
+        "mode": "generate",
+        "retrieval_trace": {
+          "route": "clause",
+          "scope": "related",
+          "seed_chunk_ids": [
+            "2023-UPI-169:p1:v3c1",
+            "2024-OC-205:p1:v3c1",
+            "2025-OC-169A:p1:v3c1",
+            "npci-source-5a8de8043d311df7f2560420:p1:v3c3",
+            "2023-UPI-179:p1:v3c1",
+            "2024-OC-192:p1:v3c1",
+            "2025-OC-169A:p2:v3c2"
+          ],
+          "included_chunk_ids": [
+            "2023-UPI-169:p1:v3c1",
+            "2024-OC-205:p1:v3c1",
+            "2025-OC-169A:p1:v3c1",
+            "npci-source-5a8de8043d311df7f2560420:p1:v3c3",
+            "2023-UPI-179:p1:v3c1",
+            "2024-OC-192:p1:v3c1",
+            "2025-OC-169A:p2:v3c2",
+            "2023-UPI-169:p1:v3c2",
+            "2024-OC-205:p1:v3c2",
+            "2025-OC-169A:p1:v3c2",
+            "npci-source-5a8de8043d311df7f2560420:p2:v3c1",
+            "npci-source-5a8de8043d311df7f2560420:p1:v3c2",
+            "2023-UPI-179:p1:v3c2",
+            "2025-OC-221:p1:v3c1",
+            "2024-OC-192:p1:v3c2"
+          ],
+          "evidence_characters": 17600,
+          "character_budget": 18000,
+          "max_reference_hops": 1,
+          "notes": [
+            "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+            "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff."
+          ],
+          "document_coverage": {},
+          "requested_circulars": [
+            "169"
+          ],
+          "reranker": {
+            "enabled": true,
+            "model": "Xenova/ms-marco-MiniLM-L-6-v2@a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+            "candidate_count": 64,
+            "elapsed_ms": 1406
+          },
+          "candidate_stages": {
+            "before_rerank": [
+              "2023-UPI-169:p1:v3c1",
+              "2025-OC-169A:p1:v3c1",
+              "npci-source-5a8de8043d311df7f2560420:p1:v3c3",
+              "2025-OC-169A:p2:v3c2",
+              "2024-OC-205:p1:v3c1",
+              "npci-source-5a8de8043d311df7f2560420:p1:v3c2",
+              "2023-UPI-179:p1:v3c1",
+              "2025-OC-169A:p1:v3c2",
+              "2025-OC-169A:p2:v3c4",
+              "2025-OC-169A:p1:v3c3",
+              "2025-OC-221:p1:v3c1",
+              "2025-OC-169A:p2:v3c3",
+              "npci-source-5a8de8043d311df7f2560420:p3:v3c3",
+              "npci-source-5a8de8043d311df7f2560420:p2:v3c5",
+              "npci-source-5a8de8043d311df7f2560420:p2:v3c9",
+              "npci-source-5a8de8043d311df7f2560420:p2:v3c10",
+              "npci-source-5a8de8043d311df7f2560420:p3:v3c16",
+              "2023-UPI-179:p1:v3c7",
+              "npci-source-5a8de8043d311df7f2560420:p4:v3c3",
+              "2024-OC-205:p1:v3c2",
+              "2025-OC-185B:p1:v3c3",
+              "npci-source-5a8de8043d311df7f2560420:p2:v3c8",
+              "2023-UPI-179:p1:v3c6",
+              "2024-OC-205:p1:v3c5",
+              "2025-OC-225:p1:v3c4",
+              "npci-source-58a8f32e9b157202ffc6b799:p1:v3c7",
+              "2025-OC-138B:p1:v3c2",
+              "npci-source-5a8de8043d311df7f2560420:p3:v3c5",
+              "2025-OC-169A:p2:v3c5",
+              "2023-UPI-179:p1:v3c5",
+              "npci-source-ab253daeb52c9b40395ffcfa:p4:v3c12",
+              "npci-source-5139d8cfd9747df9e8e643b7:p3:v3c2",
+              "npci-source-5a8de8043d311df7f2560420:p2:v3c7",
+              "2025-OC-169A:p2:v3c1",
+              "2025-OC-138B:p1:v3c1",
+              "npci-source-777daaa59208a4e0b61fe58e:p10:v3c2",
+              "npci-source-73ba99fec7a4903047b423ad:p1:v3c1",
+              "npci-source-58a8f32e9b157202ffc6b799:p1:v3c6",
+              "2025-OC-227:p1:v3c2",
+              "npci-source-9c7b5f01193a8e2a82195b29:p1:v3c1",
+              "2024-OC-192:p1:v3c1",
+              "npci-source-a206db5a401440e064211594:p2:v3c3",
+              "2023-UPI-181:p1:v3c2",
+              "npci-source-a3b210a499d674a90bd049d5:p3:v3c7",
+              "npci-source-a3b210a499d674a90bd049d5:p4:v3c1",
+              "npci-source-4e6fac099b791778ded35153:p1:v3c1",
+              "npci-source-f5642f53d8928fb01921b3d5:p1:v3c1",
+              "npci-source-6295474bc50f1e3a8b2e532d:p8:v3c3",
+              "2024-OC-181B:p1:v3c1",
+              "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c3",
+              "npci-source-b1b6097e6791700269cddedb:p1:v3c1",
+              "2024-OC-192:p1:v3c2",
+              "npci-source-5139d8cfd9747df9e8e643b7:p3:v3c3",
+              "2023-UPI-171:p2:v3c6",
+              "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c13",
+              "2023-UPI-169:p1:v3c2",
+              "npci-source-21e9e7b23efd0fa5bba42dba:p2:v3c1",
+              "2025-OC-76C:p1:v3c1",
+              "npci-source-a3b210a499d674a90bd049d5:p5:v3c2",
+              "2023-UPI-185:p1:v3c1",
+              "npci-source-362ef2dfa6a6f0d10320cf0f:p27:v3c2",
+              "2024-OC-185A:p2:v3c2",
+              "npci-source-ab253daeb52c9b40395ffcfa:p4:v3c11",
+              "npci-source-a3b210a499d674a90bd049d5:p7:v3c2"
+            ],
+            "after_rerank": [
+              "2024-OC-205:p1:v3c1",
+              "2023-UPI-169:p1:v3c1",
+              "2025-OC-169A:p1:v3c1",
+              "2025-OC-169A:p2:v3c2",
+              "2023-UPI-179:p1:v3c1",
+              "2024-OC-192:p1:v3c1",
+              "npci-source-5a8de8043d311df7f2560420:p1:v3c2",
+              "2025-OC-185B:p1:v3c3",
+              "2025-OC-169A:p2:v3c3",
+              "2025-OC-169A:p2:v3c4",
+              "2023-UPI-181:p1:v3c2",
+              "2024-OC-181B:p1:v3c1",
+              "2025-OC-169A:p1:v3c2",
+              "2025-OC-169A:p2:v3c5",
+              "2025-OC-76C:p1:v3c1",
+              "2025-OC-169A:p2:v3c1",
+              "2025-OC-138B:p1:v3c1",
+              "2024-OC-185A:p2:v3c2",
+              "npci-source-5a8de8043d311df7f2560420:p1:v3c3",
+              "2023-UPI-185:p1:v3c1",
+              "2025-OC-221:p1:v3c1",
+              "npci-source-73ba99fec7a4903047b423ad:p1:v3c1",
+              "npci-source-4e6fac099b791778ded35153:p1:v3c1",
+              "2023-UPI-179:p1:v3c7",
+              "2023-UPI-171:p2:v3c6",
+              "npci-source-5a8de8043d311df7f2560420:p2:v3c10",
+              "npci-source-b1b6097e6791700269cddedb:p1:v3c1",
+              "npci-source-5a8de8043d311df7f2560420:p2:v3c5",
+              "npci-source-85a7ce8aeac85ca693b07cef:p3:v3c3",
+              "2025-OC-169A:p1:v3c3",
+              "npci-source-5a8de8043d311df7f2560420:p2:v3c9",
+              "npci-source-9c7b5f01193a8e2a82195b29:p1:v3c1",
+              "npci-source-5a8de8043d311df7f2560420:p2:v3c7",
+              "npci-source-5a8de8043d311df7f2560420:p3:v3c5",
+              "npci-source-5a8de8043d311df7f2560420:p3:v3c3",
+              "npci-source-5a8de8043d311df7f2560420:p3:v3c16",
+              "2023-UPI-179:p1:v3c6",
+              "2024-OC-205:p1:v3c5",
+              "2025-OC-225:p1:v3c4",
+              "npci-source-5a8de8043d311df7f2560420:p4:v3c3",
+              "2023-UPI-179:p1:v3c5",
+              "npci-source-66fa61ebbe8982d61200cdb3:p3:v3c13",
+              "2024-OC-192:p1:v3c2",
+              "npci-source-5a8de8043d311df7f2560420:p2:v3c8",
+              "2023-UPI-169:p1:v3c2",
+              "2024-OC-205:p1:v3c2",
+              "2025-OC-138B:p1:v3c2",
+              "npci-source-21e9e7b23efd0fa5bba42dba:p2:v3c1",
+              "npci-source-ab253daeb52c9b40395ffcfa:p4:v3c12",
+              "npci-source-5139d8cfd9747df9e8e643b7:p3:v3c3",
+              "npci-source-a3b210a499d674a90bd049d5:p3:v3c7",
+              "npci-source-a3b210a499d674a90bd049d5:p4:v3c1",
+              "npci-source-ab253daeb52c9b40395ffcfa:p4:v3c11",
+              "npci-source-a3b210a499d674a90bd049d5:p5:v3c2",
+              "npci-source-58a8f32e9b157202ffc6b799:p1:v3c7",
+              "npci-source-777daaa59208a4e0b61fe58e:p10:v3c2",
+              "npci-source-5139d8cfd9747df9e8e643b7:p3:v3c2",
+              "npci-source-58a8f32e9b157202ffc6b799:p1:v3c6",
+              "npci-source-f5642f53d8928fb01921b3d5:p1:v3c1",
+              "npci-source-a3b210a499d674a90bd049d5:p7:v3c2",
+              "npci-source-362ef2dfa6a6f0d10320cf0f:p27:v3c2",
+              "2025-OC-227:p1:v3c2",
+              "npci-source-a206db5a401440e064211594:p2:v3c3",
+              "npci-source-6295474bc50f1e3a8b2e532d:p8:v3c3"
+            ],
+            "protected_seed_ids": [
+              "2023-UPI-169:p1:v3c1",
+              "2024-OC-205:p1:v3c1",
+              "2025-OC-169A:p1:v3c1",
+              "npci-source-5a8de8043d311df7f2560420:p1:v3c3"
+            ],
+            "topic_query": "Does NPCI/UPI/ /2023-24 specify the maximum balance limit for a UPI Lite account?\nVerify against the current source evidence; do not assume any premise from the earlier AI answer is correct.",
+            "table_focus_ids": [],
+            "phase_focus_ids": [],
+            "overview_change_ids": [],
+            "phase_companion_ids": []
+          },
+          "retrieval_seed_policy": "balanced",
+          "research_policy": "publisher_neutral_v2",
+          "followup_query": null,
+          "query_plan": {
+            "query": "Does NPCI/UPI/OC No. 169/2023-24 specify the maximum balance limit for a UPI Lite account?\nVerify against the current source evidence; do not assume any premise from the earlier AI answer is correct.",
+            "entity": "",
+            "entity_basis": "unspecified",
+            "requested_aspects": [
+              "limits"
+            ],
+            "product_filter": null,
+            "issue_date_cutoff": null,
+            "selected_document_ids": [],
+            "focus_terms": [
+              "169",
+              "2023-24",
+              "account",
+              "against",
+              "ai",
+              "answer",
+              "any",
+              "assume",
+              "balance",
+              "correct",
+              "current",
+              "earlier",
+              "evidence",
+              "from",
+              "limit",
+              "lite",
+              "maximum",
+              "no",
+              "not",
+              "npci",
+              "oc",
+              "premise",
+              "source",
+              "specify",
+              "upi",
+              "verify"
+            ],
+            "note": "Entity is research context, not an automatic legal-applicability decision. Unknown metadata stays eligible."
+          },
+          "evidence_map": [
+            {
+              "citation": "S1",
+              "document_id": "2023-UPI-169",
+              "title": "Enhancement in UPI LITE transaction limit to ₹500",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "requirements",
+                "applicability",
+                "limits",
+                "changes"
+              ],
+              "applicability": {},
+              "issue_date": "2023-08-31",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "source_image_checked_transcription",
+              "retrieval_reason": "direct_match"
+            },
+            {
+              "citation": "S2",
+              "document_id": "2024-OC-205",
+              "title": "Introduction of Auto Top-up on UPI LITE",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "requirements",
+                "limits",
+                "changes"
+              ],
+              "applicability": {},
+              "issue_date": "2024-08-27",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "machine_extraction_not_verified_word_for_word",
+              "retrieval_reason": "direct_match"
+            },
+            {
+              "citation": "S3",
+              "document_id": "2025-OC-169A",
+              "title": "Addendum to Enhancement in UPI LITE Limits",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "limits",
+                "changes"
+              ],
+              "applicability": {},
+              "issue_date": "2025-02-27",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "source_image_checked_transcription",
+              "retrieval_reason": "direct_match"
+            },
+            {
+              "citation": "S4",
+              "document_id": "npci-source-5a8de8043d311df7f2560420",
+              "title": "UPI OC 138 - Introduction of “On-Device wallet” – UPI Lite for Small Value Transactions",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "requirements",
+                "limits"
+              ],
+              "applicability": {},
+              "issue_date": null,
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "imported_text_not_verified",
+              "retrieval_reason": "direct_match"
+            },
+            {
+              "citation": "S5",
+              "document_id": "2023-UPI-179",
+              "title": "Customer awareness and engagement for UPI LITE Enablement and Top up",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "requirements",
+                "limits",
+                "changes"
+              ],
+              "applicability": {},
+              "issue_date": "2023-11-02",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "machine_extraction_not_verified_word_for_word",
+              "retrieval_reason": "direct_match"
+            },
+            {
+              "citation": "S6",
+              "document_id": "2024-OC-192",
+              "title": "Implementation of maximum UPI inward credit limits for P2PM merchants",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "requirements",
+                "applicability",
+                "limits",
+                "changes"
+              ],
+              "applicability": {},
+              "issue_date": "2024-03-28",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "machine_extraction_not_verified_word_for_word",
+              "retrieval_reason": "direct_match"
+            },
+            {
+              "citation": "S7",
+              "document_id": "2025-OC-169A",
+              "title": "Addendum to Enhancement in UPI LITE Limits",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 2,
+              "section": "Annexure A",
+              "aspects": [
+                "limits"
+              ],
+              "applicability": {},
+              "issue_date": "2025-02-27",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "machine_extraction_not_verified_word_for_word",
+              "retrieval_reason": "direct_match"
+            },
+            {
+              "citation": "S8",
+              "document_id": "2023-UPI-169",
+              "title": "Enhancement in UPI LITE transaction limit to ₹500",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "changes"
+              ],
+              "applicability": {},
+              "issue_date": "2023-08-31",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "source_image_checked_transcription",
+              "retrieval_reason": "qualification_context"
+            },
+            {
+              "citation": "S9",
+              "document_id": "2024-OC-205",
+              "title": "Introduction of Auto Top-up on UPI LITE",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "requirements"
+              ],
+              "applicability": {},
+              "issue_date": "2024-08-27",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "machine_extraction_not_verified_word_for_word",
+              "retrieval_reason": "qualification_context"
+            },
+            {
+              "citation": "S10",
+              "document_id": "2025-OC-169A",
+              "title": "Addendum to Enhancement in UPI LITE Limits",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "requirements",
+                "applicability",
+                "limits"
+              ],
+              "applicability": {},
+              "issue_date": "2025-02-27",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "source_image_checked_transcription",
+              "retrieval_reason": "qualification_context"
+            },
+            {
+              "citation": "S11",
+              "document_id": "npci-source-5a8de8043d311df7f2560420",
+              "title": "UPI OC 138 - Introduction of “On-Device wallet” – UPI Lite for Small Value Transactions",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 2,
+              "section": "Document opening",
+              "aspects": [],
+              "applicability": {},
+              "issue_date": null,
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "imported_text_not_verified",
+              "retrieval_reason": "qualification_context"
+            },
+            {
+              "citation": "S12",
+              "document_id": "npci-source-5a8de8043d311df7f2560420",
+              "title": "UPI OC 138 - Introduction of “On-Device wallet” – UPI Lite for Small Value Transactions",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "requirements",
+                "limits"
+              ],
+              "applicability": {},
+              "issue_date": null,
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "imported_text_not_verified",
+              "retrieval_reason": "qualification_context"
+            },
+            {
+              "citation": "S13",
+              "document_id": "2023-UPI-179",
+              "title": "Customer awareness and engagement for UPI LITE Enablement and Top up",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "requirements"
+              ],
+              "applicability": {},
+              "issue_date": "2023-11-02",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "machine_extraction_not_verified_word_for_word",
+              "retrieval_reason": "qualification_context"
+            },
+            {
+              "citation": "S14",
+              "document_id": "2025-OC-221",
+              "title": "Implementation of L5C compliance penalty in URCS for lite L5 transactions",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [],
+              "applicability": {},
+              "issue_date": "2025-09-12",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "machine_extraction_not_verified_word_for_word",
+              "retrieval_reason": "same_feature"
+            },
+            {
+              "citation": "S15",
+              "document_id": "2024-OC-192",
+              "title": "Implementation of maximum UPI inward credit limits for P2PM merchants",
+              "source_group": "www.npci.org.in",
+              "document_type": "Unrecorded",
+              "page": 1,
+              "section": "Document opening",
+              "aspects": [
+                "requirements",
+                "limits"
+              ],
+              "applicability": {},
+              "issue_date": "2024-03-28",
+              "updated_on": null,
+              "effective_date": null,
+              "extraction_review": "machine_extraction_not_verified_word_for_word",
+              "retrieval_reason": "adjacent_context"
+            }
+          ],
+          "aspect_coverage": [
+            {
+              "aspect": "limits",
+              "label": "Limits and thresholds",
+              "citations": [
+                "S1",
+                "S2",
+                "S3",
+                "S4",
+                "S5",
+                "S6",
+                "S7",
+                "S10",
+                "S12",
+                "S15"
+              ],
+              "status": "passages_found"
+            }
+          ],
+          "coverage_basis": "Heuristic passage labels; finding a passage does not prove completeness or legal applicability.",
+          "graph_context": {
+            "status": "not_applicable",
+            "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+            "topics": [],
+            "max_hops": 2,
+            "max_graph_chunks": 12,
+            "relationships": [],
+            "expected_anchor_ids": [],
+            "source_gaps": [],
+            "cautions": [],
+            "review_status": "proposed_ai_assisted",
+            "limitation": "Proposed links guide source retrieval only. No automatic supersession or current-applicability decision."
+          }
+        },
+        "sources": [
+          {
+            "id": "2023-UPI-169:p1:v3c1",
+            "document_id": "2023-UPI-169",
+            "page": 1,
+            "text": "NPCI/UPI/OC No. 169/2023-24 31st August 2023 To All Member-Unified Payments Interface (UPI) Dear Madam/Sir, **Subject: Enhancement in UPI LITE transaction limit to ₹500** UPI LITE has been designed to play a vital role in reducing infrastructure load on the Core Banking System of the banks. This feature has been making the small value transactions faster and highly reliable for transaction value below ₹200. As per the latest circular issued by RBI on 24th August, 2023 vide Circular No: RBI/2023-24/57 CO.DPSS.POLC.No.S526/02-14-003/2023-24 with subject ‘Enhancing transaction limits for Small Value Digital Payments in Offline Mode’, the upper limit of an offline payment transaction is now increased from ₹200 to ₹500. In view of the above, the per transaction value limit for UPI LITE (Purpose code 44 - Online and 45 - Offline) has now been enhanced to ₹500. The details are as below: | UPI LITE Limit | Previous Limit | New Limit | |---|---|---| | Per Transaction | ₹200 | ₹500 | | Max balance in UPI lite account | ₹2000 | ₹2000 (No change) | The existing UPI pricing shall be applicable for transaction amount ₹201-₹500 for both P2P and P2M transactions. With reference to the above, Member Banks (Payee PSP), Third Party App providers (TPAPs), Merchants and other payment providers are requested to take note of the above enhancement",
+            "title": "Enhancement in UPI LITE transaction limit to ₹500",
+            "circular_number": "169",
+            "series": "UPI",
+            "issue_date": "2023-08-31",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_169_Enhancement_in_UPI_LITE_transaction_limit_to_Rs_500_0188d612d9.pdf",
+            "method": "ocr",
+            "review_status": "source_image_checked_transcription",
+            "needs_priority_review": false,
+            "ocr_confidence": 89,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 169",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 1,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 0,
+            "end_word": 220,
+            "section_id": "2023-UPI-169:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "",
+            "next_chunk_id": "2023-UPI-169:p1:v3c2",
+            "feature_ids": [
+              "upi_lite"
+            ],
+            "family": "169",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [
+              "payee_psp"
+            ],
+            "role_basis": "text_regex_unreviewed",
+            "score": 0.03279,
+            "citation": "S1",
+            "rerank_score": 5.99328,
+            "retrieval_reason": "direct_match",
+            "via_document_id": "",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "requirements",
+              "applicability",
+              "limits",
+              "changes"
+            ]
+          },
+          {
+            "id": "2024-OC-205:p1:v3c1",
+            "document_id": "2024-OC-205",
+            "page": 1,
+            "text": "RareRAT Rone Coen Lp NPCI/UPI/OC No. 205/2024-25 27\" August 2024 To, AIl UPI Members Dear Sir/Madam, Subject: Introduction of Auto Top-up on UPI LITE This is in reference to NPCI circular NPCI/UPI/OC No. 138/2021-22, dated 16\" March 2022 and NPCI/UPI/OC No. 169/2023-24, dated 31° August 2023, whereby guidelines to operationalize UPI LITE small value transactions have been introduced. UPI LITE enhances the user experience by allowing PIN less transactions under 2500 with a maximum UPI LITE balance limit of 2000 at any point of time. To further augment the UPI LITE user experience, Auto Top-up on UPI LITE is being introduced. With this new feature, the UPI LITE balance will automatically be reloaded by an amount chosen by the user, not exceeding UPI LITE balance limit, whenever the balance falls below a minimum limit set by them. This increases the convenience and adaptability of UPI LITE by automating the process of reloading funds. Additionally, users shall be provided with the option of revoking the Auto Top-up mandate at any point of time by the PSP/App. Since the balance resides with user’s bank and the UPI LITE can be deleted anytime with instant refund of UPI LITE balance to user's main bank account, the requirement of pre-debit notification (PDN), which is a usual mechanism for merchant mandate payments, has been dispensed",
+            "title": "Introduction of Auto Top-up on UPI LITE",
+            "circular_number": "205",
+            "series": "UPI",
+            "issue_date": "2024-08-27",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_205_FY_24_25_Introduction_of_Auto_Top_up_on_UPI_LITE_487fb97b95.pdf",
+            "method": "ocr",
+            "review_status": "machine_extraction_not_verified_word_for_word",
+            "needs_priority_review": false,
+            "ocr_confidence": 92,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 205",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 2,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 0,
+            "end_word": 220,
+            "section_id": "2024-OC-205:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "",
+            "next_chunk_id": "2024-OC-205:p1:v3c2",
+            "feature_ids": [
+              "autopay",
+              "upi_lite"
+            ],
+            "family": "205",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [],
+            "role_basis": "text_regex_unreviewed",
+            "score": 0.03028,
+            "citation": "S2",
+            "rerank_score": 6.19353,
+            "retrieval_reason": "direct_match",
+            "via_document_id": "",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "requirements",
+              "limits",
+              "changes"
+            ]
+          },
+          {
+            "id": "2025-OC-169A:p1:v3c1",
+            "document_id": "2025-OC-169A",
+            "page": 1,
+            "text": "NPCI/UPI/OC No. 169 A/2024-25 — 27th February 2025 To, All UPI Members Dear Sir/Madam, **Subject: Addendum to Enhancement in UPI LITE Limits** With reference to the NPCI/UPI/OC No. 138/2021-22, dated 16th March 2022 and NPCI/UPI/OC No. 169/2023-24, dated 31st August 2023, UPI LITE was introduced and transaction limit was increased from ₹200 from ₹500 respectively. > Transcription note: the source itself uses “from ₹200 from ₹500”; that wording is retained.",
+            "title": "Addendum to Enhancement in UPI LITE Limits",
+            "circular_number": "169A",
+            "series": "UPI",
+            "issue_date": "2025-02-27",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_169_A_FY_202425_Addendum_to_Enhancement_in_UPI_LITE_Limits_270c24bcbc.pdf",
+            "method": "ocr",
+            "review_status": "source_image_checked_transcription",
+            "needs_priority_review": false,
+            "ocr_confidence": 89,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 169A",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 2,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 0,
+            "end_word": 70,
+            "section_id": "2025-OC-169A:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "",
+            "next_chunk_id": "2025-OC-169A:p1:v3c2",
+            "feature_ids": [
+              "upi_lite"
+            ],
+            "family": "169",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [],
+            "role_basis": "text_regex_unreviewed",
+            "score": 0.032,
+            "citation": "S3",
+            "rerank_score": 5.43185,
+            "retrieval_reason": "direct_match",
+            "via_document_id": "",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "limits",
+              "changes"
+            ]
+          },
+          {
+            "id": "npci-source-5a8de8043d311df7f2560420:p1:v3c3",
+            "document_id": "npci-source-5a8de8043d311df7f2560420",
+            "page": 1,
+            "text": "UPI Lite (including refunds, etc.) will be processed online in the User’s bank account maintained in the bank’s core banking system. The upper limit of an UPI Lite payment transaction shall be ₹200/-.The total limit of UPI Lite balance for an “On-device wallet” shall be ₹2,000/- at any point of time. Replenishment of funds in UPI Lite shall only be allowed in online mode with additional factor authentication (AFA) or using UPI AutoPay which has been registered by the User in online mode with AFA.",
+            "title": "UPI OC 138 - Introduction of “On-Device wallet” – UPI Lite for Small Value Transactions",
+            "circular_number": "138",
+            "series": "UPI",
+            "issue_date": null,
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_138_Introduction_of_On_Device_wallet_UPI_Lite_for_Small_Value_Transactions_a0930bbc3d.pdf",
+            "method": "imported_markdown",
+            "review_status": "imported_text_not_verified",
+            "needs_priority_review": false,
+            "ocr_confidence": null,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "Reference 138",
+            "fiscal_year": "2022-23",
+            "source_coverage": {
+              "total_pages": 4,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "imported_markdown"
+            },
+            "metadata_quality": "inventory_unverified",
+            "start_word": 370,
+            "end_word": 455,
+            "section_id": "npci-source-5a8de8043d311df7f2560420:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "npci-source-5a8de8043d311df7f2560420:p1:v3c2",
+            "next_chunk_id": "npci-source-5a8de8043d311df7f2560420:p2:v3c1",
+            "feature_ids": [
+              "autopay",
+              "upi_lite"
+            ],
+            "family": "",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [],
+            "role_basis": "text_regex_unreviewed",
+            "score": 0.03055,
+            "citation": "S4",
+            "retrieval_reason": "direct_match",
+            "via_document_id": "",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "requirements",
+              "limits"
+            ]
+          },
+          {
+            "id": "2023-UPI-179:p1:v3c1",
+            "document_id": "2023-UPI-179",
+            "page": 1,
+            "text": "ardryr weer yrart Freep NATIONAL PAYMENTS CORPORATION OF INDIA NPCI/UPUOC No.179/2023-24 2\"4 November 2023 To, All Members, Unified Paymenis Interface (UPI) Dear Madan/Sir, Subject: Customer awareness and engagement for UPI LITE Enablement and Top-up This is in reference to NPCI circular NPC] /UPI/OC No.138/2021-22, dated 16 March 2022 with subject ‘Introduction of “On-Device wallet’ — UPI LITE for Small Value Transactions’ and NPCI/UPI/OC No.169/2023-24, dated 31% August 2023 with subject ‘Enhancement in UPI LITE transaction limit to 500’, whereby guidelines to operationalize UP! LITE small value transactions have been introduced. The objective of introducing UPI LITE was to reduce the need for infrastructure scale up at bank end to cater the growing volumes of UPI small value transactions. UP] LITE is fast and seamless, as UPI PIN is not required to complete the transaction. In addition, UPI] LITE reduces the demand of availability of the issuer infrastructure for completing the transaction and hence provides better success rates. To grow UPI LITE and further enhance the customer experience, UPI Apps shall carry out the below actions:",
+            "title": "Customer awareness and engagement for UPI LITE Enablement and Top up",
+            "circular_number": "179",
+            "series": "UPI",
+            "issue_date": "2023-11-02",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_179_FY_23_24_Customer_awareness_and_engagement_for_UPI_LITE_Enablement_and_Top_up_ab742a2d5d.pdf",
+            "method": "ocr",
+            "review_status": "machine_extraction_not_verified_word_for_word",
+            "needs_priority_review": false,
+            "ocr_confidence": 91,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 179",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 2,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 0,
+            "end_word": 175,
+            "section_id": "2023-UPI-179:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "",
+            "next_chunk_id": "2023-UPI-179:p1:v3c2",
+            "feature_ids": [
+              "upi_lite"
+            ],
+            "family": "179",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [
+              "upi_app"
+            ],
+            "role_basis": "text_regex_unreviewed",
+            "score": 0.02858,
+            "citation": "S5",
+            "rerank_score": 4.32325,
+            "retrieval_reason": "direct_match",
+            "via_document_id": "",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "requirements",
+              "limits",
+              "changes"
+            ]
+          },
+          {
+            "id": "2024-OC-192:p1:v3c1",
+            "document_id": "2024-OC-192",
+            "page": 1,
+            "text": "orca wsira wprary Pre NATIONAL PAYMENTS CORPORATION OF INDIA NPCIVUPI/OC no. 192/2023-24 28% March 2024 To, All Members, Unified Payments Interface Dear Sir / Madam, Subject: Implementation of maximum UPI inward credit limits for P2PM merchants UPI has emerged as a preferred payment method for merchant payment services thereby creating a need to provide a sustainable ecosystem for merchant payments and its widespread adoption. Vide circular NPCV/UPI/OC-70/2019-20 dated 17\" June 2019, a new category “P2PM” catering to small merchants and unorganised retail sector was introduced to bring small merchants with low ticket size into the digital framework along with the onboarding guidelines required to be followed by Acquirers. Further, vide circular NPCI/UPIOC-72/2019-20 dated 30 August 2019, NPCI shared revised guidelines for P2PM category on changes in monthly inward credit limits and stated that P2PM category is applicable only for merchants receiving instant credit for UPI payments into their own account. In addition to the guidelines referred above and considering the constantly expanding merchant ecosystem;",
+            "title": "Implementation of maximum UPI inward credit limits for P2PM merchants",
+            "circular_number": "192",
+            "series": "UPI",
+            "issue_date": "2024-03-28",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_192_FY_23_24_Implementation_of_maximum_UPI_inward_credit_limits_for_P2_PM_merchants_1e92cbcf88.pdf",
+            "method": "ocr",
+            "review_status": "machine_extraction_not_verified_word_for_word",
+            "needs_priority_review": false,
+            "ocr_confidence": 91,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 192",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 1,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 0,
+            "end_word": 164,
+            "section_id": "2024-OC-192:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "",
+            "next_chunk_id": "2024-OC-192:p1:v3c2",
+            "feature_ids": [],
+            "family": "192",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [],
+            "role_basis": "text_regex_unreviewed",
+            "score": 0.01282,
+            "citation": "S6",
+            "rerank_score": 4.11283,
+            "retrieval_reason": "direct_match",
+            "via_document_id": "",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "requirements",
+              "applicability",
+              "limits",
+              "changes"
+            ]
+          },
+          {
+            "id": "2025-OC-169A:p2:v3c2",
+            "document_id": "2025-OC-169A",
+            "page": 2,
+            "text": "2. NPCI circular, ‘Enhancement in UPI LITE transaction limit to %500’ vide No. NPCI/UPI/OC No.169/2023-24, dated 31* August 2023",
+            "title": "Addendum to Enhancement in UPI LITE Limits",
+            "circular_number": "169A",
+            "series": "UPI",
+            "issue_date": "2025-02-27",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_169_A_FY_202425_Addendum_to_Enhancement_in_UPI_LITE_Limits_270c24bcbc.pdf",
+            "method": "ocr",
+            "review_status": "machine_extraction_not_verified_word_for_word",
+            "needs_priority_review": false,
+            "ocr_confidence": 89,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 169A",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 2,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 25,
+            "end_word": 44,
+            "section_id": "2025-OC-169A:s1",
+            "section_heading": "Annexure A",
+            "clause_label": "2.",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "2025-OC-169A:p2:v3c1",
+            "next_chunk_id": "2025-OC-169A:p2:v3c3",
+            "feature_ids": [
+              "upi_lite"
+            ],
+            "family": "169",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [],
+            "role_basis": "text_regex_unreviewed",
+            "score": 0.03054,
+            "citation": "S7",
+            "rerank_score": 4.92644,
+            "retrieval_reason": "direct_match",
+            "via_document_id": "",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "limits"
+            ]
+          },
+          {
+            "id": "2023-UPI-169:p1:v3c2",
+            "document_id": "2023-UPI-169",
+            "page": 1,
+            "text": "₹201-₹500 for both P2P and P2M transactions. With reference to the above, Member Banks (Payee PSP), Third Party App providers (TPAPs), Merchants and other payment providers are requested to take note of the above enhancement and undertake requisite changes on the App & application systems. Members are requested to make the necessary changes with immediate effect. Yours sincerely, SD/- Kunal Kalawatia Chief of Products",
+            "title": "Enhancement in UPI LITE transaction limit to ₹500",
+            "circular_number": "169",
+            "series": "UPI",
+            "issue_date": "2023-08-31",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_169_Enhancement_in_UPI_LITE_transaction_limit_to_Rs_500_0188d612d9.pdf",
+            "method": "ocr",
+            "review_status": "source_image_checked_transcription",
+            "needs_priority_review": false,
+            "ocr_confidence": 89,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 169",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 1,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 185,
+            "end_word": 249,
+            "section_id": "2023-UPI-169:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "2023-UPI-169:p1:v3c1",
+            "next_chunk_id": "",
+            "feature_ids": [
+              "upi_lite"
+            ],
+            "family": "169",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [
+              "payee_psp"
+            ],
+            "role_basis": "text_regex_unreviewed",
+            "citation": "S8",
+            "retrieval_reason": "qualification_context",
+            "via_document_id": "2023-UPI-169",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "changes"
+            ]
+          },
+          {
+            "id": "2024-OC-205:p1:v3c2",
+            "document_id": "2024-OC-205",
+            "page": 1,
+            "text": "LITE can be deleted anytime with instant refund of UPI LITE balance to user's main bank account, the requirement of pre-debit notification (PDN), which is a usual mechanism for merchant mandate payments, has been dispensed wiih. Members (Banks & PSP/App) are required to ensure below guidelines are followed",
+            "title": "Introduction of Auto Top-up on UPI LITE",
+            "circular_number": "205",
+            "series": "UPI",
+            "issue_date": "2024-08-27",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_205_FY_24_25_Introduction_of_Auto_Top_up_on_UPI_LITE_487fb97b95.pdf",
+            "method": "ocr",
+            "review_status": "machine_extraction_not_verified_word_for_word",
+            "needs_priority_review": false,
+            "ocr_confidence": 92,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 205",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 2,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 185,
+            "end_word": 233,
+            "section_id": "2024-OC-205:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "2024-OC-205:p1:v3c1",
+            "next_chunk_id": "2024-OC-205:p1:v3c3",
+            "feature_ids": [
+              "autopay",
+              "upi_lite"
+            ],
+            "family": "205",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [],
+            "role_basis": "text_regex_unreviewed",
+            "citation": "S9",
+            "retrieval_reason": "qualification_context",
+            "via_document_id": "2024-OC-205",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "requirements"
+            ]
+          },
+          {
+            "id": "2025-OC-169A:p1:v3c2",
+            "document_id": "2025-OC-169A",
+            "page": 1,
+            "text": "1. As per the latest notification issued by RBI on 4th December 2024 vide circular no. RBI/2021-22/146 CO.DPSS.POLC.No.S1264/02-14-003/2021-2022 with subject ‘Framework for Facilitating Small Value Digital Payments in Offline Mode’, for UPI LITE, the enhanced limits shall be ₹1,000 per transaction with ₹5,000 being the total limit. Replenishment of used limit shall be allowed only in online mode with AFA. Customer will further have the option to set Auto Top-up for limit replenishment as per NPCI circular, ‘Introduction of Auto Top-up on UPI LITE’, vide No. NPCI/UPI/OC No. 205/2024-25, dated 27th August 2024. The details of the LITE limits are as below: | Description | UPI LITE — Existing | UPI LITE — New | UPI LITE X (Offline) — No Change | |---|---|---|---| | Per Transaction Limit | ₹500 | ₹1000 | ₹500 | | Total Limit at any point in time | ₹2000 | ₹5000 | ₹2000 | The new limits shall apply to and govern all existing NPCI circulars pertaining to UPI LITE limit (Annexure A). All the members are required to make the necessary changes pertaining to limit increase immediately.",
+            "title": "Addendum to Enhancement in UPI LITE Limits",
+            "circular_number": "169A",
+            "series": "UPI",
+            "issue_date": "2025-02-27",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_169_A_FY_202425_Addendum_to_Enhancement_in_UPI_LITE_Limits_270c24bcbc.pdf",
+            "method": "ocr",
+            "review_status": "source_image_checked_transcription",
+            "needs_priority_review": false,
+            "ocr_confidence": 89,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 169A",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 2,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 70,
+            "end_word": 254,
+            "section_id": "2025-OC-169A:s0",
+            "section_heading": "Document opening",
+            "clause_label": "1.",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "2025-OC-169A:p1:v3c1",
+            "next_chunk_id": "2025-OC-169A:p1:v3c3",
+            "feature_ids": [
+              "upi_lite"
+            ],
+            "family": "169",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [],
+            "role_basis": "text_regex_unreviewed",
+            "citation": "S10",
+            "retrieval_reason": "qualification_context",
+            "via_document_id": "2025-OC-169A",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "requirements",
+              "applicability",
+              "limits"
+            ]
+          },
+          {
+            "id": "npci-source-5a8de8043d311df7f2560420:p2:v3c1",
+            "document_id": "npci-source-5a8de8043d311df7f2560420",
+            "page": 2,
+            "text": "UPI Lite offers the following advantages to the UPI ecosystem:",
+            "title": "UPI OC 138 - Introduction of “On-Device wallet” – UPI Lite for Small Value Transactions",
+            "circular_number": "138",
+            "series": "UPI",
+            "issue_date": null,
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_138_Introduction_of_On_Device_wallet_UPI_Lite_for_Small_Value_Transactions_a0930bbc3d.pdf",
+            "method": "imported_markdown",
+            "review_status": "imported_text_not_verified",
+            "needs_priority_review": false,
+            "ocr_confidence": null,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "Reference 138",
+            "fiscal_year": "2022-23",
+            "source_coverage": {
+              "total_pages": 4,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "imported_markdown"
+            },
+            "metadata_quality": "inventory_unverified",
+            "start_word": 0,
+            "end_word": 10,
+            "section_id": "npci-source-5a8de8043d311df7f2560420:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "npci-source-5a8de8043d311df7f2560420:p1:v3c3",
+            "next_chunk_id": "npci-source-5a8de8043d311df7f2560420:p2:v3c2",
+            "feature_ids": [
+              "upi_lite"
+            ],
+            "family": "",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [],
+            "role_basis": "text_regex_unreviewed",
+            "citation": "S11",
+            "retrieval_reason": "qualification_context",
+            "via_document_id": "npci-source-5a8de8043d311df7f2560420",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": []
+          },
+          {
+            "id": "npci-source-5a8de8043d311df7f2560420:p1:v3c2",
+            "document_id": "npci-source-5a8de8043d311df7f2560420",
+            "page": 1,
+            "text": "volumes. As an efficient strategy to process large-scale small value digital payments and based on the guidelines issued by RBI for enabling mobile devices to support offline payments vide its circular no. CO.DPSS.POLC.No. S1264/ 02-14-003/2021-2022 titled “Framework for facilitating small value digital payments in offline mode” dated 3rd January 2022, NPCI has designed the “UPI Lite – On-Device wallet” (“UPI Lite”) functionality for UPI user (User). In phase 1, UPI Lite will process transactions in near offline mode i.e. debit offline and credit online, and at a later point, UPI Lite will process transactions in complete offline mode i.e. debit and credit both offline. A User of UPI App will have the option to enable UPI Lite i.e. “On-Device wallet” on her/his UPI App. Once enabled, the User can allocate funds from her/his bank account to UPI Lite. Such funds shall reside with the User’s bank in an escrow / pool / designated account and such balance shall reside on-device on the common library (CL) of the User’s UPI App. At present, only debit from UPI Lite balance shall be permitted and all credits to UPI Lite (including refunds, etc.) will be processed online in the User’s bank account maintained in the bank’s core banking system. The upper limit of an UPI Lite payment transaction shall be ₹200/-.The total limit",
+            "title": "UPI OC 138 - Introduction of “On-Device wallet” – UPI Lite for Small Value Transactions",
+            "circular_number": "138",
+            "series": "UPI",
+            "issue_date": null,
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_138_Introduction_of_On_Device_wallet_UPI_Lite_for_Small_Value_Transactions_a0930bbc3d.pdf",
+            "method": "imported_markdown",
+            "review_status": "imported_text_not_verified",
+            "needs_priority_review": false,
+            "ocr_confidence": null,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "Reference 138",
+            "fiscal_year": "2022-23",
+            "source_coverage": {
+              "total_pages": 4,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "imported_markdown"
+            },
+            "metadata_quality": "inventory_unverified",
+            "start_word": 185,
+            "end_word": 405,
+            "section_id": "npci-source-5a8de8043d311df7f2560420:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "npci-source-5a8de8043d311df7f2560420:p1:v3c1",
+            "next_chunk_id": "npci-source-5a8de8043d311df7f2560420:p1:v3c3",
+            "feature_ids": [
+              "upi_lite"
+            ],
+            "family": "",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [
+              "upi_app"
+            ],
+            "role_basis": "text_regex_unreviewed",
+            "citation": "S12",
+            "retrieval_reason": "qualification_context",
+            "via_document_id": "npci-source-5a8de8043d311df7f2560420",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "requirements",
+              "limits"
+            ]
+          },
+          {
+            "id": "2023-UPI-179:p1:v3c2",
+            "document_id": "2023-UPI-179",
+            "page": 1,
+            "text": "1) For customers who have not enabled UPI LITE — UPI apps must create customer awareness by highlighting the faster checkout experience. UPI Apps shail send a pop-up/ notification with call to action to enable UP] LITE, when customer performs UP! transaction with PIN below 500. The notification shall be sent after the UPI transaction and there shall not be any change in the customer experience for the UPI transaction.",
+            "title": "Customer awareness and engagement for UPI LITE Enablement and Top up",
+            "circular_number": "179",
+            "series": "UPI",
+            "issue_date": "2023-11-02",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_179_FY_23_24_Customer_awareness_and_engagement_for_UPI_LITE_Enablement_and_Top_up_ab742a2d5d.pdf",
+            "method": "ocr",
+            "review_status": "machine_extraction_not_verified_word_for_word",
+            "needs_priority_review": false,
+            "ocr_confidence": 91,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 179",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 2,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 175,
+            "end_word": 245,
+            "section_id": "2023-UPI-179:s0",
+            "section_heading": "Document opening",
+            "clause_label": "1)",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "2023-UPI-179:p1:v3c1",
+            "next_chunk_id": "2023-UPI-179:p1:v3c3",
+            "feature_ids": [
+              "upi_lite"
+            ],
+            "family": "179",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [
+              "upi_app"
+            ],
+            "role_basis": "text_regex_unreviewed",
+            "citation": "S13",
+            "retrieval_reason": "qualification_context",
+            "via_document_id": "2023-UPI-179",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "requirements"
+            ]
+          },
+          {
+            "id": "2025-OC-221:p1:v3c1",
+            "document_id": "2025-OC-221",
+            "page": 1,
+            "text": "Nec oredhr wsita srart Pare NATIONAL PAYMENTS CORPORATION OF INDIA NPCI/2025-26/UPI/221 Sep 12, 2025 To, All Members of Unified Payment Interface (UPI) Subject: Implementation of LSC compliance penalty in URCS for Lite L5 transactions UPI Lite X allows users to make UPI payments offline, without internet, by utilizing Near Field Communication (NFC) technology, building upon the existing UPI Lite feature. lf a UPI Lite X user uninstalls or reinstalls the app, or switch to the other device, the NPCI's MCB (Mini Core Banking System) places a temporary hold on the last available balance for 5 days. This precaution is to ensure that any pending offline transactions are processed. If no such transactions are received (online) within this timeframe, the hold is lifted, and the balance is updated in the system with a specific response code on the Sth day. When the payer bank receives an L5 transactions in the raw file with the balance amount remaining. Payer bank is expected to reconcile these transactions, debit the UPI Lite X GL account and credit the customer’s CASA account (Current and Savings Account). Basis the customer complaints and analysis it is observed the process is not uniformly and consistently followed by the banks resulting in complaints. Furthermore, only the Payer bank is aware of the L5 transaction status, which prevents other parties",
+            "title": "Implementation of L5C compliance penalty in URCS for lite L5 transactions",
+            "circular_number": "221",
+            "series": "UPI",
+            "issue_date": "2025-09-12",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_221_FY_2025_26_Implementation_of_L5_C_compliance_penalty_in_URCS_for_lite_L5_transactions_763c1b2a12.pdf",
+            "method": "ocr",
+            "review_status": "machine_extraction_not_verified_word_for_word",
+            "needs_priority_review": false,
+            "ocr_confidence": 91,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 221",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 4,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 0,
+            "end_word": 220,
+            "section_id": "2025-OC-221:s0",
+            "section_heading": "Document opening",
+            "clause_label": "",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "",
+            "next_chunk_id": "2025-OC-221:p1:v3c2",
+            "feature_ids": [
+              "upi_lite"
+            ],
+            "family": "221",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [],
+            "role_basis": "text_regex_unreviewed",
+            "citation": "S14",
+            "retrieval_reason": "same_feature",
+            "via_document_id": "",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": []
+          },
+          {
+            "id": "2024-OC-192:p1:v3c2",
+            "document_id": "2024-OC-192",
+            "page": 1,
+            "text": "1. Acquiring Banks / PSPs shall ensure implementation of the maximum UPI inward credit limits allowed for P2PM merchants as prescribed below and confirm compliance before 30\" April 2024. [| _—s—~Particulars Maximum UPI inward credit to P2PM merchant VPA (in Rs. Per transaction Rs. 10,000 Cumulative per day [24 hours Rs. 25,000 Cumulative per month [30 days Rs. 1,00,000",
+            "title": "Implementation of maximum UPI inward credit limits for P2PM merchants",
+            "circular_number": "192",
+            "series": "UPI",
+            "issue_date": "2024-03-28",
+            "listed_update_date": null,
+            "source_url": "https://www.npci.org.in/uploads/UPI_OC_192_FY_23_24_Implementation_of_maximum_UPI_inward_credit_limits_for_P2_PM_merchants_1e92cbcf88.pdf",
+            "method": "ocr",
+            "review_status": "machine_extraction_not_verified_word_for_word",
+            "needs_priority_review": false,
+            "ocr_confidence": 91,
+            "product_memberships": [
+              "UPI"
+            ],
+            "reference_label": "OC 192",
+            "fiscal_year": null,
+            "source_coverage": {
+              "total_pages": 1,
+              "empty_pages": [],
+              "thin_pages": [],
+              "page_count_verified": true,
+              "origin": "existing_v04"
+            },
+            "metadata_quality": "existing_source_metadata",
+            "start_word": 164,
+            "end_word": 223,
+            "section_id": "2024-OC-192:s0",
+            "section_heading": "Document opening",
+            "clause_label": "1.",
+            "chunker_version": "clauses-v1",
+            "segmentation_status": "heuristic_not_reviewed",
+            "previous_chunk_id": "2024-OC-192:p1:v3c1",
+            "next_chunk_id": "2024-OC-192:p1:v3c3",
+            "feature_ids": [],
+            "family": "192",
+            "feature_basis": "title_and_clause_regex_unreviewed",
+            "roles": [
+              "acquiring_bank"
+            ],
+            "role_basis": "text_regex_unreviewed",
+            "citation": "S15",
+            "retrieval_reason": "adjacent_context",
+            "via_document_id": "2024-OC-192",
+            "relation": null,
+            "source_group": "www.npci.org.in",
+            "document_type": "Unrecorded",
+            "applicability": {},
+            "evidence_aspects": [
+              "requirements",
+              "limits"
+            ]
+          }
+        ],
+        "claims": [
+          {
+            "text": "NPCI/UPI/OC No. 169/2023-24 does not specify a maximum balance limit for a UPI Lite account; it explicitly states that the maximum balance remains unchanged at ₹2000.",
+            "sources": [
+              "S1"
+            ],
+            "draft_index": 1,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "The circular NPCI/UPI/OC No. 169/2023-24 enhances the per transaction value limit from ₹200 to ₹500 but retains the maximum balance in a UPI Lite account at ₹2000 with no change.",
+            "sources": [
+              "S1"
+            ],
+            "draft_index": 2,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "NPCI/UPI/OC No. 169/2023-24 specifies a maximum UPI Lite balance limit of ₹2000, whereas NPCI/UPI/OC No. 205/2024-25 reiterates this same limit while introducing Auto Top-up features.",
+            "sources": [
+              "S1",
+              "S2"
+            ],
+            "draft_index": 3,
+            "support_status": "automated_supported",
+            "repair_applied": true
+          },
+          {
+            "text": "A subsequent addendum, NPCI/UPI/OC No. 169A/2024-25, issued in February 2025, references the earlier circular and notes that the total limit at any point in time was ₹2000 under the existing limits prior to further enhancements.",
+            "sources": [
+              "S10"
+            ],
+            "draft_index": 4,
+            "support_status": "automated_supported"
+          }
+        ],
+        "warnings": [
+          "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+          "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+          "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+          "Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld for review.",
+          "Citation IDs are validated. Whether each citation supports its claim still requires review.",
+          "The answer may omit a material qualification or contain an unresolved difference in scope. Inspect the evidence review below."
+        ],
+        "answer": "Potentially incomplete draft — the advisory review flagged a possible qualification or scope gap. Inspect the evidence before reuse.",
+        "abstained": false,
+        "claim_repairs": [
+          {
+            "original": {
+              "text": "A later circular, NPCI/UPI/OC No. 205/2024-25, references NPCI/UPI/OC No. 169/2023-24 and reiterates that the maximum UPI Lite balance limit is ₹2000 at any point of time.",
+              "sources": [
+                "S2"
+              ],
+              "draft_index": 3,
+              "support_status": "uncertain",
+              "review_reasons": [
+                "A monetary amount is absent from the circular explicitly named in this statement. Do not borrow amounts from another cited source."
+              ]
+            },
+            "status": "accepted",
+            "evidence_citations": [
+              "S2",
+              "S1",
+              "S10",
+              "S3",
+              "S5",
+              "S6"
+            ],
+            "candidate": {
+              "text": "NPCI/UPI/OC No. 169/2023-24 specifies a maximum UPI Lite balance limit of ₹2000, whereas NPCI/UPI/OC No. 205/2024-25 reiterates this same limit while introducing Auto Top-up features.",
+              "sources": [
+                "S1",
+                "S2"
+              ],
+              "draft_index": 3
+            },
+            "checks": [
+              {
+                "claim_index": 0,
+                "status": "supported",
+                "reasons": [
+                  "The local model accepted the selected evidence as support."
+                ],
+                "quotes": [
+                  {
+                    "citation": "S1",
+                    "quote": "NPCI/UPI/OC No. 169/2023-24 31st August 2023 To All Member-Unified Payments Interface (UPI) Dear Madam/Sir, **Subject: Enhancement in UPI LITE transaction limit to ₹500** UPI LITE has been designed to play a vital role in reducing infrastructure load on the Core Banking System of the banks. This feature has been making the small value transactions faster and highly reliable for transaction value below ₹200. As per the latest circular issued by RBI on 24th August, 2023 vide Circular No: RBI/2023-24/57 CO.DPSS.POLC.No.S526/02-14-003/2023-24 with subject ‘Enhancing transaction limits for Small Value Digital Payments in Offline Mode’, the upper limit of an offline payment transaction is now increased from ₹200 to ₹500. In view of the above, the per transaction value limit for UPI LITE (Purpose code 44 - Online and 45 - Offline) has now been enhanced to ₹500. The details are as below: | UPI LITE Limit | Previous Limit | New Limit | |---|---|---| | Per Transaction | ₹200 | ₹500 | | Max balance in UPI lite account | ₹2000 | ₹2000 (No change) | The existing UPI pricing shall be applicable for transaction amount ₹201-₹500 for both P2P and P2M transactions. With reference to the above, Member Banks (Payee PSP), Third Party App providers (TPAPs), Merchants and other payment providers are requested to take note of the above enhancement"
+                  },
+                  {
+                    "citation": "S2",
+                    "quote": "RareRAT Rone Coen Lp NPCI/UPI/OC No. 205/2024-25 27\" August 2024 To, AIl UPI Members Dear Sir/Madam, Subject: Introduction of Auto Top-up on UPI LITE This is in reference to NPCI circular NPCI/UPI/OC No. 138/2021-22, dated 16\" March 2022 and NPCI/UPI/OC No. 169/2023-24, dated 31° August 2023, whereby guidelines to operationalize UPI LITE small value transactions have been introduced. UPI LITE enhances the user experience by allowing PIN less transactions under 2500 with a maximum UPI LITE balance limit of 2000 at any point of time. To further augment the UPI LITE user experience, Auto Top-up on UPI LITE is being introduced. With this new feature, the UPI LITE balance will automatically be reloaded by an amount chosen by the user, not exceeding UPI LITE balance limit, whenever the balance falls below a minimum limit set by them. This increases the convenience and adaptability of UPI LITE by automating the process of reloading funds. Additionally, users shall be provided with the option of revoking the Auto Top-up mandate at any point of time by the PSP/App. Since the balance resides with user’s bank and the UPI LITE can be deleted anytime with instant refund of UPI LITE balance to user's main bank account, the requirement of pre-debit notification (PDN), which is a usual mechanism for merchant mandate payments, has been dispensed"
+                  }
+                ],
+                "checker": "local_model_plus_deterministic_guards"
+              }
+            ],
+            "original_check": {
+              "claim_index": 2,
+              "status": "uncertain",
+              "reasons": [
+                "A monetary amount is absent from the circular explicitly named in this statement. Do not borrow amounts from another cited source."
+              ],
+              "quotes": [],
+              "checker": "local_model_plus_deterministic_guards"
+            }
+          }
+        ],
+        "central_answer_status": "retained",
+        "response_status": "incomplete",
+        "coverage_check": {
+          "status": "issues_flagged",
+          "findings": [
+            {
+              "kind": "possible_conflict",
+              "reason": "The answer claims NPCI/UPI/OC No. 169/2023-24 specifies a maximum balance limit of ₹2000 (supported by S1.1). However, excerpt S10.1 from document S10 (dated 2025-02-27) explicitly states that under the 'New' limits applicable to UPI LITE, the 'Total Limit at any point in time' is ₹5000, whereas the 'Existing' limit was ₹2000. Since S10 references NPCI/UPI/OC No. 169/2023-24 as part of the circulars being governed by new limits, there is a conflict between the answer's assertion that 169/2023-24 sets the limit at ₹2000 and the evidence in S10 which indicates a subsequent change to ₹5000 for the 'New' category.",
+              "evidence_ids": [
+                "S1.1",
+                "S10.1"
+              ],
+              "quotes": [
+                {
+                  "citation": "S1",
+                  "quote": "NPCI/UPI/OC No. 169/2023-24 31st August 2023 To All Member-Unified Payments Interface (UPI) Dear Madam/Sir, **Subject: Enhancement in UPI LITE transaction limit to ₹500** UPI LITE has been designed to play a vital role in reducing infrastructure load on the Core Banking System of the banks. This feature has been making the small value transactions faster and highly reliable for transaction value below ₹200. As per the latest circular issued by RBI on 24th August, 2023 vide Circular No: RBI/2023-24/57 CO.DPSS.POLC.No.S526/02-14-003/2023-24 with subject ‘Enhancing transaction limits for Small Value Digital Payments in Offline Mode’, the upper limit of an offline payment transaction is now increased from ₹200 to ₹500. In view of the above, the per transaction value limit for UPI LITE (Purpose code 44 - Online and 45 - Offline) has now been enhanced to ₹500. The details are as below: | UPI LITE Limit | Previous Limit | New Limit | |---|---|---| | Per Transaction | ₹200 | ₹500 | | Max balance in UPI lite account | ₹2000 | ₹2000 (No change) | The existing UPI pricing shall be applicable for transaction amount ₹201-₹500 for both P2P and P2M transactions. With reference to the above, Member Banks (Payee PSP), Third Party App providers (TPAPs), Merchants and other payment providers are requested to take note of the above enhancement"
+                },
+                {
+                  "citation": "S10",
+                  "quote": "1. As per the latest notification issued by RBI on 4th December 2024 vide circular no. RBI/2021-22/146 CO.DPSS.POLC.No.S1264/02-14-003/2021-2022 with subject ‘Framework for Facilitating Small Value Digital Payments in Offline Mode’, for UPI LITE, the enhanced limits shall be ₹1,000 per transaction with ₹5,000 being the total limit. Replenishment of used limit shall be allowed only in online mode with AFA. Customer will further have the option to set Auto Top-up for limit replenishment as per NPCI circular, ‘Introduction of Auto Top-up on UPI LITE’, vide No. NPCI/UPI/OC No. 205/2024-25, dated 27th August 2024. The details of the LITE limits are as below: | Description | UPI LITE — Existing | UPI LITE — New | UPI LITE X (Offline) — No Change | |---|---|---|---| | Per Transaction Limit | ₹500 | ₹1000 | ₹500 | | Total Limit at any point in time | ₹2000 | ₹5000 | ₹2000 | The new limits shall apply to and govern all existing NPCI circulars pertaining to UPI LITE limit (Annexure A). All the members are required to make the necessary changes pertaining to limit increase immediately."
+                }
+              ]
+            },
+            {
+              "kind": "scope_unclear",
+              "reason": "The answer states that NPCI/UPI/OC No. 169/2023-24 retains the maximum balance at ₹2000 with 'no change'. Excerpt S10.1 distinguishes between 'UPI LITE — Existing' (₹2000) and 'UPI LITE — New' (₹5000). It is unclear from the provided evidence whether NPCI/UPI/OC No. 169/2023-24 itself introduced the ₹5000 limit or if that change came from a different circular (potentially RBI's circular referenced in S10.1) that amended the limits established or referenced by 169/2023-24. The answer does not clarify if 169/2023-24 was the source of the ₹5000 limit or merely a reference to the previous state.",
+              "evidence_ids": [
+                "S1.1",
+                "S10.1"
+              ],
+              "quotes": [
+                {
+                  "citation": "S1",
+                  "quote": "NPCI/UPI/OC No. 169/2023-24 31st August 2023 To All Member-Unified Payments Interface (UPI) Dear Madam/Sir, **Subject: Enhancement in UPI LITE transaction limit to ₹500** UPI LITE has been designed to play a vital role in reducing infrastructure load on the Core Banking System of the banks. This feature has been making the small value transactions faster and highly reliable for transaction value below ₹200. As per the latest circular issued by RBI on 24th August, 2023 vide Circular No: RBI/2023-24/57 CO.DPSS.POLC.No.S526/02-14-003/2023-24 with subject ‘Enhancing transaction limits for Small Value Digital Payments in Offline Mode’, the upper limit of an offline payment transaction is now increased from ₹200 to ₹500. In view of the above, the per transaction value limit for UPI LITE (Purpose code 44 - Online and 45 - Offline) has now been enhanced to ₹500. The details are as below: | UPI LITE Limit | Previous Limit | New Limit | |---|---|---| | Per Transaction | ₹200 | ₹500 | | Max balance in UPI lite account | ₹2000 | ₹2000 (No change) | The existing UPI pricing shall be applicable for transaction amount ₹201-₹500 for both P2P and P2M transactions. With reference to the above, Member Banks (Payee PSP), Third Party App providers (TPAPs), Merchants and other payment providers are requested to take note of the above enhancement"
+                },
+                {
+                  "citation": "S10",
+                  "quote": "1. As per the latest notification issued by RBI on 4th December 2024 vide circular no. RBI/2021-22/146 CO.DPSS.POLC.No.S1264/02-14-003/2021-2022 with subject ‘Framework for Facilitating Small Value Digital Payments in Offline Mode’, for UPI LITE, the enhanced limits shall be ₹1,000 per transaction with ₹5,000 being the total limit. Replenishment of used limit shall be allowed only in online mode with AFA. Customer will further have the option to set Auto Top-up for limit replenishment as per NPCI circular, ‘Introduction of Auto Top-up on UPI LITE’, vide No. NPCI/UPI/OC No. 205/2024-25, dated 27th August 2024. The details of the LITE limits are as below: | Description | UPI LITE — Existing | UPI LITE — New | UPI LITE X (Offline) — No Change | |---|---|---|---| | Per Transaction Limit | ₹500 | ₹1000 | ₹500 | | Total Limit at any point in time | ₹2000 | ₹5000 | ₹2000 | The new limits shall apply to and govern all existing NPCI circulars pertaining to UPI LITE limit (Annexure A). All the members are required to make the necessary changes pertaining to limit increase immediately."
+                }
+              ]
+            }
+          ],
+          "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+        },
+        "elapsed_ms": 23922,
+        "timing": {
+          "total_seconds": 23.922,
+          "budget_seconds": 120.0,
+          "stages": [
+            {
+              "stage": "retrieval",
+              "seconds": 0.016
+            },
+            {
+              "stage": "embedding",
+              "seconds": 0.047
+            },
+            {
+              "stage": "retrieval",
+              "seconds": 0.0
+            },
+            {
+              "stage": "model_metadata",
+              "seconds": 0.015
+            },
+            {
+              "stage": "retrieval",
+              "seconds": 0.063
+            },
+            {
+              "stage": "embedding",
+              "seconds": 0.031
+            },
+            {
+              "stage": "retrieval",
+              "seconds": 0.0
+            },
+            {
+              "stage": "model_metadata",
+              "seconds": 0.016
+            },
+            {
+              "stage": "retrieval",
+              "seconds": 1.672
+            },
+            {
+              "stage": "generation",
+              "seconds": 7.531
+            },
+            {
+              "stage": "claim_support",
+              "seconds": 6.062
+            },
+            {
+              "stage": "coverage",
+              "seconds": 8.469
+            }
+          ],
+          "model_calls": [
+            {
+              "stage": "embedding",
+              "status": "completed",
+              "timeout_seconds": 20.0,
+              "prompt_tokens": 67,
+              "output_tokens": null,
+              "load_seconds": 0.002,
+              "prompt_seconds": 0.0,
+              "decode_seconds": 0.0,
+              "done_reason": null,
+              "seconds": 0.047
+            },
+            {
+              "stage": "model_metadata",
+              "status": "completed",
+              "timeout_seconds": 10.0,
+              "seconds": 0.015
+            },
+            {
+              "stage": "embedding",
+              "status": "completed",
+              "timeout_seconds": 20.0,
+              "prompt_tokens": 74,
+              "output_tokens": null,
+              "load_seconds": 0.001,
+              "prompt_seconds": 0.0,
+              "decode_seconds": 0.0,
+              "done_reason": null,
+              "seconds": 0.031
+            },
+            {
+              "stage": "model_metadata",
+              "status": "completed",
+              "timeout_seconds": 10.0,
+              "seconds": 0.016
+            },
+            {
+              "stage": "generation",
+              "status": "completed",
+              "timeout_seconds": 60.0,
+              "prompt_tokens": 8513,
+              "output_tokens": 342,
+              "load_seconds": 0.002,
+              "prompt_seconds": 2.697,
+              "decode_seconds": 4.674,
+              "done_reason": "stop",
+              "seconds": 7.531
+            },
+            {
+              "stage": "claim_support",
+              "status": "completed",
+              "timeout_seconds": 12.0,
+              "prompt_tokens": 855,
+              "output_tokens": 31,
+              "load_seconds": 0.002,
+              "prompt_seconds": 0.307,
+              "decode_seconds": 0.449,
+              "done_reason": "stop",
+              "seconds": 0.953
+            },
+            {
+              "stage": "claim_support",
+              "status": "completed",
+              "timeout_seconds": 12.0,
+              "prompt_tokens": 874,
+              "output_tokens": 31,
+              "load_seconds": 0.002,
+              "prompt_seconds": 0.316,
+              "decode_seconds": 0.487,
+              "done_reason": "stop",
+              "seconds": 0.875
+            },
+            {
+              "stage": "claim_support",
+              "status": "completed",
+              "timeout_seconds": 12.0,
+              "prompt_tokens": 831,
+              "output_tokens": 32,
+              "load_seconds": 0.001,
+              "prompt_seconds": 0.305,
+              "decode_seconds": 0.442,
+              "done_reason": "stop",
+              "seconds": 0.812
+            },
+            {
+              "stage": "claim_support",
+              "status": "completed",
+              "timeout_seconds": 12.0,
+              "prompt_tokens": 3117,
+              "output_tokens": 91,
+              "load_seconds": 0.002,
+              "prompt_seconds": 1.012,
+              "decode_seconds": 1.207,
+              "done_reason": "stop",
+              "seconds": 2.297
+            },
+            {
+              "stage": "claim_support",
+              "status": "completed",
+              "timeout_seconds": 12.0,
+              "prompt_tokens": 1374,
+              "output_tokens": 39,
+              "load_seconds": 0.002,
+              "prompt_seconds": 0.475,
+              "decode_seconds": 0.553,
+              "done_reason": "stop",
+              "seconds": 1.125
+            },
+            {
+              "stage": "coverage",
+              "status": "completed",
+              "timeout_seconds": 15.0,
+              "prompt_tokens": 6273,
+              "output_tokens": 474,
+              "load_seconds": 0.002,
+              "prompt_seconds": 1.993,
+              "decode_seconds": 6.375,
+              "done_reason": "stop",
+              "seconds": 8.469
+            }
+          ]
+        }
+      },
+      "total_seconds": 25.281
+    }
+  ]
+}

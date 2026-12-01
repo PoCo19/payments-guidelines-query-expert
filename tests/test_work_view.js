@@ -33,7 +33,7 @@ const fs=require('node:fs');
 const htmlPage=fs.readFileSync(require('node:path').join(__dirname,'../web/work.html'),'utf8');
 const optional=htmlPage.slice(htmlPage.indexOf('<details id="human-review"'),htmlPage.indexOf('<details><summary>History'));
 assert(optional.includes('id="submit-work"')&&optional.includes('id="review-panel"'));
-assert(optional.includes('50-case benchmark')&&optional.includes('does not notify or assign anyone'));
+assert(optional.includes('colleague’s review')&&optional.includes('does not send a notification'));
 assert(!optional.slice(0,optional.indexOf('>')).includes(' open'));
 assert(!htmlPage.slice(htmlPage.indexOf('<article id="work-detail"'),htmlPage.indexOf('<div class="detail-grid"')).includes('id="submit-work"'));
 console.log('Optional human sign-off: distinct labels, preserved stale-source warning and collapsed controls passed.');

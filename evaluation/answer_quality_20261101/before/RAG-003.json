@@ -1,0 +1,1791 @@
+{
+  "id": "RAG-003",
+  "kind": "query",
+  "group": "additional_real",
+  "request": {
+    "mode": "generate",
+    "method": "hybrid",
+    "rerank": true,
+    "answer_style": "auto",
+    "query": "What must happen after device binding before tap payments resume under OC 186A?"
+  },
+  "result": {
+    "answer_blocks": [
+      {
+        "type": "paragraph",
+        "claims": [
+          {
+            "text": "Under OC 186A, UPI Application Providers must ensure explicit User consent is obtained after each device binding operation before allowing further transactions using UPI! Tap & Pay.",
+            "sources": [
+              "S1"
+            ],
+            "draft_index": 1,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "Additionally, the device shall be in an unlocked state at the time of initiating a UP! Tap & Pay transaction.",
+            "sources": [
+              "S2"
+            ],
+            "draft_index": 2,
+            "support_status": "automated_supported"
+          }
+        ]
+      }
+    ],
+    "answer_style": "auto",
+    "formatting_source": "model_layout",
+    "flagged_claims": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S1",
+            "quote": "UPI Application Provider 1. UP! Application Providers / PSP Banks shall ensure explicit User consent is obtained after each device binding operation before allowing further transactions using UPI! Tap & Pay."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 1,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S2",
+            "quote": "2. UPI Application Providers shall ensure that device lock is enabled as a prerequisite for activating UP! Tap & Pay. Further, the device shall be in an unlocked state at the time of initiating a UP! Tap & Pay transaction."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      }
+    ],
+    "mode": "generate",
+    "retrieval_trace": {
+      "route": "clause",
+      "scope": "related",
+      "seed_chunk_ids": [
+        "2026-OC-186A:p2:v3c2",
+        "2026-OC-186A:p2:v3c3",
+        "2025-OC-226:p2:v3c5",
+        "2026-OC-186A:p1:v3c1",
+        "2023-UPI-186:p1:v3c1",
+        "2025-OC-201B:p3:v3c2",
+        "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2"
+      ],
+      "included_chunk_ids": [
+        "2026-OC-186A:p2:v3c2",
+        "2026-OC-186A:p2:v3c3",
+        "2025-OC-226:p2:v3c5",
+        "2026-OC-186A:p1:v3c1",
+        "2023-UPI-186:p1:v3c1",
+        "2025-OC-201B:p3:v3c2",
+        "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2",
+        "2026-OC-186A:p2:v3c4",
+        "2025-OC-226:p2:v3c6",
+        "2025-OC-226:p2:v3c4",
+        "2023-UPI-186:p1:v3c2",
+        "2025-OC-201B:p3:v3c1",
+        "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c3",
+        "2026-OC-226A:p1:v3c1",
+        "2025-OC-169A:p2:v3c4",
+        "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c1"
+      ],
+      "evidence_characters": 12270,
+      "character_budget": 18000,
+      "max_reference_hops": 1,
+      "notes": [
+        "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+        "Research entity was not specified. Source-specific applicability must remain explicit in the answer."
+      ],
+      "document_coverage": {},
+      "requested_circulars": [
+        "186A"
+      ],
+      "reranker": {
+        "enabled": true,
+        "model": "Xenova/ms-marco-MiniLM-L-6-v2@a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+        "candidate_count": 64,
+        "elapsed_ms": 979
+      },
+      "candidate_stages": {
+        "before_rerank": [
+          "2026-OC-186A:p2:v3c2",
+          "2026-OC-186A:p2:v3c3",
+          "2025-OC-226:p2:v3c5",
+          "2026-OC-186A:p1:v3c1",
+          "2023-UPI-186:p1:v3c3",
+          "2023-UPI-186:p1:v3c2",
+          "2023-UPI-186:p1:v3c8",
+          "npci-source-2521ba1ecf4b5216be93b28a:p1:v3c8",
+          "2023-UPI-186:p1:v3c4",
+          "npci-source-5c38e0018bbb17e8c7efafbe:p4:v3c7",
+          "2023-UPI-186:p1:v3c6",
+          "2023-UPI-186:p1:v3c1",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c39",
+          "2023-UPI-186:p1:v3c5",
+          "2023-UPI-186:p1:v3c7",
+          "2023-UPI-186:p2:v3c2",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c3",
+          "2023-UPI-186:p1:v3c9",
+          "npci-source-cfbaa8f808d28ca74ee03c09:p2:v3c2",
+          "2026-OC-186A:p1:v3c8",
+          "2026-OC-186A:p1:v3c7",
+          "2026-OC-186A:p1:v3c2",
+          "npci-source-85a7ce8aeac85ca693b07cef:p2:v3c2",
+          "2026-OC-186A:p1:v3c3",
+          "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2",
+          "2026-OC-186A:p2:v3c5",
+          "2026-OC-186A:p2:v3c4",
+          "2026-OC-186A:p2:v3c1",
+          "2026-OC-186A:p1:v3c6",
+          "npci-source-2521ba1ecf4b5216be93b28a:p2:v3c1",
+          "2026-OC-186A:p1:v3c5",
+          "2026-OC-186A:p1:v3c4",
+          "npci-source-d84d1cf8f11300256bb6ca9c:p1:v3c5",
+          "2025-OC-201B:p3:v3c2",
+          "npci-source-2be88633ac1c7ce0d66852e9:p2:v3c4",
+          "npci-source-2f2a823db9fa15b6de87ba4f:p2:v3c2",
+          "npci-source-4ff14328c261715a2adef636:p2:v3c1",
+          "npci-source-ec9a0e7bbf36d3bf9799eb7f:p31:v3c3",
+          "npci-source-d4676a853ed3c45fbfb89f15:p1:v3c5",
+          "npci-source-7c80b3a119ab4e8faec30dbf:p62:v3c3",
+          "2023-UPI-186:p2:v3c1",
+          "2025-OC-227:p2:v3c7",
+          "npci-source-2ffbcb8ad231542144c9ef78:p1:v3c7",
+          "npci-source-a59dadf6ae2242208f4b5a0e:p8:v3c3",
+          "npci-source-479fd493e07abbd3fafcdd17:p1:v3c2",
+          "npci-source-e13c09beb03047ab6acfeb76:p4:v3c4",
+          "npci-source-775b7df222a9e22eedcba575:p4:v3c6",
+          "npci-source-ec9a0e7bbf36d3bf9799eb7f:p17:v3c2",
+          "rbi:authentication:2025-09-25:p1:v3c18",
+          "2026-OC-227A:p1:v3c5",
+          "npci-source-b8a63787c6704d67393db2f9:p58:v3c11",
+          "npci-source-2f2a823db9fa15b6de87ba4f:p2:v3c3",
+          "npci-source-f46041f96e44f6c39a6a2868:p1:v3c1",
+          "npci-source-5a8de8043d311df7f2560420:p2:v3c6",
+          "npci-source-2f2a823db9fa15b6de87ba4f:p3:v3c1",
+          "2026-OC-186A:p1:v3c9",
+          "npci-source-c5e3e763165d43ea97c2033c:p1:v3c2",
+          "npci-source-adbb854e6299980dd0654d69:p1:v3c2",
+          "npci-source-ab253daeb52c9b40395ffcfa:p3:v3c7",
+          "npci-source-f6aab3acb08573388121cf6c:p1:v3c3",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c2",
+          "2023-UPI-171:p2:v3c2",
+          "npci-source-5a025cae7b53389b87a6fca8:p63:v3c1",
+          "npci-source-adbb854e6299980dd0654d69:p1:v3c3"
+        ],
+        "after_rerank": [
+          "2026-OC-186A:p2:v3c2",
+          "2026-OC-186A:p1:v3c1",
+          "2025-OC-226:p2:v3c5",
+          "2023-UPI-186:p1:v3c1",
+          "2025-OC-201B:p3:v3c2",
+          "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2",
+          "npci-source-f6aab3acb08573388121cf6c:p1:v3c3",
+          "npci-source-85a7ce8aeac85ca693b07cef:p2:v3c2",
+          "2026-OC-186A:p2:v3c3",
+          "2023-UPI-171:p2:v3c2",
+          "npci-source-c5e3e763165d43ea97c2033c:p1:v3c2",
+          "npci-source-ab253daeb52c9b40395ffcfa:p3:v3c7",
+          "npci-source-2be88633ac1c7ce0d66852e9:p2:v3c4",
+          "2026-OC-227A:p1:v3c5",
+          "rbi:nonbank-pso-cyber:2024-07-30:p1:v3c39",
+          "npci-source-5c38e0018bbb17e8c7efafbe:p4:v3c7",
+          "npci-source-2521ba1ecf4b5216be93b28a:p1:v3c8",
+          "npci-source-775b7df222a9e22eedcba575:p4:v3c6",
+          "npci-source-5a8de8043d311df7f2560420:p2:v3c6",
+          "2023-UPI-186:p1:v3c2",
+          "npci-source-e13c09beb03047ab6acfeb76:p4:v3c4",
+          "npci-source-ec9a0e7bbf36d3bf9799eb7f:p17:v3c2",
+          "npci-source-2f2a823db9fa15b6de87ba4f:p2:v3c2",
+          "npci-source-2f2a823db9fa15b6de87ba4f:p3:v3c1",
+          "2023-UPI-186:p1:v3c8",
+          "npci-source-2f2a823db9fa15b6de87ba4f:p2:v3c3",
+          "2023-UPI-186:p1:v3c3",
+          "2023-UPI-186:p2:v3c1",
+          "2026-OC-186A:p1:v3c5",
+          "2026-OC-186A:p2:v3c5",
+          "npci-source-4ff14328c261715a2adef636:p2:v3c1",
+          "2026-OC-186A:p1:v3c6",
+          "2026-OC-186A:p1:v3c8",
+          "2023-UPI-186:p1:v3c9",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c3",
+          "npci-source-a59dadf6ae2242208f4b5a0e:p8:v3c3",
+          "npci-source-f46041f96e44f6c39a6a2868:p1:v3c1",
+          "2026-OC-186A:p1:v3c3",
+          "2023-UPI-186:p1:v3c7",
+          "2023-UPI-186:p1:v3c4",
+          "2025-OC-227:p2:v3c7",
+          "2023-UPI-186:p1:v3c5",
+          "2023-UPI-186:p1:v3c6",
+          "2026-OC-186A:p1:v3c2",
+          "2023-UPI-186:p2:v3c2",
+          "2026-OC-186A:p1:v3c4",
+          "2026-OC-186A:p1:v3c7",
+          "npci-source-d84d1cf8f11300256bb6ca9c:p1:v3c5",
+          "npci-source-2521ba1ecf4b5216be93b28a:p2:v3c1",
+          "npci-source-cfbaa8f808d28ca74ee03c09:p2:v3c2",
+          "rbi:authentication:2025-09-25:p1:v3c18",
+          "npci-source-5a025cae7b53389b87a6fca8:p63:v3c1",
+          "npci-source-d4676a853ed3c45fbfb89f15:p1:v3c5",
+          "2026-OC-186A:p2:v3c1",
+          "2026-OC-186A:p2:v3c4",
+          "npci-source-66fa61ebbe8982d61200cdb3:p4:v3c2",
+          "2026-OC-186A:p1:v3c9",
+          "npci-source-2ffbcb8ad231542144c9ef78:p1:v3c7",
+          "npci-source-7c80b3a119ab4e8faec30dbf:p62:v3c3",
+          "npci-source-adbb854e6299980dd0654d69:p1:v3c2",
+          "npci-source-adbb854e6299980dd0654d69:p1:v3c3",
+          "npci-source-ec9a0e7bbf36d3bf9799eb7f:p31:v3c3",
+          "npci-source-479fd493e07abbd3fafcdd17:p1:v3c2",
+          "npci-source-b8a63787c6704d67393db2f9:p58:v3c11"
+        ],
+        "protected_seed_ids": [
+          "2026-OC-186A:p2:v3c2",
+          "2026-OC-186A:p2:v3c3",
+          "2025-OC-226:p2:v3c5"
+        ],
+        "topic_query": "What must happen after device binding before tap payments resume under  ?",
+        "table_focus_ids": [],
+        "phase_focus_ids": [],
+        "overview_change_ids": [],
+        "phase_companion_ids": []
+      },
+      "retrieval_seed_policy": "balanced",
+      "research_policy": "publisher_neutral_v2",
+      "followup_query": null,
+      "query_plan": {
+        "query": "What must happen after device binding before tap payments resume under OC 186A?",
+        "entity": "",
+        "entity_basis": "unspecified",
+        "requested_aspects": [
+          "requirements"
+        ],
+        "product_filter": null,
+        "issue_date_cutoff": null,
+        "selected_document_ids": [],
+        "focus_terms": [
+          "186a",
+          "after",
+          "before",
+          "binding",
+          "device",
+          "happen",
+          "must",
+          "oc",
+          "payments",
+          "resume",
+          "tap",
+          "under"
+        ],
+        "note": "Entity is research context, not an automatic legal-applicability decision. Unknown metadata stays eligible."
+      },
+      "evidence_map": [
+        {
+          "citation": "S1",
+          "document_id": "2026-OC-186A",
+          "title": "Enhancement - UPI Tap & Pay on Point of Sale (PoS)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "UPI Application Provider",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2026-09-10",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S2",
+          "document_id": "2026-OC-186A",
+          "title": "Enhancement - UPI Tap & Pay on Point of Sale (PoS)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "UPI Application Provider",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2026-09-10",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S3",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S4",
+          "document_id": "2026-OC-186A",
+          "title": "Enhancement - UPI Tap & Pay on Point of Sale (PoS)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2026-09-10",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S5",
+          "document_id": "2023-UPI-186",
+          "title": "Introduction of UPI TAP & PAY mode of Payments",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2023-12-19",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "targeted_pdf_checked_transcription",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S6",
+          "document_id": "2025-OC-201B",
+          "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S7",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S8",
+          "document_id": "2026-OC-186A",
+          "title": "Enhancement - UPI Tap & Pay on Point of Sale (PoS)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "UPI Application Provider",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2026-09-10",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S9",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S10",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S11",
+          "document_id": "2023-UPI-186",
+          "title": "Introduction of UPI TAP & PAY mode of Payments",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2023-12-19",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "targeted_pdf_checked_transcription",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S12",
+          "document_id": "2025-OC-201B",
+          "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2025-10-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S13",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S14",
+          "document_id": "2026-OC-226A",
+          "title": "Enhancement of Transaction Limit for On-Device Biometric Authentication in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits",
+            "timing",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "source_image_checked_transcription",
+          "retrieval_reason": "recorded_reference"
+        },
+        {
+          "citation": "S15",
+          "document_id": "2025-OC-169A",
+          "title": "Addendum to Enhancement in UPI LITE Limits",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Annexure A",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2025-02-27",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "same_feature"
+        },
+        {
+          "citation": "S16",
+          "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+          "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "adjacent_context"
+        }
+      ],
+      "aspect_coverage": [
+        {
+          "aspect": "requirements",
+          "label": "Requirements",
+          "citations": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S6",
+            "S7",
+            "S8",
+            "S9",
+            "S10",
+            "S11",
+            "S13",
+            "S14",
+            "S16"
+          ],
+          "status": "passages_found"
+        }
+      ],
+      "coverage_basis": "Heuristic passage labels; finding a passage does not prove completeness or legal applicability.",
+      "graph_context": {
+        "status": "not_applicable",
+        "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+        "topics": [],
+        "max_hops": 2,
+        "max_graph_chunks": 12,
+        "relationships": [],
+        "expected_anchor_ids": [],
+        "source_gaps": [],
+        "cautions": [],
+        "review_status": "proposed_ai_assisted",
+        "limitation": "Proposed links guide source retrieval only. No automatic supersession or current-applicability decision."
+      }
+    },
+    "sources": [
+      {
+        "id": "2026-OC-186A:p2:v3c2",
+        "document_id": "2026-OC-186A",
+        "page": 2,
+        "text": "UPI Application Provider 1. UP! Application Providers / PSP Banks shall ensure explicit User consent is obtained after each device binding operation before allowing further transactions using UPI! Tap & Pay.",
+        "title": "Enhancement - UPI Tap & Pay on Point of Sale (PoS)",
+        "circular_number": "186A",
+        "series": "UPI",
+        "issue_date": "2026-09-10",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_I_OC_No_186_A_I_Enhancement_UPI_Tap_and_Pay_on_Point_of_Sale_Po_S_e695625b85.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 186A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "source_corrections": [
+          "bootstrap-002"
+        ],
+        "start_word": 6,
+        "end_word": 37,
+        "section_id": "2026-OC-186A:s3",
+        "section_heading": "UPI Application Provider",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-186A:p2:v3c1",
+        "next_chunk_id": "2026-OC-186A:p2:v3c3",
+        "feature_ids": [
+          "tap_pay"
+        ],
+        "family": "186",
+        "feature_basis": "assistant_source_checked",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "assistant_source_checked",
+        "review_id": "bootstrap-008",
+        "score": 0.03252,
+        "citation": "S1",
+        "rerank_score": 0.56162,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2026-OC-186A:p2:v3c3",
+        "document_id": "2026-OC-186A",
+        "page": 2,
+        "text": "2. UPI Application Providers shall ensure that device lock is enabled as a prerequisite for activating UP! Tap & Pay. Further, the device shall be in an unlocked state at the time of initiating a UP! Tap & Pay transaction.",
+        "title": "Enhancement - UPI Tap & Pay on Point of Sale (PoS)",
+        "circular_number": "186A",
+        "series": "UPI",
+        "issue_date": "2026-09-10",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_I_OC_No_186_A_I_Enhancement_UPI_Tap_and_Pay_on_Point_of_Sale_Po_S_e695625b85.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 186A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "source_corrections": [
+          "bootstrap-002"
+        ],
+        "start_word": 37,
+        "end_word": 77,
+        "section_id": "2026-OC-186A:s3",
+        "section_heading": "UPI Application Provider",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-186A:p2:v3c2",
+        "next_chunk_id": "2026-OC-186A:p2:v3c4",
+        "feature_ids": [
+          "tap_pay"
+        ],
+        "family": "186",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03227,
+        "citation": "S2",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c5",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "5. WPI Applications / PSP Bank shall ensure a fresh consent is obtained after each device binding operation before allowing further transactions.",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 79,
+        "end_word": 101,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "5.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c4",
+        "next_chunk_id": "2025-OC-226:p2:v3c6",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03151,
+        "citation": "S3",
+        "rerank_score": -1.67874,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2026-OC-186A:p1:v3c1",
+        "document_id": "2026-OC-186A",
+        "page": 1,
+        "text": "serena a Oe Prt | FORWPRD NPCI/UPI/OC-186A/2026-27 10\" September 2026 To, Members and UPI Application Providers — Unified Payments Interface (UPI) Subject: Enhancement - UPI Tap & Pay on Point of Sale (PoS) With reference to UPI Operating Circular NPCI/UPI/OC-186/2023-24 dated 19° December 2023, UPI Tap & Pay through Near Field Communication (NFC) on QR was introduced as an additional mode for initiating UPI transactions. In addition to QR, UPI Tap & Pay shall now be extended to Point of Sale (PoS) terminals enabling Users to make contactless (NFC-based) UPI! payments by unlocking their mobile device and tapping it on the PoS terminal.",
+        "title": "Enhancement - UPI Tap & Pay on Point of Sale (PoS)",
+        "circular_number": "186A",
+        "series": "UPI",
+        "issue_date": "2026-09-10",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_I_OC_No_186_A_I_Enhancement_UPI_Tap_and_Pay_on_Point_of_Sale_Po_S_e695625b85.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 93,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 186A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "source_corrections": [
+          "bootstrap-001"
+        ],
+        "start_word": 0,
+        "end_word": 103,
+        "section_id": "2026-OC-186A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2026-OC-186A:p1:v3c2",
+        "feature_ids": [
+          "tap_pay"
+        ],
+        "family": "186",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.032,
+        "citation": "S4",
+        "rerank_score": -0.98638,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "changes"
+        ]
+      },
+      {
+        "id": "2023-UPI-186:p1:v3c1",
+        "document_id": "2023-UPI-186",
+        "page": 1,
+        "text": "NZE) NATIONAL PAYMENTS CORPORATION OF INDIA NPCI/UPI/OC No.186/2023-24 19th December 2023 To, All Members, Unified Payments Interface (UPI) Dear Sir/Madam, Subject: Introduction of UP] TAP & PAY mode of payments In addition to the existing modes (Scan & Pay, Pay to Contact, UPI Number, etc.) of UPI Payments, “UPI Tap & Pay” is the new mode introduced for UP] transactions. Following is the construct for UPI Tap & Pay transactions:",
+        "title": "Introduction of UPI TAP & PAY mode of Payments",
+        "circular_number": "186",
+        "series": "UPI",
+        "issue_date": "2023-12-19",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_TAP_and_PAY_OC_186_Introduction_of_UPI_TAP_and_PAY_mode_of_Payments_918962f06b.pdf",
+        "method": "ocr",
+        "review_status": "targeted_pdf_checked_transcription",
+        "needs_priority_review": false,
+        "ocr_confidence": 93,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 186",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 70,
+        "section_id": "2023-UPI-186:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2023-UPI-186:p1:v3c2",
+        "feature_ids": [
+          "tap_pay"
+        ],
+        "family": "186",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.0272,
+        "citation": "S5",
+        "rerank_score": -3.84703,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "2025-OC-201B:p3:v3c2",
+        "document_id": "2025-OC-201B",
+        "page": 3,
+        "text": "1. Issuer Banks shall validate device id/user id and requisite authorization details for every transaction before debiting the account for payment. Members are requested totake a note of above. Your Sincerely, SD/- f Sourabh Tomar Head UPI Product",
+        "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+        "circular_number": "201B",
+        "series": "UPI",
+        "issue_date": "2025-10-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 80,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 12,
+        "end_word": 50,
+        "section_id": "2025-OC-201B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201B:p3:v3c1",
+        "next_chunk_id": "",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.01602,
+        "citation": "S6",
+        "rerank_score": -4.24708,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 2,
+        "text": "1. During credit card on-boarding on the apps, the device binding and UPl PiN setting process shall include and be construed as customer consent for credit card enablement for all types of transactions on UPl. For international transaction enablement on UPl, the existing process from the UPI app shall apply.",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 210,
+        "end_word": 260,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c1",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c3",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02143,
+        "citation": "S7",
+        "rerank_score": -4.82928,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      },
+      {
+        "id": "2026-OC-186A:p2:v3c4",
+        "document_id": "2026-OC-186A",
+        "page": 2,
+        "text": "3. UPI Application Providers shall ensure that UP! Tap & Pay is made available through a dedicated call-to- action. The functionality shall be presented as a standalone feature and shall not be embedded within any other service, feature, or menu category.",
+        "title": "Enhancement - UPI Tap & Pay on Point of Sale (PoS)",
+        "circular_number": "186A",
+        "series": "UPI",
+        "issue_date": "2026-09-10",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_I_OC_No_186_A_I_Enhancement_UPI_Tap_and_Pay_on_Point_of_Sale_Po_S_e695625b85.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 186A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "source_corrections": [
+          "bootstrap-002"
+        ],
+        "start_word": 77,
+        "end_word": 118,
+        "section_id": "2026-OC-186A:s3",
+        "section_heading": "UPI Application Provider",
+        "clause_label": "3.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-186A:p2:v3c3",
+        "next_chunk_id": "2026-OC-186A:p2:v3c5",
+        "feature_ids": [
+          "tap_pay"
+        ],
+        "family": "186",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S8",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2026-OC-186A",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c6",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "6. Issuer Banks shall ensure appropriate customer communication at the time of biometric enablement, disablement, and transaction processing.",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 101,
+        "end_word": 119,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "6.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c5",
+        "next_chunk_id": "2025-OC-226:p2:v3c7",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S9",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2025-OC-226",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c4",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "4. UPI Applications / PSP Banks and Issuer Banks shall ensure strict adherence to UIDAI and other applicable’ guidelines. On-Device Biometric Authentication for UPI Transactions:",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 54,
+        "end_word": 79,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "4.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c3",
+        "next_chunk_id": "2025-OC-226:p2:v3c5",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank",
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S10",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2025-OC-226",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      },
+      {
+        "id": "2023-UPI-186:p1:v3c2",
+        "document_id": "2023-UPI-186",
+        "page": 1,
+        "text": "1. UPI APPs shall ensure to provide the Tap & Pay mode of payment only through mobiles devices having NFC capability.",
+        "title": "Introduction of UPI TAP & PAY mode of Payments",
+        "circular_number": "186",
+        "series": "UPI",
+        "issue_date": "2023-12-19",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_TAP_and_PAY_OC_186_Introduction_of_UPI_TAP_and_PAY_mode_of_Payments_918962f06b.pdf",
+        "method": "ocr",
+        "review_status": "targeted_pdf_checked_transcription",
+        "needs_priority_review": false,
+        "ocr_confidence": 93,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 186",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 70,
+        "end_word": 91,
+        "section_id": "2023-UPI-186:s0",
+        "section_heading": "Document opening",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2023-UPI-186:p1:v3c1",
+        "next_chunk_id": "2023-UPI-186:p1:v3c3",
+        "feature_ids": [
+          "tap_pay"
+        ],
+        "family": "186",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S11",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2023-UPI-186",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-201B:p3:v3c1",
+        "document_id": "2025-OC-201B",
+        "page": 3,
+        "text": "NOE IP | ws wom mit econ ter | FORWIRD Issuer Banks",
+        "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+        "circular_number": "201B",
+        "series": "UPI",
+        "issue_date": "2025-10-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 80,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 12,
+        "section_id": "2025-OC-201B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201B:p2:v3c13",
+        "next_chunk_id": "2025-OC-201B:p3:v3c2",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S12",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2025-OC-201B",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c3",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 2,
+        "text": "2. Acquirers1 shall ensure that cash withdrawal at merchants shall not be permitted Apps, PsP and Issuers? shall ensure P2P, P2PM, card to card payments shall not be permitted.",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 260,
+        "end_word": 289,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c4",
+        "feature_ids": [
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S13",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2026-OC-226A:p1:v3c1",
+        "document_id": "2026-OC-226A",
+        "page": 1,
+        "text": "NPCI/UPI/OC-226A/2026-27 — 03rd July 2026 To, All UPI Member Issuer Banks, PSP Banks and UPI Applications Dear Sir/Madam, **Subject: Enhancement of Transaction Limit for On-Device Biometric Authentication in UPI** Reference is drawn to NPCI circular NPCI/UPI/OC-226/2025-26 dated 07th October 2025, wherein On-Device Biometric Authentication (Fingerprint, Face, etc) was introduced as an additional option for authentication in lieu of UPI PIN. In view of increasing adoption in the ecosystem, it has been decided to revise the per-transaction limit for On-Device Biometric Authentication (fingerprint, face, etc.) in UPI is hereby enhanced from ₹5,000 to ₹10,000, effective 07th August 2026. Issuer Banks, PSP Banks and UPI Applications to ensure adequate customer communication regarding the updated limit. All existing validations, compliance requirements, specifications, and regulatory guidelines shall continue to remain fully applicable, and participants are required to ensure adherence. Yours faithfully, SD/- Sourabh Tomar Deputy Chief UPI Product",
+        "title": "Enhancement of Transaction Limit for On-Device Biometric Authentication in UPI",
+        "circular_number": "226A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_226_A_Enhancement_of_Transaction_Limit_for_On_Device_Biometric_Authentication_in_UPI_735a88b16a.pdf",
+        "method": "ocr",
+        "review_status": "source_image_checked_transcription",
+        "needs_priority_review": false,
+        "ocr_confidence": 88,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 144,
+        "section_id": "2026-OC-226A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank",
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S14",
+        "retrieval_reason": "recorded_reference",
+        "via_document_id": "2025-OC-226",
+        "relation": {
+          "from_id": "2026-OC-226A",
+          "target_id": "2025-OC-226",
+          "reference": "226",
+          "relation": "references",
+          "basis": "imported_related_circulars",
+          "evidence_pages": [
+            1
+          ],
+          "evidence_status": "number_occurrence_only",
+          "status": "resolved",
+          "candidate_ids": [
+            "2025-OC-226"
+          ],
+          "direction": "references_seed"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits",
+          "timing",
+          "changes"
+        ]
+      },
+      {
+        "id": "2025-OC-169A:p2:v3c4",
+        "document_id": "2025-OC-169A",
+        "page": 2,
+        "text": "4. NPCI circular, ‘introduction of UP! TAP & PAY mode of Payments’ vide No. NPCI/UPI/OC No.186/2023-24, dated 19\"\" December 2023",
+        "title": "Addendum to Enhancement in UPI LITE Limits",
+        "circular_number": "169A",
+        "series": "UPI",
+        "issue_date": "2025-02-27",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_169_A_FY_202425_Addendum_to_Enhancement_in_UPI_LITE_Limits_270c24bcbc.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 89,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 169A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 65,
+        "end_word": 85,
+        "section_id": "2025-OC-169A:s1",
+        "section_heading": "Annexure A",
+        "clause_label": "4.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-169A:p2:v3c3",
+        "next_chunk_id": "2025-OC-169A:p2:v3c5",
+        "feature_ids": [
+          "tap_pay",
+          "upi_lite"
+        ],
+        "family": "169",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S15",
+        "retrieval_reason": "same_feature",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c1",
+        "document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "page": 2,
+        "text": "NPCL NATIONALPAYMENTS CORPORATIONOFINDIA To operationalize the same, following shall be the construct: Customer will be able to discover credit card accounts from the issuer, based on registered rmobile number and will be able to link to a VPA (existing or new) on.any UPl enabled app. Inward payments to this VPA (when new, and 'exclusive'to a specific credit card account) paid by debiting a current or savings account will be treated as credit card bill payment. AutoPay can be a valuable service platform for the payment of credit card dues, especially since the recurring transactions below 15,000 will be processed without AFA. Apps will be able to link credit cards and offer credit card lifecycle related functionalities to enhance the customer experience. Customer will be able to authenticate the payment, using second factor authentication (UPl PIN) All the existing device binding controls shall be applicable. Credit card disputes shall be resolved through Online Dispute Resolution (UDIR). All other relevant features shall be enabled for the credit card from the time of card linking Credit card transactions shall be settled as per existing UPl settlement process Credit card issuers shall comply with extant regulatory guidelines and only authorized credit card issuers shall be permitted To operationalize the same following are the ruies:",
+        "title": "RuPay OC 019-A: Operating circular for RuPay Credit Cards linked to UPI- (Amended)",
+        "circular_number": "019A",
+        "series": "RuPay",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/Ru_Pay_OC_019_A_Operating_circular_for_Ru_Pay_Credit_Cards_linked_to_UPI_Amended_e58bc8d322.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 019A",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 0,
+        "end_word": 210,
+        "section_id": "npci-source-66fa61ebbe8982d61200cdb3:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p1:v3c2",
+        "next_chunk_id": "npci-source-66fa61ebbe8982d61200cdb3:p2:v3c2",
+        "feature_ids": [
+          "autopay",
+          "credit_on_upi"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S16",
+        "retrieval_reason": "adjacent_context",
+        "via_document_id": "npci-source-66fa61ebbe8982d61200cdb3",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Under OC 186A, UPI Application Providers must ensure explicit User consent is obtained after each device binding operation before allowing further transactions using UPI! Tap & Pay.",
+        "sources": [
+          "S1"
+        ],
+        "draft_index": 1,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "Additionally, the device shall be in an unlocked state at the time of initiating a UP! Tap & Pay transaction.",
+        "sources": [
+          "S2"
+        ],
+        "draft_index": 2,
+        "support_status": "automated_supported"
+      }
+    ],
+    "warnings": [
+      "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+      "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+      "Research entity was not specified. Source-specific applicability must remain explicit in the answer.",
+      "Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld for review.",
+      "Citation IDs are validated. Whether each citation supports its claim still requires review.",
+      "The answer may omit a material qualification or contain an unresolved difference in scope. Inspect the evidence review below."
+    ],
+    "answer": "Potentially incomplete draft — the advisory review flagged a possible qualification or scope gap. Inspect the evidence before reuse.",
+    "abstained": false,
+    "central_answer_status": "retained",
+    "response_status": "incomplete",
+    "coverage_check": {
+      "status": "issues_flagged",
+      "findings": [
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer cites S1.1 (from 2026-OC-186A) requiring explicit user consent after device binding, but also cites S3.1 (from 2025-OC-226) which requires a 'fresh consent' after each device binding operation. While both address consent post-binding, the answer does not clarify if these are cumulative requirements or if one supersedes the other for the specific context of OC 186A, creating ambiguity in the exact process flow.",
+          "quotes": [
+            {
+              "citation": "S1",
+              "quote": "UPI Application Provider 1. UP! Application Providers / PSP Banks shall ensure explicit User consent is obtained after each device binding operation before allowing further transactions using UPI! Tap & Pay."
+            },
+            {
+              "citation": "S3",
+              "quote": "5. WPI Applications / PSP Bank shall ensure a fresh consent is obtained after each device binding operation before allowing further transactions."
+            }
+          ]
+        },
+        {
+          "kind": "scope_unclear",
+          "reason": "The answer states the device must be unlocked at the time of initiating a transaction (citing S2.1), but does not explicitly state whether this unlocking requirement applies to all devices or only specific ones, nor does it clarify if there are exceptions for certain device types or scenarios within OC 186A.",
+          "quotes": [
+            {
+              "citation": "S2",
+              "quote": "2. UPI Application Providers shall ensure that device lock is enabled as a prerequisite for activating UP! Tap & Pay. Further, the device shall be in an unlocked state at the time of initiating a UP! Tap & Pay transaction."
+            }
+          ]
+        },
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer references S4.1 (from 2026-OC-186A) which describes the introduction of UPI Tap & Pay on PoS terminals and mentions unlocking the mobile device as part of the process. However, it does not explicitly reconcile this with S1.1's requirement for explicit user consent after each device binding operation, leaving unclear if the unlocking action itself constitutes sufficient consent or if a separate consent step is mandatory.",
+          "quotes": [
+            {
+              "citation": "S4",
+              "quote": "serena a Oe Prt | FORWPRD NPCI/UPI/OC-186A/2026-27 10\" September 2026 To, Members and UPI Application Providers — Unified Payments Interface (UPI) Subject: Enhancement - UPI Tap & Pay on Point of Sale (PoS) With reference to UPI Operating Circular NPCI/UPI/OC-186/2023-24 dated 19° December 2023, UPI Tap & Pay through Near Field Communication (NFC) on QR was introduced as an additional mode for initiating UPI transactions. In addition to QR, UPI Tap & Pay shall now be extended to Point of Sale (PoS) terminals enabling Users to make contactless (NFC-based) UPI! payments by unlocking their mobile device and tapping it on the PoS terminal."
+            },
+            {
+              "citation": "S1",
+              "quote": "UPI Application Provider 1. UP! Application Providers / PSP Banks shall ensure explicit User consent is obtained after each device binding operation before allowing further transactions using UPI! Tap & Pay."
+            }
+          ]
+        },
+        {
+          "kind": "scope_unclear",
+          "reason": "The answer mentions that UPI Application Providers must ensure explicit user consent after each device binding operation (citing S1.1), but does not specify whether this applies to all types of device bindings or only specific ones, nor does it clarify if there are any exceptions for certain scenarios within OC 186A.",
+          "quotes": [
+            {
+              "citation": "S1",
+              "quote": "UPI Application Provider 1. UP! Application Providers / PSP Banks shall ensure explicit User consent is obtained after each device binding operation before allowing further transactions using UPI! Tap & Pay."
+            }
+          ]
+        }
+      ],
+      "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+    },
+    "elapsed_ms": 14062,
+    "timing": {
+      "total_seconds": 14.062,
+      "budget_seconds": 120.0,
+      "stages": [
+        {
+          "stage": "retrieval",
+          "seconds": 0.031
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.015
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.078
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.032
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.031
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 1.031
+        },
+        {
+          "stage": "generation",
+          "seconds": 4.141
+        },
+        {
+          "stage": "claim_support",
+          "seconds": 1.422
+        },
+        {
+          "stage": "coverage",
+          "seconds": 7.265
+        }
+      ],
+      "model_calls": [
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 34,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.016
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.015
+        },
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 39,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.032
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.031
+        },
+        {
+          "stage": "generation",
+          "status": "completed",
+          "timeout_seconds": 60.0,
+          "prompt_tokens": 6620,
+          "output_tokens": 124,
+          "load_seconds": 0.003,
+          "prompt_seconds": 2.214,
+          "decode_seconds": 1.767,
+          "done_reason": "stop",
+          "seconds": 4.141
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 405,
+          "output_tokens": 31,
+          "load_seconds": 0.003,
+          "prompt_seconds": 0.202,
+          "decode_seconds": 0.441,
+          "done_reason": "stop",
+          "seconds": 0.781
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 402,
+          "output_tokens": 31,
+          "load_seconds": 0.003,
+          "prompt_seconds": 0.192,
+          "decode_seconds": 0.408,
+          "done_reason": "stop",
+          "seconds": 0.641
+        },
+        {
+          "stage": "coverage",
+          "status": "completed",
+          "timeout_seconds": 15.0,
+          "prompt_tokens": 3779,
+          "output_tokens": 441,
+          "load_seconds": 0.002,
+          "prompt_seconds": 1.253,
+          "decode_seconds": 5.963,
+          "done_reason": "stop",
+          "seconds": 7.265
+        }
+      ]
+    }
+  },
+  "seconds": 14.062,
+  "citation_ids_resolve": true,
+  "answer_characters": 290
+}

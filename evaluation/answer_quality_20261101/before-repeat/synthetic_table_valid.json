@@ -1,0 +1,111 @@
+{
+  "id": "synthetic_table_valid",
+  "kind": "checker",
+  "group": "synthetic",
+  "kept": [
+    {
+      "text": "Verified business accounts using Amber have a single-payment ceiling of 73 credits and a daily total of 219 credits.",
+      "sources": [
+        "S6"
+      ],
+      "draft_index": 1,
+      "support_status": "automated_supported"
+    }
+  ],
+  "flagged": [],
+  "checks": [
+    {
+      "claim_index": 0,
+      "status": "supported",
+      "reasons": [
+        "The local model accepted the selected evidence as support."
+      ],
+      "quotes": [
+        {
+          "citation": "S6",
+          "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+        }
+      ],
+      "checker": "local_model_plus_deterministic_guards"
+    }
+  ],
+  "coverage": {
+    "status": "issues_flagged",
+    "findings": [
+      {
+        "kind": "possible_conflict",
+        "reason": "The answer cites S6 (Harbor Cooperative) for Amber service ceilings but ignores S8 (Cedar Network), which establishes a different balance ceiling of 320 credits for verified accounts. Since the question asks about 'Amber' specifically, and S6 defines Amber ceilings while S8 defines a general 'balance ceiling' without specifying the service tier, the applicability of S8 to 'Amber' is unclear. The answer does not distinguish whether the 'balance ceiling' in S8 applies to Amber or if it supersedes the specific Amber limits in S6.",
+        "quotes": [
+          {
+            "citation": "S6",
+            "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+          },
+          {
+            "citation": "S8",
+            "quote": "Cedar Network bulletin: The balance ceiling is 320 credits for verified accounts only. Issued 3 January 2024."
+          }
+        ]
+      },
+      {
+        "kind": "scope_unclear",
+        "reason": "The question asks for 'eligibility', but the provided evidence (S6.1) only states that ceilings apply to 'verified business accounts'. It does not explicitly define the eligibility criteria or process for becoming a 'verified business account' within the Harbor manual context, nor does it clarify if other entity types are eligible under different conditions.",
+        "quotes": [
+          {
+            "citation": "S6",
+            "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+          }
+        ]
+      }
+    ],
+    "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+  },
+  "timing": {
+    "total_seconds": 4.313,
+    "budget_seconds": 120.0,
+    "stages": [
+      {
+        "stage": "retrieval",
+        "seconds": 0.0
+      },
+      {
+        "stage": "claim_support",
+        "seconds": 0.75
+      },
+      {
+        "stage": "coverage",
+        "seconds": 3.563
+      }
+    ],
+    "model_calls": [
+      {
+        "stage": "claim_support",
+        "status": "completed",
+        "timeout_seconds": 12.0,
+        "prompt_tokens": 387,
+        "output_tokens": 31,
+        "load_seconds": 0.002,
+        "prompt_seconds": 0.168,
+        "decode_seconds": 0.483,
+        "done_reason": "stop",
+        "seconds": 0.75
+      },
+      {
+        "stage": "coverage",
+        "status": "completed",
+        "timeout_seconds": 15.0,
+        "prompt_tokens": 663,
+        "output_tokens": 243,
+        "load_seconds": 0.002,
+        "prompt_seconds": 0.247,
+        "decode_seconds": 3.202,
+        "done_reason": "stop",
+        "seconds": 3.563
+      }
+    ]
+  },
+  "expected_supported": true,
+  "expected_findings": false,
+  "seconds": 4.313,
+  "citation_ids_resolve": null,
+  "answer_characters": null
+}

@@ -1,0 +1,113 @@
+{
+  "settings": {
+    "id": 1,
+    "enabled": 1,
+    "interval_hours": 12
+  },
+  "last_run": {
+    "id": "7503c036fdf948f8a6a8823efd8046ca",
+    "started": 1795798597.671638,
+    "status": "failed",
+    "finished": "2026-11-27T16:56:39.204717+00:00"
+  },
+  "next_check_epoch": 1795841797.671638,
+  "sources": [
+    {
+      "product": "upi",
+      "label": "UPI",
+      "url": "https://www.npci.org.in/circulars/upi",
+      "last_attempt": "2026-11-27T16:56:37.817510+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "rupay",
+      "label": "RuPay",
+      "url": "https://www.npci.org.in/circulars/rupay",
+      "last_attempt": "2026-11-27T16:56:37.936841+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "aeps",
+      "label": "AePS",
+      "url": "https://www.npci.org.in/circulars/aeps",
+      "last_attempt": "2026-11-27T16:56:38.054740+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "bhim-aadhaar",
+      "label": "BHIM Aadhaar",
+      "url": "https://www.npci.org.in/circulars/bhim-aadhaar",
+      "last_attempt": "2026-11-27T16:56:38.154710+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "cts",
+      "label": "CTS",
+      "url": "https://www.npci.org.in/circulars/cts",
+      "last_attempt": "2026-11-27T16:56:38.266452+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "e-kyc-setu-system",
+      "label": "e-KYC Setu",
+      "url": "https://www.npci.org.in/circulars/e-kyc-setu-system",
+      "last_attempt": "2026-11-27T16:56:38.384999+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "e-rupi",
+      "label": "e-RUPI",
+      "url": "https://www.npci.org.in/circulars/e-rupi",
+      "last_attempt": "2026-11-27T16:56:38.494033+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "imps",
+      "label": "IMPS",
+      "url": "https://www.npci.org.in/circulars/imps",
+      "last_attempt": "2026-11-27T16:56:38.623152+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "nach",
+      "label": "NACH",
+      "url": "https://www.npci.org.in/circulars/nach",
+      "last_attempt": "2026-11-27T16:56:38.798130+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "netc",
+      "label": "NETC",
+      "url": "https://www.npci.org.in/circulars/netc",
+      "last_attempt": "2026-11-27T16:56:38.931435+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "nfs",
+      "label": "NFS",
+      "url": "https://www.npci.org.in/circulars/nfs",
+      "last_attempt": "2026-11-27T16:56:39.089729+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    },
+    {
+      "product": "others",
+      "label": "Others",
+      "url": "https://www.npci.org.in/circulars/others",
+      "last_attempt": "2026-11-27T16:56:39.204717+00:00",
+      "last_success": null,
+      "error": "ValueError: No recognised circular rows; empty or changed website is not a successful check"
+    }
+  ],
+  "schedule_note": "Scheduled while this app is running. Missed checks run after restart. Checks monitor listing metadata, not silent edits to PDF bytes at unchanged URLs."
+}

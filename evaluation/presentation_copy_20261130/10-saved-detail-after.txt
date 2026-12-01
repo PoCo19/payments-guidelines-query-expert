@@ -1,0 +1,161 @@
+Browser tab: 2, Title: "Saved work · NPCI Circular Intelligence", URL: "http://127.0.0.1:8765/work?kind=impact&id=e5c06ed7c9b84c3d8b8ef634804f7830".
+1 AXWebArea Saved work · NPCI Circular Intelligence, URL: 127.0.0.1:8765/work?kind=impact&id=e5c06ed7c9b84c3d8b8ef634804f7830
+	2 container product-navigation
+		3 link Description: NPCI Circular Intelligence home, Value: 127.0.0.1:8765/
+		4 text YOUR WORKSPACE
+		5 container Main navigation
+			6 link Description: Ask a question, Value: 127.0.0.1:8765/?view=explore
+			7 link Description: Understand a change, Value: 127.0.0.1:8765/work?kind=impact
+			8 link Description: Saved work, Value: 127.0.0.1:8765/work
+			9 link Description: Document library, Value: 127.0.0.1:8765/?view=library
+			10 link Description: Source updates, Value: 127.0.0.1:8765/?view=monitor
+			11 button (collapsed) Manage library & tools, Secondary Actions: Expand
+				12 text Manage library & tools
+			13 link Description: About this project, Value: 127.0.0.1:8765/?view=about
+		14 text  Runs on your computer
+		15 text Research backed by circulars
+	16 container
+		17 text WORKSPACE   /   
+		43 text Understand a change
+		19 text Saved on this computer
+		20 container workspace-heading
+			44 text UNDERSTAND A CHANGE
+			22 heading Understand what changed., Value: 1, ID: workflow-title
+				45 text Understand what changed.
+			24 button Choose documents, ID: new-work
+			46 text Compare circulars to understand changes, conditions and dates.
+			26 container flow-strip
+				27 text 1   Choose documents 2   Confirm comparison 3   Read the change summary
+		47 container work-detail
+			48 text CHANGE SUMMARY
+			49 heading Compare the biometric transaction limit and retained authentication conditions in OC226A and OC226., Value: 2, ID: work-title
+				50 text Compare the biometric transaction limit and retained authentication conditions in OC226A and OC226.
+			51 button Close, ID: close-detail
+			52 text Evidence or settings changed — sign-off needs revalidation · Updated Oct 27, 2026, 11:24 PM
+			53 text Sources or model settings changed. Regenerate the answer and check its evidence before reuse; any previous sign-off needs revalidation.
+			54 button (collapsed) Request scope & selected documents, Secondary Actions: Expand
+				55 text Request scope & selected documents
+			56 button Regenerate summary, ID: generate-work
+			57 button Export with evidence, ID: export-work
+			58 button (collapsed) Organise, Secondary Actions: Expand
+				59 text Organise
+			60 container
+				61 heading Change summary, Value: 3, ID: findings-title
+					62 text Change summary
+				63 text Edited by an analyst
+				64 text This answer may be incomplete. Evidence checks found a possible gap in support, scope or qualifications; inspect the sources and the details below.
+				65 text This answer was edited. Automated checks refer to the generated version; the edits have not been automatically rechecked.
+				66 text Based on the selected sources. A requirement absent from the newer document is not automatically unchanged or withdrawn. Effective dates need explicit source support.
+				67 container draft-preview
+					68 container
+						69 text OC226A enhances the per-transaction limit for On-Device Biometric Authentication in UPI from ₹5,000 to ₹10,000 effective 07th August 2026. 
+						70 button Read source S1
+						71 text OC226 initially introduced the On-Device biometric authentication facility with a per-transaction limit of Rs. 5,000 and stated that this limit would be reviewed in due course based on performance and evaluation. 
+						72 button Read source S10
+						73 text OC226A states that all existing validations, compliance requirements, specifications, and regulatory guidelines shall continue to remain fully applicable after the limit enhancement. 
+						74 button Read source S1
+					75 content list
+						76 container
+							77 AXListMarker • 
+							78 text OC226 requires UPI Applications / PSP Banks and Issuer Banks to ensure explicit customer consent is obtained with customers having the ability to opt out at any time for the additional authentication methods. 
+							79 button Read source S9
+						80 container
+							81 AXListMarker • 
+							82 text OC226 mandates that a fresh consent be obtained after each device binding operation before allowing further transactions. 
+							83 button Read source S13
+						84 container
+							85 AXListMarker • 
+							86 text OC226 requires Issuer Banks to disable the biometric method for all UPI Applications in case of changes or resets to the UPI PIN, declining transactions until a fresh consent is captured. 
+							87 button Read source S15
+						88 container
+							89 AXListMarker • 
+							90 text OC226 requires UPI Applications / PSP Banks to ensure key rotation operation is undertaken before one year of biometric enablement. 
+							91 button Read source S16
+						92 container
+							93 AXListMarker • 
+							94 text OC226 requires UPI Applications / PSP Banks to mark the customer as inactive for this method if no transactions are performed within ninety days through this method, activating only upon customer confirmation. 
+							95 button Read source S17
+					96 text Automated support checks passed for the displayed claims. Evidence check details are available below.
+				97 button (collapsed) Edit the answer, Secondary Actions: Expand
+					98 text Edit the answer
+			99 button (collapsed) Internal notes (optional), Secondary Actions: Expand
+				100 text Internal notes (optional)
+			101 button (collapsed) Revise the request, Secondary Actions: Expand
+				102 text Revise the request
+			103 button (collapsed) Human sign-off (optional), Secondary Actions: Expand
+				104 text Human sign-off (optional)
+			105 button (collapsed) History, Secondary Actions: Expand
+				106 text History
+			107 container
+				108 heading Supporting evidence, Value: 3
+					109 text Supporting evidence
+				110 text Select a citation to inspect its source.
+				111 container work-evidence
+					112 button (collapsed) S1 · Enhancement of Transaction Limit for On-Device Biometric Authentication in UPI, Secondary Actions: Expand
+						113 text S1
+						114 text  · Enhancement of Transaction Limit for On-Device Biometric Authentication in UPI
+					115 button (collapsed) S2 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						116 text S2
+						117 text  · Introduction of Additional Authentication methods in UPI
+					118 button (collapsed) S3 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						119 text S3
+						120 text  · Introduction of Additional Authentication methods in UPI
+					121 button (collapsed) S4 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						122 text S4
+						123 text  · Introduction of Additional Authentication methods in UPI
+					124 button (collapsed) S5 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						125 text S5
+						126 text  · Introduction of Additional Authentication methods in UPI
+					127 button (collapsed) S6 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						128 text S6
+						129 text  · Introduction of Additional Authentication methods in UPI
+					130 button (collapsed) S7 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						131 text S7
+						132 text  · Introduction of Additional Authentication methods in UPI
+					133 button (collapsed) S8 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						134 text S8
+						135 text  · Introduction of Additional Authentication methods in UPI
+					136 button (collapsed) S9 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						137 text S9
+						138 text  · Introduction of Additional Authentication methods in UPI
+					139 button (collapsed) S10 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						140 text S10
+						141 text  · Introduction of Additional Authentication methods in UPI
+					142 button (collapsed) S11 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						143 text S11
+						144 text  · Introduction of Additional Authentication methods in UPI
+					145 button (collapsed) S12 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						146 text S12
+						147 text  · Introduction of Additional Authentication methods in UPI
+					148 button (collapsed) S13 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						149 text S13
+						150 text  · Introduction of Additional Authentication methods in UPI
+					151 button (collapsed) S14 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						152 text S14
+						153 text  · Introduction of Additional Authentication methods in UPI
+					154 button (collapsed) S15 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						155 text S15
+						156 text  · Introduction of Additional Authentication methods in UPI
+					157 button (collapsed) S16 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						158 text S16
+						159 text  · Introduction of Additional Authentication methods in UPI
+					160 button (collapsed) S17 · Introduction of Additional Authentication methods in UPI, Secondary Actions: Expand
+						161 text S17
+						162 text  · Introduction of Additional Authentication methods in UPI
+				163 heading Answer checks, Value: 3
+					164 text Answer checks
+				165 text Automated checks; not a guarantee of accuracy.
+				166 container review-summary
+					167 text The answer may be incomplete. Inspect the evidence limitations.
+					168 text Possible evidence gaps or conflicting qualifications found.
+					169 text Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.
+					170 text Research entity was not specified. Source-specific applicability must remain explicit in the answer.
+					171 text Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld by these checks.
+					172 text Citation IDs are validated. Whether each citation supports its claim still requires review.
+					173 text The answer may omit a material qualification or contain an unresolved difference in scope. Open Technical diagnostics for the evidence-check findings.
+				174 button (collapsed) Technical diagnostics, Secondary Actions: Expand
+					175 text Technical diagnostics
+		41 button (collapsed) Source coverage & system status, Secondary Actions: Expand
+			42 text Source coverage & system status
+
+The focused UI element is 49 heading Compare the biometric transaction limit and retained authentication conditions in OC226A and OC226., Value: 2, ID: work-title

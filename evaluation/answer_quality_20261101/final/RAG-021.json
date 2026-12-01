@@ -1,0 +1,1653 @@
+{
+  "id": "RAG-021",
+  "kind": "query",
+  "group": "additional_real",
+  "request": {
+    "mode": "generate",
+    "method": "hybrid",
+    "rerank": true,
+    "answer_style": "auto",
+    "query": "Which secondary-user segments qualify for full-delegation linking under OC 201A?"
+  },
+  "result": {
+    "answer_blocks": [
+      {
+        "type": "paragraph",
+        "claims": [
+          {
+            "text": "Under OC 201A, secondary users qualify for full-delegation linking if they are identified as a family member (Child/Parent/Spouse/Sibling/Other Family Member) or a Domestic or Small Business Employee.",
+            "sources": [
+              "S2"
+            ],
+            "draft_index": 1,
+            "support_status": "automated_supported"
+          }
+        ]
+      }
+    ],
+    "answer_style": "auto",
+    "formatting_source": "model_layout",
+    "flagged_claims": [
+      {
+        "text": "Additionally, IoT devices and software profiles such as Smart glasses, watches, TVs, and AI Profiles may qualify for full-delegation linking under the framework extended by OC 201B.",
+        "sources": [
+          "S5"
+        ],
+        "draft_index": 2,
+        "support_status": "uncertain",
+        "review_reasons": [
+          "The specific scope (AI) is not established by the circular explicitly named in this claim. Attribute this rule to a source that actually states it."
+        ]
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S2",
+            "quote": "1. Primary User via the Primary Payer PSP shall identify that the Secondary User to whom the delegation is being provided is from specific segments — viz., a family member (Child/ Parent/ Spouse/ Sibling/ Other Family Member) or Domestic or Small Business Employee"
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 1,
+        "status": "uncertain",
+        "reasons": [
+          "The specific scope (AI) is not established by the circular explicitly named in this claim. Attribute this rule to a source that actually states it."
+        ],
+        "quotes": [],
+        "checker": "local_model_plus_deterministic_guards"
+      }
+    ],
+    "mode": "generate",
+    "retrieval_trace": {
+      "route": "clause",
+      "scope": "related",
+      "seed_chunk_ids": [
+        "2025-OC-201A:p1:v3c1",
+        "2025-OC-201A:p1:v3c2",
+        "2024-OC-201:p2:v3c5",
+        "2025-OC-201B:p2:v3c11",
+        "2025-OC-201B:p1:v3c1",
+        "2025-OC-201B:p1:v3c5"
+      ],
+      "included_chunk_ids": [
+        "2025-OC-201A:p1:v3c1",
+        "2025-OC-201A:p1:v3c2",
+        "2024-OC-201:p2:v3c5",
+        "2025-OC-201B:p2:v3c11",
+        "2025-OC-201B:p1:v3c1",
+        "2025-OC-201B:p1:v3c5",
+        "2025-OC-201A:p1:v3c3",
+        "2024-OC-201:p2:v3c6",
+        "2024-OC-201:p2:v3c4",
+        "2025-OC-201B:p2:v3c12",
+        "2025-OC-201B:p2:v3c10",
+        "2025-OC-201B:p1:v3c2",
+        "2025-OC-201B:p1:v3c4",
+        "2025-OC-201B:p1:v3c6"
+      ],
+      "evidence_characters": 10170,
+      "character_budget": 18000,
+      "max_reference_hops": 1,
+      "notes": [
+        "Research entity was not specified. Source-specific applicability must remain explicit in the answer."
+      ],
+      "document_coverage": {},
+      "requested_circulars": [
+        "201A"
+      ],
+      "reranker": {
+        "enabled": true,
+        "model": "Xenova/ms-marco-MiniLM-L-6-v2@a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+        "candidate_count": 64,
+        "elapsed_ms": 887
+      },
+      "candidate_stages": {
+        "before_rerank": [
+          "2025-OC-201A:p1:v3c2",
+          "2025-OC-201A:p1:v3c1",
+          "2024-OC-201:p2:v3c5",
+          "2024-OC-201:p2:v3c1",
+          "2025-OC-201A:p1:v3c3",
+          "2025-OC-201A:p1:v3c4",
+          "2025-OC-201A:p1:v3c5",
+          "2024-OC-201:p1:v3c5",
+          "2024-OC-201:p1:v3c2",
+          "2024-OC-201:p2:v3c4",
+          "2024-OC-201:p1:v3c7",
+          "2024-OC-201:p1:v3c1",
+          "2024-OC-201:p2:v3c3",
+          "2025-OC-201B:p2:v3c11",
+          "2024-OC-201:p1:v3c3",
+          "2025-OC-201B:p1:v3c1",
+          "2024-OC-201:p2:v3c6",
+          "2024-OC-201:p2:v3c2",
+          "2025-OC-201B:p2:v3c7",
+          "2025-OC-201B:p1:v3c7",
+          "2024-OC-201:p2:v3c9",
+          "2025-OC-201B:p2:v3c3",
+          "2024-OC-201:p1:v3c4",
+          "2024-OC-201:p1:v3c6",
+          "2025-OC-201B:p2:v3c10",
+          "2023-UPI-182:p2:v3c2",
+          "2025-OC-201B:p2:v3c8",
+          "2024-OC-201:p2:v3c8",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c5",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c4",
+          "npci-source-97c6f6c2a9c4d6eb3a4dc7d4:p1:v3c4",
+          "npci-source-277b49020744b6856217a4dd:p1:v3c1",
+          "2024-OC-201:p2:v3c7",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c3",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c7",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c6",
+          "2026-OC-227A:p2:v3c2",
+          "2025-OC-201B:p2:v3c13",
+          "2025-OC-201B:p2:v3c5",
+          "npci-source-2ffbcb8ad231542144c9ef78:p3:v3c11",
+          "2025-OC-201B:p1:v3c5",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c2",
+          "npci-source-97c6f6c2a9c4d6eb3a4dc7d4:p1:v3c3",
+          "npci-source-97c6f6c2a9c4d6eb3a4dc7d4:p1:v3c5",
+          "npci-source-c77af2bf3f2cc45e30f79ed4:p33:v3c1",
+          "npci-source-449151d97a1dfabe9512d74c:p1:v3c1",
+          "npci-source-449151d97a1dfabe9512d74c:p2:v3c1",
+          "npci-source-449151d97a1dfabe9512d74c:p3:v3c2",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p12:v3c7",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c1",
+          "npci-source-6d4cf90923d2d931a69f3e28:p1:v3c4",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p15:v3c2",
+          "rbi:ppi:2026-09-30:p1:v3c27",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p12:v3c5",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p12:v3c6",
+          "npci-source-311a177fcf285ffb4855bbe2:p3:v3c1",
+          "npci-source-449151d97a1dfabe9512d74c:p3:v3c1",
+          "2025-OC-201B:p2:v3c12",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p19:v3c2",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p12:v3c3",
+          "npci-source-194ee6a7b761d591a48562f4:p3:v3c3",
+          "2026-OC-128A:p1:v3c2",
+          "2025-OC-224:p2:v3c3",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p9:v3c1"
+        ],
+        "after_rerank": [
+          "2025-OC-201A:p1:v3c1",
+          "2025-OC-201A:p1:v3c2",
+          "2025-OC-201B:p2:v3c11",
+          "2025-OC-201B:p1:v3c1",
+          "2024-OC-201:p2:v3c5",
+          "2024-OC-201:p1:v3c1",
+          "2025-OC-201B:p1:v3c5",
+          "2024-OC-201:p2:v3c1",
+          "2025-OC-201A:p1:v3c4",
+          "2025-OC-201B:p2:v3c7",
+          "2025-OC-201A:p1:v3c5",
+          "2024-OC-201:p1:v3c7",
+          "2025-OC-201B:p2:v3c3",
+          "2025-OC-201A:p1:v3c3",
+          "2025-OC-201B:p1:v3c7",
+          "2024-OC-201:p2:v3c3",
+          "2024-OC-201:p1:v3c5",
+          "2025-OC-201B:p2:v3c8",
+          "2025-OC-201B:p2:v3c10",
+          "2024-OC-201:p1:v3c2",
+          "2025-OC-201B:p2:v3c13",
+          "2024-OC-201:p2:v3c4",
+          "2025-OC-201B:p2:v3c5",
+          "2025-OC-201B:p2:v3c12",
+          "2024-OC-201:p2:v3c8",
+          "npci-source-449151d97a1dfabe9512d74c:p1:v3c1",
+          "2024-OC-201:p2:v3c2",
+          "2024-OC-201:p2:v3c7",
+          "2024-OC-201:p2:v3c6",
+          "2024-OC-201:p1:v3c4",
+          "2024-OC-201:p1:v3c6",
+          "2024-OC-201:p1:v3c3",
+          "2026-OC-128A:p1:v3c2",
+          "npci-source-449151d97a1dfabe9512d74c:p3:v3c2",
+          "2024-OC-201:p2:v3c9",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c7",
+          "2026-OC-227A:p2:v3c2",
+          "npci-source-449151d97a1dfabe9512d74c:p3:v3c1",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c1",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p9:v3c1",
+          "npci-source-449151d97a1dfabe9512d74c:p2:v3c1",
+          "2023-UPI-182:p2:v3c2",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c5",
+          "npci-source-194ee6a7b761d591a48562f4:p3:v3c3",
+          "npci-source-c77af2bf3f2cc45e30f79ed4:p33:v3c1",
+          "npci-source-6d4cf90923d2d931a69f3e28:p1:v3c4",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c4",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c6",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c2",
+          "npci-source-277b49020744b6856217a4dd:p1:v3c1",
+          "npci-source-97c6f6c2a9c4d6eb3a4dc7d4:p1:v3c4",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p12:v3c5",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p12:v3c6",
+          "npci-source-afe30d953e4d5eb682f49179:p1:v3c3",
+          "npci-source-97c6f6c2a9c4d6eb3a4dc7d4:p1:v3c5",
+          "npci-source-2ffbcb8ad231542144c9ef78:p3:v3c11",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p15:v3c2",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p12:v3c7",
+          "npci-source-97c6f6c2a9c4d6eb3a4dc7d4:p1:v3c3",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p12:v3c3",
+          "rbi:ppi:2026-09-30:p1:v3c27",
+          "npci-source-362ef2dfa6a6f0d10320cf0f:p19:v3c2",
+          "npci-source-311a177fcf285ffb4855bbe2:p3:v3c1",
+          "2025-OC-224:p2:v3c3"
+        ],
+        "protected_seed_ids": [
+          "2025-OC-201A:p1:v3c1",
+          "2025-OC-201A:p1:v3c2",
+          "2024-OC-201:p2:v3c5"
+        ],
+        "topic_query": "Which secondary-user segments qualify for full-delegation linking under  ?",
+        "table_focus_ids": [],
+        "phase_focus_ids": [],
+        "overview_change_ids": [],
+        "phase_companion_ids": []
+      },
+      "retrieval_seed_policy": "balanced",
+      "research_policy": "publisher_neutral_v2",
+      "followup_query": null,
+      "query_plan": {
+        "query": "Which secondary-user segments qualify for full-delegation linking under OC 201A?",
+        "entity": "",
+        "entity_basis": "unspecified",
+        "requested_aspects": [
+          "requirements"
+        ],
+        "product_filter": null,
+        "issue_date_cutoff": null,
+        "selected_document_ids": [],
+        "focus_terms": [
+          "201a",
+          "full-delegation",
+          "linking",
+          "oc",
+          "qualify",
+          "secondary-user",
+          "segments",
+          "under"
+        ],
+        "note": "Entity is research context, not an automatic legal-applicability decision. Unknown metadata stays eligible."
+      },
+      "evidence_map": [
+        {
+          "citation": "S1",
+          "document_id": "2025-OC-201A",
+          "title": "Introduction of UPI Circle – Delegated Payments for secondary users – Full Delegation Additional Requirements",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "definitions",
+            "limits",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2025-07-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S2",
+          "document_id": "2025-OC-201A",
+          "title": "Introduction of UPI Circle – Delegated Payments for secondary users – Full Delegation Additional Requirements",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-07-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S3",
+          "document_id": "2024-OC-201",
+          "title": "Introduction of “UPI Circle” – Delegated Payments for secondary users",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2024-08-13",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S4",
+          "document_id": "2025-OC-201B",
+          "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S5",
+          "document_id": "2025-OC-201B",
+          "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "definitions",
+            "limits",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S6",
+          "document_id": "2025-OC-201B",
+          "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S7",
+          "document_id": "2025-OC-201A",
+          "title": "Introduction of UPI Circle – Delegated Payments for secondary users – Full Delegation Additional Requirements",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-07-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S8",
+          "document_id": "2024-OC-201",
+          "title": "Introduction of “UPI Circle” – Delegated Payments for secondary users",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2024-08-13",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S9",
+          "document_id": "2024-OC-201",
+          "title": "Introduction of “UPI Circle” – Delegated Payments for secondary users",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2024-08-13",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S10",
+          "document_id": "2025-OC-201B",
+          "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "definitions"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S11",
+          "document_id": "2025-OC-201B",
+          "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S12",
+          "document_id": "2025-OC-201B",
+          "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S13",
+          "document_id": "2025-OC-201B",
+          "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "adjacent_context"
+        },
+        {
+          "citation": "S14",
+          "document_id": "2025-OC-201B",
+          "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-08",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "adjacent_context"
+        }
+      ],
+      "aspect_coverage": [
+        {
+          "aspect": "requirements",
+          "label": "Requirements",
+          "citations": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "S9",
+            "S10",
+            "S11",
+            "S12",
+            "S13",
+            "S14"
+          ],
+          "status": "passages_found"
+        }
+      ],
+      "coverage_basis": "Heuristic passage labels; finding a passage does not prove completeness or legal applicability.",
+      "graph_context": {
+        "status": "not_applicable",
+        "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+        "topics": [],
+        "max_hops": 2,
+        "max_graph_chunks": 12,
+        "relationships": [],
+        "expected_anchor_ids": [],
+        "source_gaps": [],
+        "cautions": [],
+        "review_status": "proposed_ai_assisted",
+        "limitation": "Proposed links guide source retrieval only. No automatic supersession or current-applicability decision."
+      }
+    },
+    "sources": [
+      {
+        "id": "2025-OC-201A:p1:v3c1",
+        "document_id": "2025-OC-201A",
+        "page": 1,
+        "text": "aR asset apart rrr NATIONAL PAYMENTS CORPORATION OF INDIA NPCI/UPI/OC/201A/2025-26 8\" July 2025 To, UPI Member Banks, PSP’s and Third-Party App Providers Dear Sir/Madam, Subject: Addendum to NPCI/UPI/2024-25/0C201 - Introduction of “UPI Circle” - Delegated Payments for secondary users — Full Delegation Additional Requirements With reference to UPI operating circular NPCI/UPI/2024-25/0C201 dated 13'\" August 2024, NPCI has introduced “UPI Circle - Delegated Payments for secondary users”. Under Full Delegation Framework, the Primary User authorizes the Secondary User to initiate and complete UPI transactions as per defined monthly spend limits. For Full Delegation Framework, the following additional guidelines need to be adhered to during the linking process by the Primary User for the Secondary User:",
+        "title": "Introduction of UPI Circle – Delegated Payments for secondary users – Full Delegation Additional Requirements",
+        "circular_number": "201A",
+        "series": "UPI",
+        "issue_date": "2025-07-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_A_FY_2025_26_Introduction_of_UPI_Circle_Delegated_Payments_for_secondary_users_Full_Delegation_Additional_Requirements_ba7e414c1a.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 93,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 114,
+        "section_id": "2025-OC-201A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2025-OC-201A:p1:v3c2",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "primary_user",
+          "secondary_user"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03252,
+        "citation": "S1",
+        "rerank_score": 3.29475,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "definitions",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "2025-OC-201A:p1:v3c2",
+        "document_id": "2025-OC-201A",
+        "page": 1,
+        "text": "1. Primary User via the Primary Payer PSP shall identify that the Secondary User to whom the delegation is being provided is from specific segments — viz., a family member (Child/ Parent/ Spouse/ Sibling/ Other Family Member) or Domestic or Small Business Employee",
+        "title": "Introduction of UPI Circle – Delegated Payments for secondary users – Full Delegation Additional Requirements",
+        "circular_number": "201A",
+        "series": "UPI",
+        "issue_date": "2025-07-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_A_FY_2025_26_Introduction_of_UPI_Circle_Delegated_Payments_for_secondary_users_Full_Delegation_Additional_Requirements_ba7e414c1a.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 93,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 114,
+        "end_word": 157,
+        "section_id": "2025-OC-201A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201A:p1:v3c1",
+        "next_chunk_id": "2025-OC-201A:p1:v3c3",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "payer_psp",
+          "primary_user",
+          "secondary_user"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03252,
+        "citation": "S2",
+        "rerank_score": 2.89252,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2024-OC-201:p2:v3c5",
+        "document_id": "2024-OC-201",
+        "page": 2,
+        "text": "9. Members shall ensure that during the cooling period — first 24 hours, a daily transaction limit of ₹5000 shall be prescribed after successful linking of primary and their secondary user for both full and partial delegation",
+        "title": "Introduction of “UPI Circle” – Delegated Payments for secondary users",
+        "circular_number": "201",
+        "series": "UPI",
+        "issue_date": "2024-08-13",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_FY_24_25_Introduction_of_UPI_Circle_Delegated_Payments_for_secondary_users_cf6799f126.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 94,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "source_corrections": [
+          "bootstrap-003",
+          "bootstrap-004",
+          "bootstrap-005"
+        ],
+        "start_word": 71,
+        "end_word": 108,
+        "section_id": "2024-OC-201:s0",
+        "section_heading": "Document opening",
+        "clause_label": "9.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-201:p2:v3c4",
+        "next_chunk_id": "2024-OC-201:p2:v3c6",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "secondary_user"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.0315,
+        "citation": "S3",
+        "rerank_score": 1.14034,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "limits"
+        ]
+      },
+      {
+        "id": "2025-OC-201B:p2:v3c11",
+        "document_id": "2025-OC-201B",
+        "page": 2,
+        "text": "6. Secondary Apps and Secondary PSPs shall ensure that a user can accept delegation for loT device app/ software from only one Primary UPI App.",
+        "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+        "circular_number": "201B",
+        "series": "UPI",
+        "issue_date": "2025-10-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 92,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 289,
+        "end_word": 314,
+        "section_id": "2025-OC-201B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "6.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201B:p2:v3c10",
+        "next_chunk_id": "2025-OC-201B:p2:v3c12",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02636,
+        "citation": "S4",
+        "rerank_score": 2.07958,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-201B:p1:v3c1",
+        "document_id": "2025-OC-201B",
+        "page": 1,
+        "text": "NPCI/UPI/OC-201B/2025-26 8\" October 2025 To: Members - Unified Payment Interface (UPI) Dear Sir/Madam, Subject: Addendumto NPCI/UPI/2024-25/0C 201- Introduction of loT devices & software on UPI Circle With reference to’UPI operating circular NPC!/UPI/2024-25/201 dated 13° August 2024, NPCI has introduced “UPI Circle — Delegated Payments for secondary users’. Under this feature, any UPI user can authorize and delegate payments to a trusted secondary user for performing UP! transactions using any primary UPI App. UPI Circle is now extended to loT (Internet of Things) devices & software profiles wherein a UPI user can link and delegate payments to their loTs Devices & Software profiles like Smart glasses, watch, TV, Al Profiles (initially for limited users in CUG), etc. under the ‘Full Delegation’ framework as per defined monthly limits and security guidelines. It may be noted that debit transactions using loT shall be only initiated by explicit user action. Members are required to ensure the guidelines below are followed: General guidelines applicable to all participating members:",
+        "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+        "circular_number": "201B",
+        "series": "UPI",
+        "issue_date": "2025-10-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 163,
+        "section_id": "2025-OC-201B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2025-OC-201B:p1:v3c2",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app",
+          "secondary_user"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02601,
+        "citation": "S5",
+        "rerank_score": 1.87399,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "definitions",
+          "limits",
+          "changes"
+        ]
+      },
+      {
+        "id": "2025-OC-201B:p1:v3c5",
+        "document_id": "2025-OC-201B",
+        "page": 1,
+        "text": "4. Members shall ensure that only NPCI permitted loT devices/software are allowed to be linked as secondary.",
+        "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+        "circular_number": "201B",
+        "series": "UPI",
+        "issue_date": "2025-10-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 258,
+        "end_word": 275,
+        "section_id": "2025-OC-201B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "4.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201B:p1:v3c4",
+        "next_chunk_id": "2025-OC-201B:p1:v3c6",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.01711,
+        "citation": "S6",
+        "rerank_score": 0.69046,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-201A:p1:v3c3",
+        "document_id": "2025-OC-201A",
+        "page": 1,
+        "text": "2. Primary Payer PSP shall share additional details (Document Type and Document ID number) of the Secondary User to the Secondary Payer PSP and the Issuer Bank",
+        "title": "Introduction of UPI Circle – Delegated Payments for secondary users – Full Delegation Additional Requirements",
+        "circular_number": "201A",
+        "series": "UPI",
+        "issue_date": "2025-07-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_A_FY_2025_26_Introduction_of_UPI_Circle_Delegated_Payments_for_secondary_users_Full_Delegation_Additional_Requirements_ba7e414c1a.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 93,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 157,
+        "end_word": 184,
+        "section_id": "2025-OC-201A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201A:p1:v3c2",
+        "next_chunk_id": "2025-OC-201A:p1:v3c4",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "payer_psp",
+          "issuer_bank",
+          "secondary_user"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S7",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2025-OC-201A",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2024-OC-201:p2:v3c6",
+        "document_id": "2024-OC-201",
+        "page": 2,
+        "text": "10. Members shall ensure that the Primary user have visibility of transactions performed by secondary users on their UPI App and bank account statement",
+        "title": "Introduction of “UPI Circle” – Delegated Payments for secondary users",
+        "circular_number": "201",
+        "series": "UPI",
+        "issue_date": "2024-08-13",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_FY_24_25_Introduction_of_UPI_Circle_Delegated_Payments_for_secondary_users_cf6799f126.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 94,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "source_corrections": [
+          "bootstrap-003",
+          "bootstrap-004",
+          "bootstrap-005"
+        ],
+        "start_word": 108,
+        "end_word": 132,
+        "section_id": "2024-OC-201:s0",
+        "section_heading": "Document opening",
+        "clause_label": "10.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-201:p2:v3c5",
+        "next_chunk_id": "2024-OC-201:p2:v3c7",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app",
+          "primary_user",
+          "secondary_user"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S8",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2024-OC-201",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2024-OC-201:p2:v3c4",
+        "document_id": "2024-OC-201",
+        "page": 2,
+        "text": "8. Existing UPI limits shall be applicable in case of partial delegation",
+        "title": "Introduction of “UPI Circle” – Delegated Payments for secondary users",
+        "circular_number": "201",
+        "series": "UPI",
+        "issue_date": "2024-08-13",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_FY_24_25_Introduction_of_UPI_Circle_Delegated_Payments_for_secondary_users_cf6799f126.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 94,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "source_corrections": [
+          "bootstrap-003",
+          "bootstrap-004",
+          "bootstrap-005"
+        ],
+        "start_word": 59,
+        "end_word": 71,
+        "section_id": "2024-OC-201:s0",
+        "section_heading": "Document opening",
+        "clause_label": "8.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-201:p2:v3c3",
+        "next_chunk_id": "2024-OC-201:p2:v3c5",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S9",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2024-OC-201",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits"
+        ]
+      },
+      {
+        "id": "2025-OC-201B:p2:v3c12",
+        "document_id": "2025-OC-201B",
+        "page": 2,
+        "text": "7. Secondary PSP Bank, loT device App/ software shall ensure the security of payment and user data, and implement adequate security measures & controls. This shall be ensured through NPC defined process including documeniation on data flows, prescribed data localization guidelines and security reporting.",
+        "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+        "circular_number": "201B",
+        "series": "UPI",
+        "issue_date": "2025-10-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 92,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 314,
+        "end_word": 358,
+        "section_id": "2025-OC-201B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "7.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201B:p2:v3c11",
+        "next_chunk_id": "2025-OC-201B:p2:v3c13",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S10",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2025-OC-201B",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "definitions"
+        ]
+      },
+      {
+        "id": "2025-OC-201B:p2:v3c10",
+        "document_id": "2025-OC-201B",
+        "page": 2,
+        "text": "5. Secondary Apps shall ensure that same mobile number is used for user profile and UPI circle registration.",
+        "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+        "circular_number": "201B",
+        "series": "UPI",
+        "issue_date": "2025-10-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 92,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 271,
+        "end_word": 289,
+        "section_id": "2025-OC-201B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "5.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201B:p2:v3c9",
+        "next_chunk_id": "2025-OC-201B:p2:v3c11",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S11",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2025-OC-201B",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-201B:p1:v3c2",
+        "document_id": "2025-OC-201B",
+        "page": 1,
+        "text": "1. Members shall adhere to RBI guidelines on ‘Harmonization of Turn Around Time (TAT) and customer compensation for failed transactions using authorized Payment Systems’ dated September 20, 2019, as amended from time to time.",
+        "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+        "circular_number": "201B",
+        "series": "UPI",
+        "issue_date": "2025-10-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 163,
+        "end_word": 197,
+        "section_id": "2025-OC-201B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201B:p1:v3c1",
+        "next_chunk_id": "2025-OC-201B:p1:v3c3",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S12",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2025-OC-201B",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "changes"
+        ]
+      },
+      {
+        "id": "2025-OC-201B:p1:v3c4",
+        "document_id": "2025-OC-201B",
+        "page": 1,
+        "text": "3. Reconciliation process shall be as per the existing UP! guidelines. A new purpose code ‘BH’ is introduced in the existing UPI raw file to identify these transactions and settlements respectively. Additional raw file with secondary details, shall be shared with Primary PSP, Secondary PSP and Issuer Bank.",
+        "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+        "circular_number": "201B",
+        "series": "UPI",
+        "issue_date": "2025-10-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 210,
+        "end_word": 258,
+        "section_id": "2025-OC-201B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "3.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201B:p1:v3c3",
+        "next_chunk_id": "2025-OC-201B:p1:v3c5",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S13",
+        "retrieval_reason": "adjacent_context",
+        "via_document_id": "2025-OC-201B",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-201B:p1:v3c6",
+        "document_id": "2025-OC-201B",
+        "page": 1,
+        "text": "5. Only domestic P2M transactions shall be permitted.",
+        "title": "Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle",
+        "circular_number": "201B",
+        "series": "UPI",
+        "issue_date": "2025-10-08",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201B",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 275,
+        "end_word": 283,
+        "section_id": "2025-OC-201B:s0",
+        "section_heading": "Document opening",
+        "clause_label": "5.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-201B:p1:v3c5",
+        "next_chunk_id": "2025-OC-201B:p1:v3c7",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S14",
+        "retrieval_reason": "adjacent_context",
+        "via_document_id": "2025-OC-201B",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Under OC 201A, secondary users qualify for full-delegation linking if they are identified as a family member (Child/Parent/Spouse/Sibling/Other Family Member) or a Domestic or Small Business Employee.",
+        "sources": [
+          "S2"
+        ],
+        "draft_index": 1,
+        "support_status": "automated_supported"
+      }
+    ],
+    "warnings": [
+      "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+      "Research entity was not specified. Source-specific applicability must remain explicit in the answer.",
+      "Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld for review.",
+      "1 of 2 draft claims were withheld. The remaining statements may not fully answer your question; inspect the sources and review details.",
+      "Citation IDs are validated. Whether each citation supports its claim still requires review.",
+      "The answer may omit a material qualification or contain an unresolved difference in scope. Inspect the evidence review below."
+    ],
+    "answer": "Partial draft — some statements were withheld during support checks.",
+    "abstained": false,
+    "claim_repairs": [
+      {
+        "original": {
+          "text": "Additionally, IoT devices and software profiles such as Smart glasses, watches, TVs, and AI Profiles may qualify for full-delegation linking under the framework extended by OC 201B.",
+          "sources": [
+            "S5"
+          ],
+          "draft_index": 2,
+          "support_status": "uncertain",
+          "review_reasons": [
+            "The specific scope (AI) is not established by the circular explicitly named in this claim. Attribute this rule to a source that actually states it."
+          ]
+        },
+        "status": "rejected",
+        "evidence_citations": [
+          "S5",
+          "S1",
+          "S3",
+          "S4",
+          "S6",
+          "S10"
+        ],
+        "candidate": {
+          "text": "The rule regarding AI Profiles qualifying for full-delegation linking is established by circular 201B, not 201A. Under the Full Delegation Framework introduced in NPCI/UPI/OC-201B/2025-26 dated 8th October 2025, eligible secondary-user segments include IoT devices and software profiles such as smart glasses, watches, TVs, and AI Profiles.",
+          "sources": [
+            "S5"
+          ],
+          "draft_index": 2
+        },
+        "checks": [
+          {
+            "claim_index": 0,
+            "status": "uncertain",
+            "reasons": [
+              "The specific scope (AI) is not established by the circular explicitly named in this claim. Attribute this rule to a source that actually states it."
+            ],
+            "quotes": [],
+            "checker": "local_model_plus_deterministic_guards"
+          }
+        ]
+      }
+    ],
+    "central_answer_status": "retained",
+    "response_status": "incomplete",
+    "coverage_check": {
+      "status": "issues_flagged",
+      "findings": [
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer cites S2 to list qualifying segments (family members, Domestic/Small Business Employees). However, the provided evidence for S2 (excerpt S2.1) explicitly lists these segments but does not mention 'IoT devices & software' as a qualifying segment for full-delegation linking under OC 201A. Evidence S5.1 from document 201B states that UPI Circle is extended to IoT devices/software profiles under the 'Full Delegation' framework. Since the question specifically asks about 'OC 201A', and the answer omits the IoT segment which appears in a related addendum (OC 201B) but not explicitly in the text of OC 201A provided in S2, there is an omission regarding whether IoT devices qualify under OC 201A specifically or only under the broader scope including 201B.",
+          "evidence_ids": [
+            "S2.1",
+            "S5.1"
+          ],
+          "quotes": [
+            {
+              "citation": "S2",
+              "quote": "1. Primary User via the Primary Payer PSP shall identify that the Secondary User to whom the delegation is being provided is from specific segments — viz., a family member (Child/ Parent/ Spouse/ Sibling/ Other Family Member) or Domestic or Small Business Employee"
+            },
+            {
+              "citation": "S5",
+              "quote": "NPCI/UPI/OC-201B/2025-26 8\" October 2025 To: Members - Unified Payment Interface (UPI) Dear Sir/Madam, Subject: Addendumto NPCI/UPI/2024-25/0C 201- Introduction of loT devices & software on UPI Circle With reference to’UPI operating circular NPC!/UPI/2024-25/201 dated 13° August 2024, NPCI has introduced “UPI Circle — Delegated Payments for secondary users’. Under this feature, any UPI user can authorize and delegate payments to a trusted secondary user for performing UP! transactions using any primary UPI App. UPI Circle is now extended to loT (Internet of Things) devices & software profiles wherein a UPI user can link and delegate payments to their loTs Devices & Software profiles like Smart glasses, watch, TV, Al Profiles (initially for limited users in CUG), etc. under the ‘Full Delegation’ framework as per defined monthly limits and security guidelines. It may be noted that debit transactions using loT shall be only initiated by explicit user action. Members are required to ensure the guidelines below are followed: General guidelines applicable to all participating members:"
+            }
+          ]
+        }
+      ],
+      "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+    },
+    "elapsed_ms": 12016,
+    "timing": {
+      "total_seconds": 12.016,
+      "budget_seconds": 120.0,
+      "stages": [
+        {
+          "stage": "retrieval",
+          "seconds": 0.016
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.015
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.078
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.031
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.937
+        },
+        {
+          "stage": "generation",
+          "seconds": 4.0
+        },
+        {
+          "stage": "claim_support",
+          "seconds": 2.782
+        },
+        {
+          "stage": "coverage",
+          "seconds": 4.125
+        }
+      ],
+      "model_calls": [
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 34,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.015
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.016
+        },
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 39,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.031
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.016
+        },
+        {
+          "stage": "generation",
+          "status": "completed",
+          "timeout_seconds": 60.0,
+          "prompt_tokens": 6010,
+          "output_tokens": 149,
+          "load_seconds": 0.002,
+          "prompt_seconds": 1.907,
+          "decode_seconds": 1.961,
+          "done_reason": "stop",
+          "seconds": 4.0
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 464,
+          "output_tokens": 31,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.202,
+          "decode_seconds": 0.427,
+          "done_reason": "stop",
+          "seconds": 0.797
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 1498,
+          "output_tokens": 108,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.511,
+          "decode_seconds": 1.412,
+          "done_reason": "stop",
+          "seconds": 1.985
+        },
+        {
+          "stage": "coverage",
+          "status": "completed",
+          "timeout_seconds": 15.0,
+          "prompt_tokens": 3601,
+          "output_tokens": 219,
+          "load_seconds": 0.002,
+          "prompt_seconds": 1.175,
+          "decode_seconds": 2.87,
+          "done_reason": "stop",
+          "seconds": 4.125
+        }
+      ]
+    }
+  },
+  "seconds": 12.016,
+  "citation_ids_resolve": true,
+  "answer_characters": 200
+}

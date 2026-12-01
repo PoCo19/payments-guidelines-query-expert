@@ -1,0 +1,442 @@
+Browser tab: 2, Title: "NPCI Circular Intelligence", URL: "http://127.0.0.1:8765/?view=library".
+1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=library
+	2 container product-navigation
+		3 link Description: NPCI Circular Intelligence home, Value: 127.0.0.1:8765/
+		4 text YOUR WORKSPACE
+		5 container Main navigation
+			6 button Ask a question
+			7 link Description: Understand a change, Value: 127.0.0.1:8765/work?kind=impact
+			8 link Description: Saved work, Value: 127.0.0.1:8765/work
+			9 button Document library
+			10 button Source updates
+			11 button (collapsed) Manage library & tools, Secondary Actions: Expand
+				12 text Manage library & tools
+			13 button About this project
+		14 text  Runs on your computer
+		15 text Research backed by circulars
+	16 container
+		17 container
+			18 text WORKSPACE /
+			19 text Document library
+		20 text  Local AI assistant
+		21 container library
+			22 text EXPLORE THE CIRCULARS
+			23 heading Document library, Value: 1
+				24 text Document library
+			25 text Find a circular, inspect its source, or select documents for a summary or comparison. Unavailable documents remain listed for reference.
+			26 container library-form
+				27 container
+					28 text SEARCH CIRCULARS
+					29 text field (settable) SEARCH CIRCULARS, ID: library-query
+				30 container
+					31 text PRODUCT
+					32 pop up button (collapsed, settable) PRODUCT, Value: All products, ID: library-product, Secondary Actions: Expand
+						33 menu
+							34 (selected) All products
+							35 AePS
+							36 BHIM Aadhaar
+							37 CTS
+							38 IMPS
+							39 NACH
+							40 NETC
+							41 NFS
+							42 Others
+							43 Product Compliance
+							44 RuPay
+							45 UPI
+							46 e-KYC Setu
+							47 e-RUPI
+				48 container
+					49 text FISCAL YEAR
+					50 pop up button (collapsed, settable) FISCAL YEAR, Value: All fiscal years, ID: library-year, Secondary Actions: Expand
+						51 menu
+							52 (selected) All fiscal years
+							53 2026-27
+							54 2025-26
+							55 2024-25
+							56 2023-24
+							57 2022-23
+							58 2021-22
+							59 2020-21
+							60 2019-20
+							61 2018-19
+							62 2017-18
+							63 2016-17
+							64 2015-16
+							65 2014-15
+							66 2013-14
+							67 2012-13
+							68 2011-12
+							69 2010-11
+							70 2009-10
+				71 container
+					72 text AVAILABILITY
+					73 pop up button (collapsed, settable) AVAILABILITY, Value: All entries, ID: availability, Secondary Actions: Expand
+						74 menu
+							75 (selected) All entries
+							76 attachment not extracted
+							77 Cancelled
+							78 Text available
+							79 extraction failed
+							80 needs source review
+							81 No public PDF
+							82 Download failed
+				83 button Search library
+			84 text 1826 entries · sorted by issue date · unknown dates appear last
+			85 container library-list
+				86 container
+					87 text UPI
+					88 text OC 186A
+					89 heading Enhancement - UPI Tap & Pay on Point of Sale (PoS), Value: 3
+						90 text Enhancement - UPI Tap & Pay on Point of Sale (PoS)
+					91 text 2026-09-10 Text available
+					92 button Open ↗
+				93 container
+					94 text UPI
+					95 text OC 227A
+					96 heading Addendum to UPI OC 227 – “MyUPI” - AI powered support for UPI payments (UPI HELP 2.0), Value: 3
+						97 text Addendum to UPI OC 227 – “MyUPI” - AI powered support for UPI payments (UPI HELP 2.0)
+					98 text 2026-09-10 Text available
+					99 button Open ↗
+				100 container
+					101 text UPI
+					102 text OC 229A
+					103 heading ISD GSTIN (Input Service Distributor) Option in UPI URCS Back-office system, Value: 3
+						104 text ISD GSTIN (Input Service Distributor) Option in UPI URCS Back-office system
+					105 text 2026-08-24 Text available
+					106 button Open ↗
+				107 container
+					108 text UPI
+					109 text OC 115F
+					110 heading Addendum to OC NPCI/UPI/OC-115E/2024-25 on the Numeric UPI ID, Value: 3
+						111 text Addendum to OC NPCI/UPI/OC-115E/2024-25 on the Numeric UPI ID
+					112 text 2026-07-30 Text available
+					113 button Open ↗
+				114 container
+					115 text UPI
+					116 text OC 235
+					117 heading Value: 3, Revision of Turnaround Time (TAT) for Responding to Fraud and Wrong Credit Chargebacks in URCS Back Office System
+						118 text Revision of Turnaround Time (TAT) for Responding to Fraud and Wrong Credit Chargebacks in URCS Back Office System
+					119 text 2026-07-16 Text available
+					120 button Open ↗
+				121 container
+					122 text UPI
+					123 text OC 226A
+					124 heading Enhancement of Transaction Limit for On-Device Biometric Authentication in UPI, Value: 3
+						125 text Enhancement of Transaction Limit for On-Device Biometric Authentication in UPI
+					126 text 2026-07-03 Text available
+					127 button Open ↗
+				128 container
+					129 text UPI
+					130 text OC 128A
+					131 heading Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution, Value: 3
+						132 text Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution
+					133 text 2026-07-03 Text available
+					134 button Open ↗
+				135 container
+					136 text UPI
+					137 text OC 100B
+					138 heading Addendum to Mandatory Brand Guidelines for BHIM UPI Merchant QR, Value: 3
+						139 text Addendum to Mandatory Brand Guidelines for BHIM UPI Merchant QR
+					140 text 2026-06-05 Text available
+					141 button Open ↗
+				142 container
+					143 text UPI
+					144 text OC 234
+					145 heading Safeguarding User Information in UPI, Value: 3
+						146 text Safeguarding User Information in UPI
+					147 text 2026-06-05 Text available
+					148 button Open ↗
+				149 container
+					150 text Product Compliance
+					151 text OC PCOMP-001
+					152 heading Initiation of Self-Attestation of Members/Participants for F.Y.2026-27, Value: 3
+						153 text Initiation of Self-Attestation of Members/Participants for F.Y.2026-27
+					154 text 2026-05-07 Text available
+					155 button Open ↗
+				156 container
+					157 text UPI
+					158 text OC 177A
+					159 heading Addendum to UPI Global Acceptance Limits and Country Code Enablement, Value: 3
+						160 text Addendum to UPI Global Acceptance Limits and Country Code Enablement
+					161 text 2026-04-29 Text available
+					162 button Open ↗
+				163 container
+					164 text UPI
+					165 text OC 208C
+					166 heading (Addendum to OC 208, 208A & 208B) - Implementation of NRP & PRD process & arbitration guidelines, Value: 3
+						167 text (Addendum to OC 208, 208A & 208B) - Implementation of NRP & PRD process & arbitration guidelines
+					168 text 2026-04-23 Text available
+					169 button Open ↗
+				170 container
+					171 text UPI
+					172 text OC 232
+					173 heading Classification of MCC for Gift Card Voucher Purchase Transactions, Value: 3
+						174 text Classification of MCC for Gift Card Voucher Purchase Transactions
+					175 text 2026-04-17 Text available
+					176 button Open ↗
+				177 container
+					178 text UPI
+					179 text OC 229
+					180 heading Implementation of ISD-GSTIN (Input Service distributor) option in URCS back-office system., Value: 3
+						181 text Implementation of ISD-GSTIN (Input Service distributor) option in URCS back-office system.
+					182 text 2025-11-12 Text available
+					183 button Open ↗
+				184 container
+					185 text UPI
+					186 text OC 222A
+					187 heading Addendum segregation of UPI settlement cycles for Auth and disputes transactions., Value: 3
+						188 text Addendum segregation of UPI settlement cycles for Auth and disputes transactions.
+					189 text 2025-10-29 Text available
+					190 button Open ↗
+				191 container
+					192 text UPI
+					193 text OC 228
+					194 heading Enhancement in UPI Single Block Multiple Debits (UPI Reserve Pay), Value: 3
+						195 text Enhancement in UPI Single Block Multiple Debits (UPI Reserve Pay)
+					196 text 2025-10-08 Text available
+					197 button Open ↗
+				198 container
+					199 text UPI
+					200 text OC 227
+					201 heading Introduction of “UPI HELP” – a pilot an AI powered support for UPI payments, Value: 3
+						202 text Introduction of “UPI HELP” – a pilot an AI powered support for UPI payments
+					203 text 2025-10-08 Text available
+					204 button Open ↗
+				205 container
+					206 text UPI
+					207 text OC 201B
+					208 heading Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle, Value: 3
+						209 text Addendum to NPCI/UPI/2024-25/OC 201– Introduction of IoT devices & software on UPI Circle
+					210 text 2025-10-08 Text available
+					211 button Open ↗
+				212 container
+					213 text UPI
+					214 text OC 226
+					215 heading Introduction of Additional Authentication methods in UPI, Value: 3
+						216 text Introduction of Additional Authentication methods in UPI
+					217 text 2025-10-07 Text available
+					218 button Open ↗
+				219 container
+					220 text UPI
+					221 text OC 225
+					222 heading Enabling Cash Withdrawal through MicroATM using UPI at Business Correspondent (BC) touch points, Value: 3
+						223 text Enabling Cash Withdrawal through MicroATM using UPI at Business Correspondent (BC) touch points
+					224 text 2025-10-07 Text available
+					225 button Open ↗
+				226 container
+					227 text UPI
+					228 text OC 224
+					229 heading Introduction of Multi-Signatory Accounts of UPI, Value: 3
+						230 text Introduction of Multi-Signatory Accounts of UPI
+					231 text 2025-10-07 Text available
+					232 button Open ↗
+				233 container
+					234 text UPI
+					235 text OC 223
+					236 heading Enhancement of UPI Autopay, Value: 3
+						237 text Enhancement of UPI Autopay
+					238 text 2025-10-07 Text available
+					239 button Open ↗
+				240 container
+					241 text UPI
+					242 text OC 222
+					243 heading Segregation of UPI settlement cycles for Auth and disputes transactions, Value: 3
+						244 text Segregation of UPI settlement cycles for Auth and disputes transactions
+					245 text 2025-09-12 Text available
+					246 button Open ↗
+				247 container
+					248 text UPI
+					249 text OC 221
+					250 heading Implementation of L5C compliance penalty in URCS for lite L5 transactions, Value: 3
+						251 text Implementation of L5C compliance penalty in URCS for lite L5 transactions
+					252 text 2025-09-12 Text available
+					253 button Open ↗
+				254 container
+					255 text UPI
+					256 text OC 185B
+					257 heading Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI, Value: 3
+						258 text Addendum to OC 185A -Implementation of higher per transaction limit for specific categories in UPI
+					259 text 2025-08-28 Text available
+					260 button Open ↗
+				261 container
+					262 text UPI
+					263 text OC 208B
+					264 heading Addendum to OC – 208A Implementation of NRP & PRD process & arbitration guidelines, Value: 3
+						265 text Addendum to OC – 208A Implementation of NRP & PRD process & arbitration guidelines
+					266 text 2025-08-01 Text available
+					267 button Open ↗
+				268 container
+					269 text UPI
+					270 text OC 220
+					271 heading Discontinuing the service of UPI Collect Request for Person to Person (P2P) transactions, Value: 3
+						272 text Discontinuing the service of UPI Collect Request for Person to Person (P2P) transactions
+					273 text 2025-07-29 Text available
+					274 button Open ↗
+				275 container
+					276 text UPI
+					277 text OC 171A
+					278 heading Addendum to OC - 171 Operating Circular for Pre-Sanctioned Credit Lines at Banks through UPI, Value: 3
+						279 text Addendum to OC - 171 Operating Circular for Pre-Sanctioned Credit Lines at Banks through UPI
+					280 text 2025-07-10 Text available
+					281 button Open ↗
+				282 container
+					283 text UPI
+					284 text OC 201A
+					285 heading Value: 3, Introduction of UPI Circle – Delegated Payments for secondary users – Full Delegation Additional Requirements
+						286 text Introduction of UPI Circle – Delegated Payments for secondary users – Full Delegation Additional Requirements
+					287 text 2025-07-08 Text available
+					288 button Open ↗
+				289 container
+					290 text UPI
+					291 text OC 217
+					292 heading Value: 3, Adoption of Standardized, Validated and Exclusive UPI IDs for Payment Collection by SEBI Registered Intermediaries from Investor through UPI
+						293 text Adoption of Standardized, Validated and Exclusive UPI IDs for Payment Collection by SEBI Registered Intermediaries from Investor through UPI
+					294 text 2025-07-03 Text available
+					295 button Open ↗
+				296 container
+					297 text UPI
+					298 text OC 208A
+					299 heading Addendum to OC - 208 Implementation of NRP & PRD process & arbitration guidelines, Value: 3
+						300 text Addendum to OC - 208 Implementation of NRP & PRD process & arbitration guidelines
+					301 text 2025-06-30 Text available
+					302 button Open ↗
+				303 container
+					304 text Product Compliance
+					305 text OC PCOMP-001
+					306 heading Initiation of Self-Attestation of Members/Participants for F.Y. 2025-26, Value: 3
+						307 text Initiation of Self-Attestation of Members/Participants for F.Y. 2025-26
+					308 text 2025-06-26 Text available
+					309 button Open ↗
+				310 container
+					311 text UPI
+					312 text OC 184B
+					313 heading Addendum to OC – 184 Modification in UPI chargeback rules and procedures, Value: 3
+						314 text Addendum to OC – 184 Modification in UPI chargeback rules and procedures
+					315 text 2025-06-26 Text available
+					316 button Open ↗
+				317 container
+					318 text UPI
+					319 text OC 216
+					320 heading UPI lite raw data file version 4.0, Value: 3
+						321 text UPI lite raw data file version 4.0
+					322 text 2025-06-06 Text available
+					323 button Open ↗
+				324 container
+					325 text UPI
+					326 text OC 39A
+					327 heading Value: 3, Handling of Deemed Approval (Deemed Acceptance or DA) status in UPI for P2M transaction where Acquiring PSP and Merchant Bank are the same.
+						328 text Handling of Deemed Approval (Deemed Acceptance or DA) status in UPI for P2M transaction where Acquiring PSP and Merchant Bank are the same.
+					329 text 2025-05-26 Text available
+					330 button Open ↗
+				331 container
+					332 text UPI
+					333 text OC 215A
+					334 heading Guidelines on usage of UPI APIs, Value: 3
+						335 text Guidelines on usage of UPI APIs
+					336 text 2025-05-21 Text available
+					337 button Open ↗
+				338 container
+					339 text UPI
+					340 text OC 215
+					341 heading Streamlining the initiation of Check Transaction in UPI and misuse of APIs, Value: 3
+						342 text Streamlining the initiation of Check Transaction in UPI and misuse of APIs
+					343 text 2025-04-26 Text available
+					344 button Open ↗
+				345 container
+					346 text UPI
+					347 text OC 214
+					348 heading Reduction in response time of UPI Transaction, Value: 3
+						349 text Reduction in response time of UPI Transaction
+					350 text 2025-04-26 Text available
+					351 button Open ↗
+				352 container
+					353 text UPI
+					354 text OC 101A
+					355 heading Strengthening beneficiary name verification and display during UPI transactions, Value: 3
+						356 text Strengthening beneficiary name verification and display during UPI transactions
+					357 text 2025-04-24 Text available
+					358 button Open ↗
+				359 container
+					360 text UPI
+					361 text OC 76C
+					362 heading Value: 3, Addendum to NPCI/UPI/2025-26/OC76 - Revision in transaction limits based on merchant & transactions type
+						363 text Addendum to NPCI/UPI/2025-26/OC76 - Revision in transaction limits based on merchant & transactions type
+					364 text 2025-04-08 Text available
+					365 button Open ↗
+				366 container
+					367 text UPI
+					368 text OC 141D
+					369 heading Compliance Addendum to OC 141 series, Value: 3
+						370 text Compliance Addendum to OC 141 series
+					371 text 2025-04-02 Text available
+					372 button Open ↗
+				373 container
+					374 text UPI
+					375 text OC 206A
+					376 heading Addendum to OC 206 Implementation of Generic Good Faith Debit Adjustments, Value: 3
+						377 text Addendum to OC 206 Implementation of Generic Good Faith Debit Adjustments
+					378 text 2025-03-12 Text available
+					379 button Open ↗
+				380 container
+					381 text UPI
+					382 text OC 184A
+					383 heading Addendum to OC 184 Modification in UPI chargeback rules and procedures, Value: 3
+						384 text Addendum to OC 184 Modification in UPI chargeback rules and procedures
+					385 text 2025-03-12 Text available
+					386 button Open ↗
+				387 container
+					388 text UPI
+					389 text OC 115E
+					390 heading Addendum to circular on the Numeric UPI ID resolution, Value: 3
+						391 text Addendum to circular on the Numeric UPI ID resolution
+					392 text 2025-03-03 Text available
+					393 button Open ↗
+				394 container
+					395 text UPI
+					396 text OC 169A
+					397 heading Addendum to Enhancement in UPI LITE Limits, Value: 3
+						398 text Addendum to Enhancement in UPI LITE Limits
+					399 text 2025-02-27 Text available
+					400 button Open ↗
+				401 container
+					402 text UPI
+					403 text OC 138B
+					404 heading Addendum to Introduction of UPI LITE, Value: 3
+						405 text Addendum to Introduction of UPI LITE
+					406 text 2025-02-21 Text available
+					407 button Open ↗
+				408 container
+					409 text UPI
+					410 text OC 213
+					411 heading Auto Acceptance & Rejection of Chargeback, Value: 3
+						412 text Auto Acceptance & Rejection of Chargeback
+					413 text 2025-02-10 Text available
+					414 button Open ↗
+				415 container
+					416 text UPI
+					417 text OC 212
+					418 heading Guidelines on Merchant Acquiring in UPI by Co-operative Banks, Value: 3
+						419 text Guidelines on Merchant Acquiring in UPI by Co-operative Banks
+					420 text 2025-01-29 Text available
+					421 button Open ↗
+				422 container
+					423 text UPI
+					424 text OC 193C
+					425 heading Addendum to OC 193 - compliance to UPI technical specifications – TRAN ID, Value: 3
+						426 text Addendum to OC 193 - compliance to UPI technical specifications – TRAN ID
+					427 text 2025-01-09 Text available
+					428 button Open ↗
+				429 container
+					430 text UPI
+					431 text OC 211
+					432 heading Reset Password Process for URCS, Value: 3
+						433 text Reset Password Process for URCS
+					434 text 2025-01-06 Text available
+					435 button Open ↗
+			436 button (disabled) Previous page, ID: library-prev
+			437 text Page 1 of 37
+			438 button Next page, ID: library-next
+		439 text NPCI CIRCULAR INTELLIGENCE Capstone project ·  Current sources: NPCI.
+
+The focused UI element is 1 AXWebArea NPCI Circular Intelligence, URL: 127.0.0.1:8765/?view=library

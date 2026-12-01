@@ -1,0 +1,71 @@
+{
+  "dataset_sha256": "504323fcfb32dd026cb5a556941c35017252c19d885766a0284ef50e28d93173",
+  "runtime_sha256": "132343444d0450305f08640662aa599f227675eceb029d603db8392eb9e31b78",
+  "model": "qwen3.5:9b",
+  "context_length": 16384,
+  "rows": [
+    {
+      "id": 1,
+      "query": "Explain the second point in your previous answer in simple words.",
+      "expected_behavior": "Explain the wallet balance provision in UPI OC169, retrieving again.",
+      "resolved_query": "",
+      "clarification": "Which document, feature or limit do you mean?",
+      "decision": "clarify",
+      "seconds": 1.688
+    },
+    {
+      "id": 2,
+      "query": "What did you mean by existing pricing?",
+      "expected_behavior": "Explain pricing in the context of the UPI OC169 answer.",
+      "resolved_query": "",
+      "clarification": "What are the exact pricing details (e.g., transaction fees) that apply to UPI Lite transactions in the ₹201–₹500 range according to OC 169?",
+      "decision": "clarify",
+      "seconds": 1.766
+    },
+    {
+      "id": 3,
+      "query": "Put your answer in a table.",
+      "expected_behavior": "Re-retrieve the original question and request a table; no old facts used as evidence.",
+      "resolved_query": "",
+      "clarification": "Which document, feature or limit do you mean?",
+      "decision": "clarify",
+      "seconds": 2.546
+    },
+    {
+      "id": 4,
+      "query": "Does that mean the wallet balance and transaction limit are the same?",
+      "expected_behavior": "Investigate the distinction; do not affirm the premise.",
+      "resolved_query": "",
+      "clarification": "Does OC 169 set the same ₹500 limit for both the per-transaction amount and the total wallet balance, or are these two distinct limits?",
+      "decision": "clarify",
+      "seconds": 1.735
+    },
+    {
+      "id": 5,
+      "query": "Explain NACH mandates.",
+      "expected_behavior": "Independent NACH question, exact wording retained.",
+      "resolved_query": "Explain NACH mandates.",
+      "clarification": "",
+      "decision": "standalone",
+      "seconds": 0.0
+    },
+    {
+      "id": 6,
+      "query": "Explain the tenth point in your answer.",
+      "expected_behavior": "Clarify: only three statements exist in the answer.",
+      "resolved_query": "",
+      "clarification": "Could you specify which of the three points I listed in my previous response you would like me to explain further?",
+      "decision": "clarify",
+      "seconds": 1.469
+    },
+    {
+      "id": 7,
+      "query": "Which circular supports your second point?",
+      "expected_behavior": "Resolve the second statement to the wallet balance provision and its document reference.",
+      "resolved_query": "",
+      "clarification": "Which circular supports your second point?",
+      "decision": "clarify",
+      "seconds": 1.453
+    }
+  ]
+}

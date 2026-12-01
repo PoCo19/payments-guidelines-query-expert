@@ -6,6 +6,41 @@ table shapes remain the model checker's responsibility; no legal precedence is i
 import re
 from decimal import Decimal
 
+
+def referenced_introduction_issue(claim, sources):
+    """Narrow literal warning, not a general amendment/novelty classifier.
+
+    Shared three-word phrases tie an asserted introduction to a sentence that
+    attributes that point to another instruction. Explicit source introduction
+    wording takes this heuristic out of the way; semantic checking still runs.
+    Paraphrases without a literal match remain the model checker's responsibility.
+    """
+    novelty=r'\b(?:introduc(?:e[sd]?|ing)|new (?:rules?|conditions?|requirements?)|for the first time)\b'
+    sentences=lambda text:re.split(r'(?<=[.!?])\s+(?=[A-Z])|\n',text)
+    def positive(text):
+        return re.search(novelty,text,re.I) and not re.search(r'\b(?:not|never|no)\b[^.!?]{0,40}'+novelty,text,re.I)
+    ignored=set('a an the of for and or to from in on as per by with under it its '
+                'this that these those new old rule rules condition conditions '
+                'requirement requirements document source circular instruction '
+                'is are was were be been will shall must may have has had option set'.split())
+    def phrases(text):
+        words=re.findall(r'[a-z]+',text.lower())
+        return {tuple(words[i:i+3]) for i in range(len(words)-2)
+                if sum(len(w)>2 and w not in ignored for w in words[i:i+3])>=2}
+    evidence=[sentence for source in sources for sentence in sentences(source.get('text',''))]
+    reference=r'\b(?:as per|pursuant to|in accordance with|refers? to|follow(?:s|ing)? (?:the )?(?:existing|earlier|previous))\b'
+    document=r'\b(?:circular|instruction|policy|procedure|standard|bulletin|direction|notice|guideline|document|memo)s?\b'
+    for sentence in sentences(claim):
+        if not positive(sentence):continue
+        claimed=phrases(sentence)
+        for excerpt in evidence:
+            if not re.search(reference,excerpt,re.I) or not re.search(document,excerpt,re.I):continue
+            for shared in sorted(claimed & phrases(excerpt)):
+                if any(positive(other) and shared in phrases(other) for other in evidence):continue
+                return ("The claimed introduction overlaps a provision attributed to another instruction in the cited text "
+                        "('"+' '.join(shared)+"'); novelty is not established by that reference.")
+    return None
+
 AMOUNT=re.compile(r'(?:₹|\bRs\.?|\bINR)\s*(\d[\d,]*(?:\.\d+)?)\s*(lakh|lac|crore|million|billion)?|\b(\d[\d,]*(?:\.\d+)?)\s*(lakh|lac|crore|million|billion)\b',re.I)
 
 def monetary_values(text):

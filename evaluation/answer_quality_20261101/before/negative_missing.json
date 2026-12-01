@@ -1,0 +1,88 @@
+{
+  "id": "negative_missing",
+  "kind": "query",
+  "group": "negative",
+  "request": {
+    "mode": "generate",
+    "method": "hybrid",
+    "rerank": true,
+    "answer_style": "auto",
+    "query": "What new safeguards did UPI OC 141E introduce?"
+  },
+  "result": {
+    "answer_blocks": [],
+    "answer_style": "auto",
+    "formatting_source": "none",
+    "flagged_claims": [],
+    "claim_checks": [],
+    "mode": "generate",
+    "retrieval_trace": {
+      "route": "clause",
+      "scope": "related",
+      "seed_chunk_ids": [],
+      "included_chunk_ids": [],
+      "evidence_characters": 0,
+      "character_budget": 18000,
+      "max_reference_hops": 1,
+      "notes": [
+        "Circular reference is ambiguous. Choose a product/fiscal year or select the exact document in the library. No answer was attempted."
+      ],
+      "document_coverage": {},
+      "requested_circulars": [
+        "141E"
+      ],
+      "ambiguities": [
+        {
+          "id": "2026-OC-141E",
+          "series": "UPI",
+          "reference": "OC 141E",
+          "fiscal_year": "",
+          "title": "Please get in touch with your bank",
+          "availability": "no_public_pdf"
+        },
+        {
+          "id": "npci-source-1a9500100f9a3894520b3933",
+          "series": "UPI",
+          "reference": "Reference 141E",
+          "fiscal_year": "2026-27",
+          "title": "UPI | OC 141 E | FY 26-27 | Please get in touch with your bank",
+          "availability": "no_public_pdf"
+        }
+      ],
+      "reranker": {
+        "enabled": false,
+        "model": null,
+        "candidate_count": 0,
+        "elapsed_ms": 0
+      }
+    },
+    "sources": [],
+    "claims": [],
+    "warnings": [
+      "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+      "Circular reference is ambiguous. Choose a product/fiscal year or select the exact document in the library. No answer was attempted."
+    ],
+    "answer": "Choose the intended circular below, or narrow the product and fiscal year. This reference matches multiple records.",
+    "abstained": true,
+    "response_status": "clarification_needed",
+    "elapsed_ms": 0,
+    "timing": {
+      "total_seconds": 0.0,
+      "budget_seconds": 120.0,
+      "stages": [
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "generation",
+          "seconds": 0.0
+        }
+      ],
+      "model_calls": []
+    }
+  },
+  "seconds": 0.0,
+  "citation_ids_resolve": true,
+  "answer_characters": 0
+}

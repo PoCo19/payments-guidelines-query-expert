@@ -60,16 +60,16 @@ class LocalJobs:
         result.setdefault('elapsed_seconds',round(time.time()-result['started'],2))
         return result
 
-    def answer(self,payload):
+    def answer(self,payload,conversations=None):
         # Capture provenance alongside the job, not in the answer contract.
         request = copy.deepcopy(payload)
         record = {}
         def run(update):
             from work_items import snapshot
             engine = self.get_engine()
-            response = engine.answer(request)
+            response = conversations.answer(engine,request) if conversations and request.get('conversation_id') else engine.answer(request)
             if request.get('mode') == 'generate' and response.get('claims') and response.get('sources'):
-                record.update(research_request=request,research_snapshot=snapshot(engine,response))
+                record.update(research_request=dict(request,query=response.get('conversation',{}).get('resolved_query') or request['query']),research_snapshot=snapshot(engine,response))
             return response
         return self.start('Finding evidence',run,record)
 
@@ -91,6 +91,8 @@ class LocalJobs:
         item.setdefault('id','intake:'+key)
         item.setdefault('retrieved_on',dt.date.today().isoformat())
         pipeline.validate_item(item)
+        from npci_scope import validate_intake
+        validate_intake(pipeline.read(self.config_path), item)
         if 'original_pdf' in item or 'quality_reviews' in item:
             raise ValueError('Companion PDFs and page-specific quality acknowledgements use the reviewed command-line intake.')
         if item.get('revision_of') or item.get('expected_previous_sha256'):
@@ -143,7 +145,8 @@ class LocalJobs:
                 state=pipeline.read(directory)
                 if Path(state['active_config']).resolve()==self.config_path:
                     is_current=state['status']=='active' and pipeline.sha(self.config_path.read_bytes())==state.get('activated_config_sha256')
-                    results.append(dict(release=directory.parent.name,status=state['status'],can_rollback=is_current))
+                    scope_allowed=pipeline.read(self.config_path).get('source_scope')!='npci' or pipeline.read(directory.parent/'previous_config.json').get('source_scope')=='npci'
+                    results.append(dict(release=directory.parent.name,status=state['status'],can_rollback=is_current and scope_allowed))
             except (ValueError,KeyError,OSError):continue
         return results[:30]
 

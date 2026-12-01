@@ -1,0 +1,46 @@
+Browser tab: 2, Title: "Saved work · NPCI Circular Intelligence", URL: "http://127.0.0.1:8765/work".
+1 AXWebArea Saved work · NPCI Circular Intelligence, URL: 127.0.0.1:8765/work
+	2 container product-navigation
+		3 link Description: NPCI Circular Intelligence home, Value: 127.0.0.1:8765/
+		4 text YOUR WORKSPACE
+		5 container Main navigation
+			6 link Description: Ask a question, Value: 127.0.0.1:8765/?view=explore
+			7 link Description: Understand a change, Value: 127.0.0.1:8765/work?kind=impact
+			8 link Description: Saved work, Value: 127.0.0.1:8765/work
+			9 link Description: Document library, Value: 127.0.0.1:8765/?view=library
+			10 link Description: Source updates, Value: 127.0.0.1:8765/?view=monitor
+			11 button (collapsed) Manage library & tools, Secondary Actions: Expand
+				12 text Manage library & tools
+			13 link Description: About this project, Value: 127.0.0.1:8765/?view=about
+		14 text  Runs on your computer
+		15 text Research backed by circulars
+	16 container
+		17 text WORKSPACE   /   
+		18 text Saved work
+		19 text Saved on this computer
+		20 container workspace-heading
+			21 text SAVED WORK
+			22 heading Saved work, Value: 1, ID: workflow-title
+				23 text Saved work
+			24 button Ask a question, ID: new-work
+			25 text Reopen saved answers and change summaries to inspect sources, edit or export. Full conversations stay under Ask a question.
+		26 container saved-panel
+			27 heading Saved responses, Value: 2, ID: saved-title
+				28 text Saved responses
+			29 button Refresh, ID: refresh-work
+			30 container
+				31 text Search saved work
+				32 search text field (settable) Search saved work, ID: work-search
+			33 button (collapsed) Filter saved work, Secondary Actions: Expand
+				34 text Filter saved work
+			35 container work-list
+				36 button Compare the biometric transaction limit and retained authentication conditions in OC226A and OC226.
+				37 text Change summary · Updated Oct 27, 2026, 11:24 PM
+				38 text Evidence or settings changed — sign-off needs revalidation
+				39 button How does UPI OC128A change the treatment of response codes 59 and K1 compared with OC128?
+				40 text Saved answer · Updated Oct 27, 2026, 11:24 PM
+				41 text Evidence or settings changed — sign-off needs revalidation
+		42 button (collapsed) Source coverage & system status, Secondary Actions: Expand
+			43 text Source coverage & system status
+
+The focused UI element is 1 AXWebArea Saved work · NPCI Circular Intelligence, URL: 127.0.0.1:8765/work

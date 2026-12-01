@@ -1,0 +1,149 @@
+{
+  "id": "synthetic_table_valid",
+  "kind": "checker",
+  "group": "synthetic",
+  "kept": [
+    {
+      "text": "Verified business accounts using Amber have a single-payment ceiling of 73 credits and a daily total of 219 credits.",
+      "sources": [
+        "S6"
+      ],
+      "draft_index": 1,
+      "support_status": "automated_supported"
+    }
+  ],
+  "flagged": [],
+  "checks": [
+    {
+      "claim_index": 0,
+      "status": "supported",
+      "reasons": [
+        "The local model accepted the selected evidence as support."
+      ],
+      "quotes": [
+        {
+          "citation": "S6",
+          "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+        }
+      ],
+      "checker": "local_model_plus_deterministic_guards"
+    }
+  ],
+  "coverage": {
+    "status": "issues_flagged",
+    "findings": [
+      {
+        "kind": "possible_conflict",
+        "reason": "The answer cites S6 to state that Amber service ceilings apply to 'verified business accounts'. However, evidence S8 (from a different issuer, Cedar Network) states a balance ceiling of 320 credits applies to 'verified accounts only' without specifying 'business'. While the entities differ (Harbor vs. Cedar), the answer relies solely on S6 for Amber details. There is no direct conflict between Harbor's specific Amber rules and Cedar's general verified account rule because they are different issuers and scopes, but the answer does not address whether 'verified business accounts' is a subset of 'verified accounts' or if there are other account types excluded from the 73/219 limits in the Harbor manual itself beyond what is stated. The evidence S6 explicitly restricts the table to 'verified business accounts only', which matches the answer's claim, so no conflict exists within the provided Harbor evidence. However, the question asks for eligibility broadly; the answer only mentions 'verified business accounts' as eligible. If 'verified consumer accounts' or other types exist in the Harbor manual (not shown in S6), they might be ineligible, but this is an omission of scope rather than a conflict. Since no excerpt defines eligibility for non-business verified accounts, the answer's implication that *only* business accounts are eligible (or at least that these are the only ones with these specific ceilings) is supported by S6's explicit restriction. Thus, no factual error or conflict is demonstrable from the provided excerpts alone.",
+        "evidence_ids": [
+          "S6.1",
+          "S8.1"
+        ],
+        "quotes": [
+          {
+            "citation": "S6",
+            "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+          },
+          {
+            "citation": "S8",
+            "quote": "Cedar Network bulletin: The balance ceiling is 320 credits for verified accounts only. Issued 3 January 2024."
+          }
+        ]
+      },
+      {
+        "kind": "scope_unclear",
+        "reason": "The answer states 'Verified business accounts using Amber have a single-payment ceiling of 73 credits...' based on S6. Evidence S6.1 explicitly says 'These ceilings apply to verified business accounts only.' This implies other account types (e.g., consumer) are excluded from these specific limits or may not exist in this context. However, the question asks for 'eligibility' broadly. The answer does not clarify if there are other eligible entities (e.g., unverified accounts with different limits, or if 'business' is the only category). Since S6 restricts applicability to 'verified business accounts', the scope of eligibility is clearly limited to that group per the evidence. No conflict arises; the scope is defined by the excerpt. Therefore, this finding should be removed as it misinterprets 'scope_unclear'. The answer accurately reflects S6's restriction.",
+        "evidence_ids": [
+          "S6.1"
+        ],
+        "quotes": [
+          {
+            "citation": "S6",
+            "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+          }
+        ]
+      },
+      {
+        "kind": "possible_conflict",
+        "reason": "Evidence S8 from Cedar Network mentions a balance ceiling of 320 credits for 'verified accounts only' issued on 2024-01-03. The answer and evidence S6 discuss Harbor Cooperative's Amber service with ceilings of 73/219 credits for verified business accounts. These are different issuers (Harbor vs. Cedar) and potentially different services or contexts (service ceilings vs. balance ceiling). There is no incompatibility because they apply to different entities. The answer does not claim these are the same system. Thus, no conflict exists.",
+        "evidence_ids": [
+          "S6.1",
+          "S8.1"
+        ],
+        "quotes": [
+          {
+            "citation": "S6",
+            "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+          },
+          {
+            "citation": "S8",
+            "quote": "Cedar Network bulletin: The balance ceiling is 320 credits for verified accounts only. Issued 3 January 2024."
+          }
+        ]
+      },
+      {
+        "kind": "scope_unclear",
+        "reason": "The question asks for 'Amber service ceilings and eligibility'. The answer provides ceilings (73 single, 219 daily) and states eligibility as 'verified business accounts'. Evidence S6.1 confirms these ceilings apply to 'verified business accounts only'. This defines the scope of eligibility clearly within the Harbor manual context. No ambiguity exists in the provided excerpts regarding what accounts are eligible for these specific Amber limits. Therefore, no scope_unclear issue is present.",
+        "evidence_ids": [
+          "S6.1"
+        ],
+        "quotes": [
+          {
+            "citation": "S6",
+            "quote": "Harbor manual\n| Service | Single payment | Daily total |\n|---|---|---|\n| Amber | 73 credits | 219 credits |\n| Indigo | 91 credits | 364 credits |\nThese ceilings apply to verified business accounts only."
+          }
+        ]
+      }
+    ],
+    "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+  },
+  "timing": {
+    "total_seconds": 11.484,
+    "budget_seconds": 120.0,
+    "stages": [
+      {
+        "stage": "retrieval",
+        "seconds": 0.0
+      },
+      {
+        "stage": "claim_support",
+        "seconds": 0.766
+      },
+      {
+        "stage": "coverage",
+        "seconds": 10.718
+      }
+    ],
+    "model_calls": [
+      {
+        "stage": "claim_support",
+        "status": "completed",
+        "timeout_seconds": 12.0,
+        "prompt_tokens": 399,
+        "output_tokens": 31,
+        "load_seconds": 0.001,
+        "prompt_seconds": 0.187,
+        "decode_seconds": 0.466,
+        "done_reason": "stop",
+        "seconds": 0.766
+      },
+      {
+        "stage": "coverage",
+        "status": "completed",
+        "timeout_seconds": 15.0,
+        "prompt_tokens": 772,
+        "output_tokens": 807,
+        "load_seconds": 0.001,
+        "prompt_seconds": 0.236,
+        "decode_seconds": 10.39,
+        "done_reason": "stop",
+        "seconds": 10.718
+      }
+    ]
+  },
+  "expected_supported": true,
+  "expected_findings": false,
+  "seconds": 11.484,
+  "citation_ids_resolve": null,
+  "answer_characters": null
+}

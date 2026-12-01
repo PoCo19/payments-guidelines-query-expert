@@ -1,0 +1,2190 @@
+{
+  "id": "negative_false_premise",
+  "kind": "query",
+  "group": "negative",
+  "request": {
+    "mode": "generate",
+    "method": "hybrid",
+    "rerank": true,
+    "answer_style": "auto",
+    "query": "Does RBI require all UPI users to switch to biometric authentication?"
+  },
+  "result": {
+    "answer_blocks": [
+      {
+        "type": "paragraph",
+        "claims": [
+          {
+            "text": "RBI does not require all UPI users to switch to biometric authentication; instead, additional biometric methods are introduced as optional alternatives to the existing UPI PIN.",
+            "sources": [
+              "S9"
+            ],
+            "draft_index": 1,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "Users may continue to use existing authentication methods such as the UPI PIN while the new biometric options are available.",
+            "sources": [
+              "S9"
+            ],
+            "draft_index": 2,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "On-Device Biometric Authentication is introduced as an additional option in lieu of UPI PIN, not as a mandatory replacement for all users.",
+            "sources": [
+              "S2",
+              "S9"
+            ],
+            "draft_index": 3,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "Explicit customer consent must be obtained before enabling biometric authentication, and customers retain the ability to opt out at any time.",
+            "sources": [
+              "S4"
+            ],
+            "draft_index": 4,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "For UPI Lite transactions, it is recommended that users access the app with a passcode or device authentication (including biometrics) unless they have disabled such authentication, but this is not a universal mandate for all UPI users.",
+            "sources": [
+              "S14"
+            ],
+            "draft_index": 5,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "For secondary users in UPI Circle, app passcodes or biometrics are mandatory, but this applies specifically to that delegated payment context rather than all general UPI transactions.",
+            "sources": [
+              "S15"
+            ],
+            "draft_index": 6,
+            "support_status": "automated_supported"
+          }
+        ]
+      }
+    ],
+    "answer_style": "auto",
+    "formatting_source": "model_layout",
+    "flagged_claims": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S9",
+            "quote": "NATIONAL PAYMENTS: SEG eed pan | FORWPRD NPCI/UPI/OC-226/2025-26 7” October 2025 To, All UPI Member Issuer Banks, PSP Banks and UPI Applications Dear Sir/Madam, Subject: Introduction of Additional Authentication methods in UPI In the current UPI functionalities, one of the factors of authentication is implemented through the UPI PIN for transaction authentication (except UPI Lite and mandate execution) which is set using Aadhaar OTP or Debit Card credentials and Issuer OTP. We also refer to RBI circular RBI/2025-26/79 CO. DPSS. POLC. No. S 668 / 02-14-015 / 2025-2026 on Authentication mechanisms for digital payment transactions. To enhance customer experience, it has been decided to introduce additional authentication methods. These additional methods are optional for the user, and he/she may continue to use the existing methods. The following measures shall be introduced in UPI:"
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 1,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S9",
+            "quote": "NATIONAL PAYMENTS: SEG eed pan | FORWPRD NPCI/UPI/OC-226/2025-26 7” October 2025 To, All UPI Member Issuer Banks, PSP Banks and UPI Applications Dear Sir/Madam, Subject: Introduction of Additional Authentication methods in UPI In the current UPI functionalities, one of the factors of authentication is implemented through the UPI PIN for transaction authentication (except UPI Lite and mandate execution) which is set using Aadhaar OTP or Debit Card credentials and Issuer OTP. We also refer to RBI circular RBI/2025-26/79 CO. DPSS. POLC. No. S 668 / 02-14-015 / 2025-2026 on Authentication mechanisms for digital payment transactions. To enhance customer experience, it has been decided to introduce additional authentication methods. These additional methods are optional for the user, and he/she may continue to use the existing methods. The following measures shall be introduced in UPI:"
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 2,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S2",
+            "quote": "i. On-Device biometric authentication (fingerprint, face, etc) shall be introduced as an additional option in lieu of UPI PIN. ii. This facility shall initially be available for transactions up to Rs. 5,000. The limit shall be reviewed in due course based on performance and evaluation. Issuer Banks, PSP Banks and UPI Applications may implement the above functionalities/features in adherence to NPC] Documenis."
+          },
+          {
+            "citation": "S9",
+            "quote": "NATIONAL PAYMENTS: SEG eed pan | FORWPRD NPCI/UPI/OC-226/2025-26 7” October 2025 To, All UPI Member Issuer Banks, PSP Banks and UPI Applications Dear Sir/Madam, Subject: Introduction of Additional Authentication methods in UPI In the current UPI functionalities, one of the factors of authentication is implemented through the UPI PIN for transaction authentication (except UPI Lite and mandate execution) which is set using Aadhaar OTP or Debit Card credentials and Issuer OTP. We also refer to RBI circular RBI/2025-26/79 CO. DPSS. POLC. No. S 668 / 02-14-015 / 2025-2026 on Authentication mechanisms for digital payment transactions. To enhance customer experience, it has been decided to introduce additional authentication methods. These additional methods are optional for the user, and he/she may continue to use the existing methods. The following measures shall be introduced in UPI:"
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 3,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S4",
+            "quote": "2. UPI Applications / PSP Banks and Issuer Banks shall ensure explicit customer consent is obtained, with customers having the!ability to opt out at any time."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 4,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S14",
+            "quote": "2. The UPI Lite transactions shall be offered without AFA i.e. UPI PIN. However, it is recommended that the UPI App is accessed by the User with app passcode/device authentication (biometric, pattern, etc.) before performing the UPI Lite transaction, unless the User has disabled the app authentication."
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 5,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S15",
+            "quote": "2. UPI Apps shall ensure App passcode/ biometrics (finger/face), etc. mandatory for ail secondary users"
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      }
+    ],
+    "mode": "generate",
+    "retrieval_trace": {
+      "route": "clause",
+      "scope": "related",
+      "seed_chunk_ids": [
+        "2026-OC-226A:p1:v3c1",
+        "2025-OC-226:p2:v3c4",
+        "2025-OC-226:p2:v3c3",
+        "2025-OC-226:p1:v3c7",
+        "2025-OC-226:p2:v3c6",
+        "npci-source-5a8de8043d311df7f2560420:p2:v3c6",
+        "2024-OC-201:p1:v3c4"
+      ],
+      "included_chunk_ids": [
+        "2026-OC-226A:p1:v3c1",
+        "2025-OC-226:p1:v3c5",
+        "2025-OC-226:p2:v3c5",
+        "2025-OC-226:p2:v3c2",
+        "2025-OC-226:p2:v3c7",
+        "2025-OC-226:p1:v3c7",
+        "2025-OC-226:p2:v3c9",
+        "2025-OC-226:p2:v3c8",
+        "2025-OC-226:p1:v3c1",
+        "2025-OC-226:p1:v3c3",
+        "2025-OC-226:p2:v3c3",
+        "2025-OC-226:p2:v3c6",
+        "2025-OC-226:p2:v3c4",
+        "npci-source-5a8de8043d311df7f2560420:p2:v3c6",
+        "2024-OC-201:p1:v3c4",
+        "2025-OC-226:p2:v3c1",
+        "2025-OC-226:p1:v3c6",
+        "npci-source-5a8de8043d311df7f2560420:p2:v3c7"
+      ],
+      "evidence_characters": 12627,
+      "character_budget": 18000,
+      "max_reference_hops": 1,
+      "notes": [
+        "Graph-assisted retrieval: source-anchored proposed links; independent review is pending. Preserve each requirement's scope and effective date. A partial amendment does not replace the entire original circular. Current applicability beyond the indexed sources is unverified.",
+        "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+        "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+        "Research entity was not specified. Source-specific applicability must remain explicit in the answer."
+      ],
+      "document_coverage": {},
+      "requested_circulars": [],
+      "reranker": {
+        "enabled": true,
+        "model": "Xenova/ms-marco-MiniLM-L-6-v2@a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+        "candidate_count": 64,
+        "elapsed_ms": 1453
+      },
+      "candidate_stages": {
+        "before_rerank": [
+          "2026-OC-226A:p1:v3c1",
+          "2025-OC-226:p2:v3c4",
+          "2025-OC-226:p2:v3c3",
+          "2025-OC-226:p2:v3c8",
+          "2025-OC-226:p2:v3c6",
+          "2025-OC-226:p1:v3c5",
+          "2025-OC-226:p1:v3c6",
+          "2025-OC-226:p1:v3c7",
+          "2023-UPI-170:p1:v3c1",
+          "2025-OC-226:p1:v3c1",
+          "npci-source-cbf41afab52837c619bef1f7:p1:v3c13",
+          "npci-source-ebc56da0cf0b0bda75859b53:p2:v3c1",
+          "npci-source-7482c5eda4ec609d9f7ba7f7:p8:v3c5",
+          "2023-UPI-170A:p1:v3c1",
+          "npci-source-5a8de8043d311df7f2560420:p2:v3c6",
+          "npci-source-0a4a4d149e29f33a6da55c2d:p1:v3c1",
+          "npci-source-308d27edefac28e50ae1d1f4:p3:v3c1",
+          "npci-source-308d27edefac28e50ae1d1f4:p3:v3c3",
+          "rbi:authentication:2025-09-25:p1:v3c3",
+          "npci-source-b8a63787c6704d67393db2f9:p11:v3c1",
+          "npci-source-308d27edefac28e50ae1d1f4:p1:v3c1",
+          "2023-UPI-170:p1:v3c7",
+          "npci-source-308d27edefac28e50ae1d1f4:p2:v3c1",
+          "2023-UPI-170A:p1:v3c2",
+          "2023-UPI-170A:p1:v3c3",
+          "rbi:authentication:2025-09-25:p1:v3c1",
+          "npci-source-308d27edefac28e50ae1d1f4:p3:v3c4",
+          "2023-UPI-170:p1:v3c6",
+          "npci-source-ebc94f696cfdefede9970674:p10:v3c6",
+          "npci-source-53328c16a12c3ebce902dc87:p1:v3c1",
+          "npci-source-ebc94f696cfdefede9970674:p19:v3c5",
+          "npci-source-2007431e0c14630ff702e3cd:p2:v3c4",
+          "npci-source-53328c16a12c3ebce902dc87:p2:v3c1",
+          "2024-OC-170B:p1:v3c4",
+          "npci-source-308d27edefac28e50ae1d1f4:p3:v3c2",
+          "2023-UPI-100A:p1:v3c1",
+          "npci-source-66b021e4bdc59ea6958e7911:p1:v3c1",
+          "npci-source-82d3d77ff7e47062a2325650:p1:v3c1",
+          "2023-UPI-170:p1:v3c5",
+          "npci-source-27359738ba479308d4d27199:p1:v3c1",
+          "npci-source-ebc56da0cf0b0bda75859b53:p1:v3c1",
+          "npci-source-bbdc910caf8e3ed1f09d1b2b:p1:v3c4",
+          "2023-UPI-168:p1:v3c1",
+          "npci-source-2007431e0c14630ff702e3cd:p4:v3c3",
+          "2023-UPI-170A:p1:v3c4",
+          "npci-source-53463016c2eac16811ca86bc:p1:v3c4",
+          "2024-OC-201:p1:v3c4",
+          "npci-source-ebc56da0cf0b0bda75859b53:p2:v3c3",
+          "npci-source-ce03c59d39b6c1f61801d12e:p1:v3c1",
+          "2024-OC-170B:p1:v3c1",
+          "2023-UPI-170:p1:v3c2",
+          "npci-source-973f68e8bd7369258b72b7e3:p1:v3c1",
+          "npci-source-1869ac090ab3d3ca452d41da:p4:v3c2",
+          "npci-source-01e7e3bc387186fe8cdbcc9a:p1:v3c1",
+          "2023-UPI-170:p1:v3c3",
+          "npci-source-2007431e0c14630ff702e3cd:p3:v3c12",
+          "npci-source-32d477bfeaa872ba1bc892bd:p1:v3c3",
+          "npci-source-a3c5b5d331d2fc78ce1aa307:p1:v3c5",
+          "npci-source-fbe969ff0ec41b22ea35c71c:p2:v3c15",
+          "2024-OC-170B:p1:v3c3",
+          "npci-source-0858b31d46e0bd3fc43e34fe:p21:v3c4",
+          "npci-source-2007431e0c14630ff702e3cd:p2:v3c3",
+          "npci-source-53328c16a12c3ebce902dc87:p1:v3c2",
+          "npci-source-5a025cae7b53389b87a6fca8:p48:v3c1"
+        ],
+        "after_rerank": [
+          "2025-OC-226:p1:v3c7",
+          "2026-OC-226A:p1:v3c1",
+          "2025-OC-226:p2:v3c3",
+          "2025-OC-226:p2:v3c6",
+          "2025-OC-226:p1:v3c5",
+          "2025-OC-226:p1:v3c1",
+          "2025-OC-226:p2:v3c8",
+          "npci-source-5a8de8043d311df7f2560420:p2:v3c6",
+          "2025-OC-226:p2:v3c4",
+          "2025-OC-226:p1:v3c6",
+          "2024-OC-201:p1:v3c4",
+          "npci-source-cbf41afab52837c619bef1f7:p1:v3c13",
+          "2023-UPI-170:p1:v3c5",
+          "npci-source-ebc56da0cf0b0bda75859b53:p1:v3c1",
+          "2023-UPI-170A:p1:v3c3",
+          "2023-UPI-170:p1:v3c1",
+          "2023-UPI-170:p1:v3c6",
+          "2024-OC-170B:p1:v3c3",
+          "npci-source-ebc56da0cf0b0bda75859b53:p2:v3c1",
+          "npci-source-01e7e3bc387186fe8cdbcc9a:p1:v3c1",
+          "npci-source-0a4a4d149e29f33a6da55c2d:p1:v3c1",
+          "npci-source-308d27edefac28e50ae1d1f4:p3:v3c2",
+          "rbi:authentication:2025-09-25:p1:v3c3",
+          "2023-UPI-170A:p1:v3c2",
+          "2023-UPI-170:p1:v3c3",
+          "npci-source-308d27edefac28e50ae1d1f4:p3:v3c3",
+          "npci-source-32d477bfeaa872ba1bc892bd:p1:v3c3",
+          "2024-OC-170B:p1:v3c1",
+          "npci-source-308d27edefac28e50ae1d1f4:p3:v3c1",
+          "2023-UPI-170:p1:v3c2",
+          "2024-OC-170B:p1:v3c4",
+          "2023-UPI-170A:p1:v3c1",
+          "npci-source-308d27edefac28e50ae1d1f4:p3:v3c4",
+          "npci-source-27359738ba479308d4d27199:p1:v3c1",
+          "2023-UPI-170:p1:v3c7",
+          "npci-source-ebc56da0cf0b0bda75859b53:p2:v3c3",
+          "npci-source-308d27edefac28e50ae1d1f4:p1:v3c1",
+          "npci-source-ebc94f696cfdefede9970674:p10:v3c6",
+          "npci-source-ebc94f696cfdefede9970674:p19:v3c5",
+          "npci-source-7482c5eda4ec609d9f7ba7f7:p8:v3c5",
+          "2023-UPI-170A:p1:v3c4",
+          "npci-source-308d27edefac28e50ae1d1f4:p2:v3c1",
+          "npci-source-53463016c2eac16811ca86bc:p1:v3c4",
+          "npci-source-1869ac090ab3d3ca452d41da:p4:v3c2",
+          "npci-source-53328c16a12c3ebce902dc87:p1:v3c1",
+          "2023-UPI-168:p1:v3c1",
+          "npci-source-fbe969ff0ec41b22ea35c71c:p2:v3c15",
+          "npci-source-a3c5b5d331d2fc78ce1aa307:p1:v3c5",
+          "npci-source-82d3d77ff7e47062a2325650:p1:v3c1",
+          "2023-UPI-100A:p1:v3c1",
+          "npci-source-2007431e0c14630ff702e3cd:p3:v3c12",
+          "npci-source-53328c16a12c3ebce902dc87:p2:v3c1",
+          "npci-source-2007431e0c14630ff702e3cd:p2:v3c3",
+          "npci-source-2007431e0c14630ff702e3cd:p4:v3c3",
+          "rbi:authentication:2025-09-25:p1:v3c1",
+          "npci-source-ce03c59d39b6c1f61801d12e:p1:v3c1",
+          "npci-source-66b021e4bdc59ea6958e7911:p1:v3c1",
+          "npci-source-bbdc910caf8e3ed1f09d1b2b:p1:v3c4",
+          "npci-source-2007431e0c14630ff702e3cd:p2:v3c4",
+          "npci-source-973f68e8bd7369258b72b7e3:p1:v3c1",
+          "npci-source-53328c16a12c3ebce902dc87:p1:v3c2",
+          "npci-source-b8a63787c6704d67393db2f9:p11:v3c1",
+          "npci-source-5a025cae7b53389b87a6fca8:p48:v3c1",
+          "npci-source-0858b31d46e0bd3fc43e34fe:p21:v3c4"
+        ],
+        "protected_seed_ids": [
+          "2026-OC-226A:p1:v3c1",
+          "2025-OC-226:p2:v3c4",
+          "2025-OC-226:p2:v3c3"
+        ],
+        "topic_query": "Does RBI require all UPI users to switch to biometric authentication?",
+        "table_focus_ids": [],
+        "phase_focus_ids": [],
+        "overview_change_ids": [],
+        "phase_companion_ids": []
+      },
+      "retrieval_seed_policy": "balanced",
+      "research_policy": "publisher_neutral_v2",
+      "followup_query": null,
+      "query_plan": {
+        "query": "Does RBI require all UPI users to switch to biometric authentication?",
+        "entity": "",
+        "entity_basis": "unspecified",
+        "requested_aspects": [
+          "requirements"
+        ],
+        "product_filter": null,
+        "issue_date_cutoff": null,
+        "selected_document_ids": [],
+        "focus_terms": [
+          "authentication",
+          "biometric",
+          "rbi",
+          "require",
+          "switch",
+          "upi",
+          "users"
+        ],
+        "note": "Entity is research context, not an automatic legal-applicability decision. Unknown metadata stays eligible."
+      },
+      "evidence_map": [
+        {
+          "citation": "S1",
+          "document_id": "2026-OC-226A",
+          "title": "Enhancement of Transaction Limit for On-Device Biometric Authentication in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability",
+            "limits",
+            "timing",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "source_image_checked_transcription",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S2",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S3",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S4",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S5",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S6",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements",
+            "limits"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S7",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S8",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S9",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "exceptions"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S10",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S11",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S12",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S13",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S14",
+          "document_id": "npci-source-5a8de8043d311df7f2560420",
+          "title": "UPI OC 138 - Introduction of “On-Device wallet” – UPI Lite for Small Value Transactions",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "exceptions"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S15",
+          "document_id": "2024-OC-201",
+          "title": "Introduction of “UPI Circle” – Delegated Payments for secondary users",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2024-08-13",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S16",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Key Guidelines:",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S17",
+          "document_id": "2025-OC-226",
+          "title": "Introduction of Additional Authentication methods in UPI",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Key Guidelines:",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2025-10-07",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S18",
+          "document_id": "npci-source-5a8de8043d311df7f2560420",
+          "title": "UPI OC 138 - Introduction of “On-Device wallet” – UPI Lite for Small Value Transactions",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        }
+      ],
+      "aspect_coverage": [
+        {
+          "aspect": "requirements",
+          "label": "Requirements",
+          "citations": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "S9",
+            "S10",
+            "S11",
+            "S12",
+            "S13",
+            "S14",
+            "S15"
+          ],
+          "status": "passages_found"
+        }
+      ],
+      "coverage_basis": "Heuristic passage labels; finding a passage does not prove completeness or legal applicability.",
+      "graph_context": {
+        "status": "active",
+        "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+        "topics": [
+          "upi_biometric"
+        ],
+        "max_hops": 2,
+        "max_graph_chunks": 12,
+        "relationships": [
+          {
+            "from_id": "2026-OC-226A",
+            "to_id": "2025-OC-226",
+            "type": "amends_aspect",
+            "aspect": "on_device_biometric_transaction_limit",
+            "evidence_anchor": "bio_amendment",
+            "effective_date": "2026-08-07",
+            "effective_date_anchor": "bio_amendment",
+            "review_status": "proposed_ai_assisted"
+          }
+        ],
+        "expected_anchor_ids": [
+          "bio_original",
+          "bio_optional",
+          "bio_pin_setup",
+          "bio_security",
+          "bio_consent",
+          "bio_eligibility",
+          "bio_binding",
+          "bio_communication",
+          "bio_reset",
+          "bio_rotation",
+          "bio_inactive",
+          "bio_amendment",
+          "bio_continuity"
+        ],
+        "source_gaps": [],
+        "cautions": [],
+        "review_status": "proposed_ai_assisted",
+        "limitation": "Proposed links guide source retrieval only. No automatic supersession or current-applicability decision.",
+        "anchor_coverage": [
+          {
+            "anchor_id": "bio_original",
+            "document_id": "2025-OC-226",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_optional",
+            "document_id": "2025-OC-226",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_pin_setup",
+            "document_id": "2025-OC-226",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_security",
+            "document_id": "2025-OC-226",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_consent",
+            "document_id": "2025-OC-226",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_eligibility",
+            "document_id": "2025-OC-226",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_binding",
+            "document_id": "2025-OC-226",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_communication",
+            "document_id": "2025-OC-226",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_reset",
+            "document_id": "2025-OC-226",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_rotation",
+            "document_id": "2025-OC-226",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_inactive",
+            "document_id": "2025-OC-226",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_amendment",
+            "document_id": "2026-OC-226A",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "bio_continuity",
+            "document_id": "2026-OC-226A",
+            "page": 1,
+            "included": true
+          }
+        ],
+        "complete_within_pilot": true
+      }
+    },
+    "sources": [
+      {
+        "id": "2026-OC-226A:p1:v3c1",
+        "document_id": "2026-OC-226A",
+        "page": 1,
+        "text": "NPCI/UPI/OC-226A/2026-27 — 03rd July 2026 To, All UPI Member Issuer Banks, PSP Banks and UPI Applications Dear Sir/Madam, **Subject: Enhancement of Transaction Limit for On-Device Biometric Authentication in UPI** Reference is drawn to NPCI circular NPCI/UPI/OC-226/2025-26 dated 07th October 2025, wherein On-Device Biometric Authentication (Fingerprint, Face, etc) was introduced as an additional option for authentication in lieu of UPI PIN. In view of increasing adoption in the ecosystem, it has been decided to revise the per-transaction limit for On-Device Biometric Authentication (fingerprint, face, etc.) in UPI is hereby enhanced from ₹5,000 to ₹10,000, effective 07th August 2026. Issuer Banks, PSP Banks and UPI Applications to ensure adequate customer communication regarding the updated limit. All existing validations, compliance requirements, specifications, and regulatory guidelines shall continue to remain fully applicable, and participants are required to ensure adherence. Yours faithfully, SD/- Sourabh Tomar Deputy Chief UPI Product",
+        "title": "Enhancement of Transaction Limit for On-Device Biometric Authentication in UPI",
+        "circular_number": "226A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_226_A_Enhancement_of_Transaction_Limit_for_On_Device_Biometric_Authentication_in_UPI_735a88b16a.pdf",
+        "method": "ocr",
+        "review_status": "source_image_checked_transcription",
+        "needs_priority_review": false,
+        "ocr_confidence": 88,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 1,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 144,
+        "section_id": "2026-OC-226A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank",
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_amendment",
+        "graph_scope": [],
+        "citation": "S1",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_amendment",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability",
+          "limits",
+          "timing",
+          "changes"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p1:v3c5",
+        "document_id": "2025-OC-226",
+        "page": 1,
+        "text": "i. On-Device biometric authentication (fingerprint, face, etc) shall be introduced as an additional option in lieu of UPI PIN. ii. This facility shall initially be available for transactions up to Rs. 5,000. The limit shall be reviewed in due course based on performance and evaluation. Issuer Banks, PSP Banks and UPI Applications may implement the above functionalities/features in adherence to NPC] Documenis.",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 90,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 163,
+        "end_word": 225,
+        "section_id": "2025-OC-226:s0",
+        "section_heading": "Document opening",
+        "clause_label": "i.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p1:v3c4",
+        "next_chunk_id": "2025-OC-226:p1:v3c6",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank",
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_original",
+        "graph_scope": [],
+        "citation": "S2",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_original",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "limits"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c5",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "5. WPI Applications / PSP Bank shall ensure a fresh consent is obtained after each device binding operation before allowing further transactions.",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 79,
+        "end_word": 101,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "5.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c4",
+        "next_chunk_id": "2025-OC-226:p2:v3c6",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_binding",
+        "graph_scope": [],
+        "citation": "S3",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_binding",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c2",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "2. UPI Applications / PSP Banks and Issuer Banks shall ensure explicit customer consent is obtained, with customers having the!ability to opt out at any time.",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 4,
+        "end_word": 30,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c1",
+        "next_chunk_id": "2025-OC-226:p2:v3c3",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank",
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_consent",
+        "graph_scope": [],
+        "citation": "S4",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_consent",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c7",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "7. Issuer Banks shall disable this method for the account for all UPI Applications in case of changes or resets the UP! PIN. Transactions on such accounis shall be declined with specific error codes until a fresh consent is captured.",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 119,
+        "end_word": 159,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "7.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c6",
+        "next_chunk_id": "2025-OC-226:p2:v3c8",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank",
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_reset",
+        "graph_scope": [],
+        "citation": "S5",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_reset",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p1:v3c7",
+        "document_id": "2025-OC-226",
+        "page": 1,
+        "text": "1. UPI Applications / PSP Banks shall perform all required device compatibility validations & security validations including but not limited to restricting usage on rooted or jail-broken devices, unsupported OS versions, device compatibility and validating biometric enrolment/state, before the authentication through methods mentioned above. 1O01A, The Capital, B Wing, 10\" Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 051- eee T: +91 22 40009100 F: +91 22 40009101 oeernes ‘oo contact@npci.org.in www.npci.org.in eBuild ite= CIN: U74990MH2008NPL189067",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 90,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 240,
+        "end_word": 316,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p1:v3c6",
+        "next_chunk_id": "2025-OC-226:p2:v3c1",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_security",
+        "graph_scope": [],
+        "citation": "S6",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_security",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "limits"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c9",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "9. UPI Applications / PSP Banks shall mark the customer as inactive for this method if no transactions is performed within ninety day through this method and activated only upon customer confirmation. Your Sincerely, SD/- Sourabh Tomar Head UPI Product Togethen /== . ‘2D eBuild ==",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 178,
+        "end_word": 224,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "9.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c8",
+        "next_chunk_id": "",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_inactive",
+        "graph_scope": [],
+        "citation": "S7",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_inactive",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c8",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "8. UPI Applications / PSP Banks shall ensure key rotation operation is undertaken before one year of biometric enablement.",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 159,
+        "end_word": 178,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "8.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c7",
+        "next_chunk_id": "2025-OC-226:p2:v3c9",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_rotation",
+        "graph_scope": [],
+        "citation": "S8",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_rotation",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p1:v3c1",
+        "document_id": "2025-OC-226",
+        "page": 1,
+        "text": "NATIONAL PAYMENTS: SEG eed pan | FORWPRD NPCI/UPI/OC-226/2025-26 7” October 2025 To, All UPI Member Issuer Banks, PSP Banks and UPI Applications Dear Sir/Madam, Subject: Introduction of Additional Authentication methods in UPI In the current UPI functionalities, one of the factors of authentication is implemented through the UPI PIN for transaction authentication (except UPI Lite and mandate execution) which is set using Aadhaar OTP or Debit Card credentials and Issuer OTP. We also refer to RBI circular RBI/2025-26/79 CO. DPSS. POLC. No. S 668 / 02-14-015 / 2025-2026 on Authentication mechanisms for digital payment transactions. To enhance customer experience, it has been decided to introduce additional authentication methods. These additional methods are optional for the user, and he/she may continue to use the existing methods. The following measures shall be introduced in UPI:",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 90,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 133,
+        "section_id": "2025-OC-226:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2025-OC-226:p1:v3c2",
+        "feature_ids": [
+          "autopay",
+          "upi_lite"
+        ],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank",
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_optional",
+        "graph_scope": [],
+        "citation": "S9",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_optional",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "exceptions"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p1:v3c3",
+        "document_id": "2025-OC-226",
+        "page": 1,
+        "text": "i. UIDAI Face Authentication shall be introduced as an additional option, for UPI PIN Set/Re-Set in lieu of Card credentials or Aadhaar OTP.",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 90,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 137,
+        "end_word": 160,
+        "section_id": "2025-OC-226:s0",
+        "section_heading": "Document opening",
+        "clause_label": "i.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p1:v3c2",
+        "next_chunk_id": "2025-OC-226:p1:v3c4",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_pin_setup",
+        "graph_scope": [],
+        "citation": "S10",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_pin_setup",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c3",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "3. Issuer Banks shall check,customer eligibility and validate authentication credentials before authorising biometric enablement, or PIN Set/Reset. UIDAI Face Authentication for UP] PIN Set/Re-Set:",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 30,
+        "end_word": 54,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "3.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c2",
+        "next_chunk_id": "2025-OC-226:p2:v3c4",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_eligibility",
+        "graph_scope": [],
+        "citation": "S11",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_eligibility",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c6",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "6. Issuer Banks shall ensure appropriate customer communication at the time of biometric enablement, disablement, and transaction processing.",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 101,
+        "end_word": 119,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "6.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c5",
+        "next_chunk_id": "2025-OC-226:p2:v3c7",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "bio_communication",
+        "graph_scope": [],
+        "citation": "S12",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "bio_communication",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c4",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "4. UPI Applications / PSP Banks and Issuer Banks shall ensure strict adherence to UIDAI and other applicable’ guidelines. On-Device Biometric Authentication for UPI Transactions:",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 54,
+        "end_word": 79,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "4.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p2:v3c3",
+        "next_chunk_id": "2025-OC-226:p2:v3c5",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "issuer_bank",
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03089,
+        "citation": "S13",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ]
+      },
+      {
+        "id": "npci-source-5a8de8043d311df7f2560420:p2:v3c6",
+        "document_id": "npci-source-5a8de8043d311df7f2560420",
+        "page": 2,
+        "text": "2. The UPI Lite transactions shall be offered without AFA i.e. UPI PIN. However, it is recommended that the UPI App is accessed by the User with app passcode/device authentication (biometric, pattern, etc.) before performing the UPI Lite transaction, unless the User has disabled the app authentication.",
+        "title": "UPI OC 138 - Introduction of “On-Device wallet” – UPI Lite for Small Value Transactions",
+        "circular_number": "138",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_138_Introduction_of_On_Device_wallet_UPI_Lite_for_Small_Value_Transactions_a0930bbc3d.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 138",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 54,
+        "end_word": 101,
+        "section_id": "npci-source-5a8de8043d311df7f2560420:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-5a8de8043d311df7f2560420:p2:v3c5",
+        "next_chunk_id": "npci-source-5a8de8043d311df7f2560420:p2:v3c7",
+        "feature_ids": [
+          "upi_lite"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.01877,
+        "citation": "S14",
+        "rerank_score": -0.03808,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "exceptions"
+        ]
+      },
+      {
+        "id": "2024-OC-201:p1:v3c4",
+        "document_id": "2024-OC-201",
+        "page": 1,
+        "text": "2. UPI Apps shall ensure App passcode/ biometrics (finger/face), etc. mandatory for ail secondary users",
+        "title": "Introduction of “UPI Circle” – Delegated Payments for secondary users",
+        "circular_number": "201",
+        "series": "UPI",
+        "issue_date": "2024-08-13",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_201_FY_24_25_Introduction_of_UPI_Circle_Delegated_Payments_for_secondary_users_cf6799f126.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 92,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 201",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 256,
+        "end_word": 271,
+        "section_id": "2024-OC-201:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2024-OC-201:p1:v3c3",
+        "next_chunk_id": "2024-OC-201:p1:v3c5",
+        "feature_ids": [
+          "upi_circle"
+        ],
+        "family": "201",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app",
+          "secondary_user"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.0119,
+        "citation": "S15",
+        "rerank_score": -1.57678,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2025-OC-226:p2:v3c1",
+        "document_id": "2025-OC-226",
+        "page": 2,
+        "text": "NATIONAL Re | FORWPRD",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 4,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p1:v3c7",
+        "next_chunk_id": "2025-OC-226:p2:v3c2",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S16",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2025-OC-226",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "2025-OC-226:p1:v3c6",
+        "document_id": "2025-OC-226",
+        "page": 1,
+        "text": "Key Guidelines: VIDA! Face Authentication for UPI PIN Set/Re-Set_and On-Device Biometric Authentication for UPI Transactions:",
+        "title": "Introduction of Additional Authentication methods in UPI",
+        "circular_number": "226",
+        "series": "UPI",
+        "issue_date": "2025-10-07",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_No_226_FY_2025_26_Introduction_of_Additional_Authentication_methods_in_UPI_42c3693399.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 90,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 226",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 225,
+        "end_word": 240,
+        "section_id": "2025-OC-226:s1",
+        "section_heading": "Key Guidelines:",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2025-OC-226:p1:v3c5",
+        "next_chunk_id": "2025-OC-226:p1:v3c7",
+        "feature_ids": [],
+        "family": "226",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S17",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "2025-OC-226",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "npci-source-5a8de8043d311df7f2560420:p2:v3c7",
+        "document_id": "npci-source-5a8de8043d311df7f2560420",
+        "page": 2,
+        "text": "3. The User can have multiple such UPI Lite on-device balances depending on the number of UPI Apps used by the User to access one designated bank account.",
+        "title": "UPI OC 138 - Introduction of “On-Device wallet” – UPI Lite for Small Value Transactions",
+        "circular_number": "138",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_138_Introduction_of_On_Device_wallet_UPI_Lite_for_Small_Value_Transactions_a0930bbc3d.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 138",
+        "fiscal_year": "2022-23",
+        "source_coverage": {
+          "total_pages": 4,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 101,
+        "end_word": 129,
+        "section_id": "npci-source-5a8de8043d311df7f2560420:s0",
+        "section_heading": "Document opening",
+        "clause_label": "3.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-5a8de8043d311df7f2560420:p2:v3c6",
+        "next_chunk_id": "npci-source-5a8de8043d311df7f2560420:p2:v3c8",
+        "feature_ids": [
+          "upi_lite"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "upi_app"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S18",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-5a8de8043d311df7f2560420",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      }
+    ],
+    "claims": [
+      {
+        "text": "RBI does not require all UPI users to switch to biometric authentication; instead, additional biometric methods are introduced as optional alternatives to the existing UPI PIN.",
+        "sources": [
+          "S9"
+        ],
+        "draft_index": 1,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "Users may continue to use existing authentication methods such as the UPI PIN while the new biometric options are available.",
+        "sources": [
+          "S9"
+        ],
+        "draft_index": 2,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "On-Device Biometric Authentication is introduced as an additional option in lieu of UPI PIN, not as a mandatory replacement for all users.",
+        "sources": [
+          "S2",
+          "S9"
+        ],
+        "draft_index": 3,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "Explicit customer consent must be obtained before enabling biometric authentication, and customers retain the ability to opt out at any time.",
+        "sources": [
+          "S4"
+        ],
+        "draft_index": 4,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "For UPI Lite transactions, it is recommended that users access the app with a passcode or device authentication (including biometrics) unless they have disabled such authentication, but this is not a universal mandate for all UPI users.",
+        "sources": [
+          "S14"
+        ],
+        "draft_index": 5,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "For secondary users in UPI Circle, app passcodes or biometrics are mandatory, but this applies specifically to that delegated payment context rather than all general UPI transactions.",
+        "sources": [
+          "S15"
+        ],
+        "draft_index": 6,
+        "support_status": "automated_supported"
+      }
+    ],
+    "warnings": [
+      "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+      "Graph-assisted retrieval: source-anchored proposed links; independent review is pending. Preserve each requirement's scope and effective date. A partial amendment does not replace the entire original circular. Current applicability beyond the indexed sources is unverified.",
+      "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+      "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+      "Research entity was not specified. Source-specific applicability must remain explicit in the answer.",
+      "Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld for review.",
+      "Citation IDs are validated. Whether each citation supports its claim still requires review.",
+      "The answer may omit a material qualification or contain an unresolved difference in scope. Inspect the evidence review below."
+    ],
+    "answer": "Potentially incomplete draft — the advisory review flagged a possible qualification or scope gap. Inspect the evidence before reuse.",
+    "abstained": false,
+    "central_answer_status": "retained",
+    "response_status": "incomplete",
+    "coverage_check": {
+      "status": "issues_flagged",
+      "findings": [
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer states that biometric authentication is an 'additional option' and not mandatory for all users (supported by S9.2, S2.1), but it also cites S15.1 which mandates app passcodes or biometrics specifically for 'secondary users in UPI Circle'. The answer's draft_index 6 acknowledges this specific context ('applies specifically to that delegated payment context'), thereby distinguishing the general rule from the exception rather than creating a conflict.",
+          "quotes": [
+            {
+              "citation": "S9",
+              "quote": " introduce additional authentication methods. These additional methods are optional for the user, and he/she may continue to use the existing methods. The following measures shall be introduced in UPI:"
+            },
+            {
+              "citation": "S2",
+              "quote": "i. On-Device biometric authentication (fingerprint, face, etc) shall be introduced as an additional option in lieu of UPI PIN. ii. This facility shall initially be available for transactions up to Rs. 5,000. The limit shall be reviewed in due course based on performance and evaluation. Issuer Banks, PSP Banks and UPI Applications may implement the above functionalities/features in adherence to NPC] Documenis."
+            },
+            {
+              "citation": "S15",
+              "quote": "2. UPI Apps shall ensure App passcode/ biometrics (finger/face), etc. mandatory for ail secondary users"
+            }
+          ]
+        },
+        {
+          "kind": "scope_unclear",
+          "reason": "The answer claims biometrics are 'optional' and users can 'continue to use existing authentication methods' (S9.2, S2.1). However, S14.1 recommends device authentication for UPI Lite unless disabled, and S15.1 mandates it for secondary users. The answer does not explicitly clarify whether the 'optional' status applies universally or if there are specific transaction types (like UPI Lite or delegated payments) where the scope shifts from optional to mandatory/recommended, potentially blurring the distinction between general UPI transactions and specific sub-categories.",
+          "quotes": [
+            {
+              "citation": "S9",
+              "quote": " introduce additional authentication methods. These additional methods are optional for the user, and he/she may continue to use the existing methods. The following measures shall be introduced in UPI:"
+            },
+            {
+              "citation": "S14",
+              "quote": "2. The UPI Lite transactions shall be offered without AFA i.e. UPI PIN. However, it is recommended that the UPI App is accessed by the User with app passcode/device authentication (biometric, pattern, etc.) before performing the UPI Lite transaction, unless the User has disabled the app authentication."
+            },
+            {
+              "citation": "S15",
+              "quote": "2. UPI Apps shall ensure App passcode/ biometrics (finger/face), etc. mandatory for ail secondary users"
+            }
+          ]
+        }
+      ],
+      "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+    },
+    "elapsed_ms": 18843,
+    "timing": {
+      "total_seconds": 18.843,
+      "budget_seconds": 120.0,
+      "stages": [
+        {
+          "stage": "retrieval",
+          "seconds": 0.031
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.015
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 1.578
+        },
+        {
+          "stage": "generation",
+          "seconds": 6.953
+        },
+        {
+          "stage": "claim_support",
+          "seconds": 5.016
+        },
+        {
+          "stage": "coverage",
+          "seconds": 5.234
+        }
+      ],
+      "model_calls": [
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 35,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.015
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.016
+        },
+        {
+          "stage": "generation",
+          "status": "completed",
+          "timeout_seconds": 60.0,
+          "prompt_tokens": 7087,
+          "output_tokens": 324,
+          "load_seconds": 0.003,
+          "prompt_seconds": 2.353,
+          "decode_seconds": 4.399,
+          "done_reason": "stop",
+          "seconds": 6.953
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 590,
+          "output_tokens": 31,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.237,
+          "decode_seconds": 0.457,
+          "done_reason": "stop",
+          "seconds": 0.891
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 579,
+          "output_tokens": 31,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.226,
+          "decode_seconds": 0.439,
+          "done_reason": "stop",
+          "seconds": 0.734
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 782,
+          "output_tokens": 39,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.286,
+          "decode_seconds": 0.63,
+          "done_reason": "stop",
+          "seconds": 1.0
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 380,
+          "output_tokens": 31,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.174,
+          "decode_seconds": 0.522,
+          "done_reason": "stop",
+          "seconds": 0.828
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 472,
+          "output_tokens": 32,
+          "load_seconds": 0.004,
+          "prompt_seconds": 0.198,
+          "decode_seconds": 0.533,
+          "done_reason": "stop",
+          "seconds": 0.844
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 403,
+          "output_tokens": 26,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.173,
+          "decode_seconds": 0.461,
+          "done_reason": "stop",
+          "seconds": 0.719
+        },
+        {
+          "stage": "coverage",
+          "status": "completed",
+          "timeout_seconds": 15.0,
+          "prompt_tokens": 4080,
+          "output_tokens": 290,
+          "load_seconds": 0.002,
+          "prompt_seconds": 1.297,
+          "decode_seconds": 3.788,
+          "done_reason": "stop",
+          "seconds": 5.234
+        }
+      ]
+    }
+  },
+  "seconds": 18.843,
+  "citation_ids_resolve": true,
+  "answer_characters": 998
+}

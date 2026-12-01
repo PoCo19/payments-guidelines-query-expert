@@ -1,0 +1,2073 @@
+{
+  "id": "G-DD-05",
+  "kind": "query",
+  "group": "additional_real",
+  "request": {
+    "mode": "generate",
+    "method": "hybrid",
+    "rerank": true,
+    "answer_style": "auto",
+    "query": "When do the UPI OC 128A deemed debit changes take effect, and what did OC 128 exclude?"
+  },
+  "result": {
+    "answer_blocks": [
+      {
+        "type": "paragraph",
+        "claims": [
+          {
+            "text": "The UPI OC 128A deemed debit changes take effect from 15th July 2026.",
+            "sources": [
+              "S2"
+            ],
+            "draft_index": 1,
+            "support_status": "automated_supported"
+          },
+          {
+            "text": "UPI OC 128 excluded response codes VH, K1, 59, and VO from the deemed debit scope.",
+            "sources": [
+              "S1",
+              "S3",
+              "S4"
+            ],
+            "draft_index": 2,
+            "support_status": "automated_supported"
+          }
+        ]
+      }
+    ],
+    "answer_style": "auto",
+    "formatting_source": "model_layout",
+    "flagged_claims": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S2",
+            "quote": "e) Issuer may raise chargebacks with appropriate reason codes for mandates executed post their validity period (Chargeback reason code 1081 — Transaction not settled within the specified timeframes) and duplicate executions (Chargeback reason code 1084 - Duplicate/Multiple Transaction), wherever applicable. Members to take note of the above and update the process accordingly. The changes in deemed debit applicability in the URCS system will be effective from 15\" July 2026. Your Sincerely, 7 SD/- Giridhar GM Chief Customer Success 1001A, The Capital, B Wing, 10\" Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 051. Togethen (3 ee aera ener Rie CIN: U74990MH2008NPL189067"
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      },
+      {
+        "claim_index": 1,
+        "status": "supported",
+        "reasons": [
+          "The local model accepted the selected evidence as support."
+        ],
+        "quotes": [
+          {
+            "citation": "S1",
+            "quote": "NATIONAL PAYMENTS: piste S00 | FORWPRD NPCI/UPI/OC-128A/2026-27 3° July 2026 To, All Members — Unified Payments Interface (UPI) a Dear Sir/Madam, Sub: Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution With reference to UP! OC no. NPCI/UPI/OC No. 128/2021-22 dated 14°\" December 2021, response codes VH, K1, 59, and VO were excluded from the deemed debit scope. Basis the ecosystem feedback, the scope of Deemed Debit (DD) scenario are updated as mentioned below: Changes in the Deemed Debit Scenario: Decline Response Code and Description Decline B bee! P P ¥ Applicabilit 59 — Suspected fraud, decline/transaction declined | . | 1 | based on risk score by remitter | Remitter Bank Yes 2 K1 — Suspected fraud, decline/transaction declined Remitter Bank Yes based on risk score by remitter 3 | VO — Payment stopped by court order Remitter Bank No 4 |VH-— Mandate signature is tampered or corrupt Remitter Bank No 5 | VU/QD-— Mandate expired ae ae eed No 6 | VSs- Duplicate mandate request | ali Bank & Payer No | Note: No changes for any other response codes"
+          }
+        ],
+        "checker": "local_model_plus_deterministic_guards"
+      }
+    ],
+    "mode": "generate",
+    "retrieval_trace": {
+      "route": "clause",
+      "scope": "related",
+      "seed_chunk_ids": [
+        "2026-OC-128A:p1:v3c1",
+        "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c2",
+        "npci-source-b46ab77f9c89add99339c841:p1:v3c2",
+        "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c1",
+        "2026-OC-128A:p2:v3c9",
+        "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c1",
+        "2026-OC-128A:p2:v3c2"
+      ],
+      "included_chunk_ids": [
+        "2026-OC-128A:p1:v3c1",
+        "2026-OC-128A:p2:v3c9",
+        "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c1",
+        "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c2",
+        "2026-OC-128A:p1:v3c2",
+        "2026-OC-128A:p1:v3c3",
+        "2026-OC-128A:p1:v3c4",
+        "2026-OC-128A:p2:v3c7",
+        "2026-OC-128A:p2:v3c8",
+        "2026-OC-128A:p2:v3c6",
+        "2026-OC-128A:p2:v3c5",
+        "2026-OC-128A:p2:v3c3",
+        "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c2",
+        "npci-source-b46ab77f9c89add99339c841:p1:v3c2",
+        "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c1",
+        "2026-OC-128A:p2:v3c2",
+        "npci-source-1a52e564b7b10a4cc8b13dde:p3:v3c1",
+        "npci-source-b46ab77f9c89add99339c841:p1:v3c3"
+      ],
+      "evidence_characters": 17616,
+      "character_budget": 18000,
+      "max_reference_hops": 1,
+      "notes": [
+        "Graph-assisted retrieval: source-anchored proposed links; independent review is pending. Preserve each requirement's scope and effective date. A partial amendment does not replace the entire original circular. Current applicability beyond the indexed sources is unverified.",
+        "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+        "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff."
+      ],
+      "document_coverage": {},
+      "requested_circulars": [
+        "128A",
+        "128"
+      ],
+      "reranker": {
+        "enabled": true,
+        "model": "Xenova/ms-marco-MiniLM-L-6-v2@a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+        "candidate_count": 65,
+        "elapsed_ms": 1276
+      },
+      "candidate_stages": {
+        "before_rerank": [
+          "npci-source-b46ab77f9c89add99339c841:p1:v3c2",
+          "2026-OC-128A:p1:v3c1",
+          "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c1",
+          "2025-OC-39A:p1:v3c7",
+          "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c1",
+          "2025-OC-39A:p1:v3c3",
+          "npci-source-2a2548e5e8f1996b7025ae1e:p3:v3c3",
+          "npci-source-bec63b1dfb637e0fc1710057:p1:v3c1",
+          "npci-source-ede614019fb2bb1fff724e50:p4:v3c2",
+          "npci-source-bec63b1dfb637e0fc1710057:p1:v3c3",
+          "npci-source-bec63b1dfb637e0fc1710057:p1:v3c2",
+          "npci-source-f58ac099b203ba88029726f5:p2:v3c1",
+          "npci-source-bec63b1dfb637e0fc1710057:p5:v3c2",
+          "npci-source-cfbaa8f808d28ca74ee03c09:p2:v3c4",
+          "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c2",
+          "npci-source-dfd8b3b5d8b987616469dc05:p5:v3c2",
+          "2025-OC-228:p1:v3c9",
+          "npci-source-86176183bef6bbabbdd2a777:p1:v3c2",
+          "2026-OC-128A:p2:v3c9",
+          "2025-OC-228:p2:v3c1",
+          "npci-source-bae562c201bc625b79811aac:p1:v3c11",
+          "2023-UPI-169:p1:v3c2",
+          "npci-source-8dab8c88e6dc9045ee43708e:p1:v3c3",
+          "2025-OC-39A:p1:v3c6",
+          "npci-source-4969aa77732f1d364cb2d4eb:p1:v3c4",
+          "2026-OC-128A:p2:v3c3",
+          "npci-source-311a177fcf285ffb4855bbe2:p2:v3c1",
+          "2025-OC-39A:p1:v3c4",
+          "npci-source-311a177fcf285ffb4855bbe2:p5:v3c2",
+          "2025-OC-39A:p1:v3c1",
+          "npci-source-355d6ccab17f024f40168668:p1:v3c2",
+          "npci-source-4969aa77732f1d364cb2d4eb:p1:v3c1",
+          "npci-source-de090e40d7ea41ea8baa93ea:p1:v3c1",
+          "2026-OC-227A:p1:v3c5",
+          "npci-source-9640fe8641c53bf9d402d7ce:p1:v3c1",
+          "npci-source-311a177fcf285ffb4855bbe2:p1:v3c2",
+          "npci-source-311a177fcf285ffb4855bbe2:p2:v3c2",
+          "2026-OC-128A:p2:v3c5",
+          "2025-OC-39A:p1:v3c2",
+          "2026-OC-128A:p2:v3c4",
+          "2023-UPI-161:p2:v3c3",
+          "2026-OC-128A:p2:v3c1",
+          "npci-source-faa94e379857a1152ea6c955:p1:v3c2",
+          "npci-source-de4682af42ff63abab0baa53:p2:v3c1",
+          "npci-source-311a177fcf285ffb4855bbe2:p1:v3c3",
+          "2025-OC-228:p2:v3c8",
+          "2025-OC-213:p1:v3c1",
+          "2025-OC-228:p2:v3c5",
+          "npci-source-1f3b09d07eda2f279cb2ceac:p1:v3c2",
+          "2025-OC-228:p1:v3c6",
+          "npci-source-d8fd06e0e407c8697b0bab75:p1:v3c4",
+          "npci-source-4bb2c0a6d8ea4c54db9194e9:p1:v3c1",
+          "npci-source-311a177fcf285ffb4855bbe2:p1:v3c1",
+          "2026-OC-128A:p2:v3c7",
+          "2023-UPI-161:p2:v3c1",
+          "2026-OC-128A:p2:v3c2",
+          "2025-OC-228:p1:v3c1",
+          "npci-source-789849cff2721416087f56b4:p1:v3c1",
+          "npci-source-e4e7b4622e804536f0dce608:p1:v3c1",
+          "2024-OC-200:p2:v3c1",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c115",
+          "2026-OC-128A:p2:v3c6",
+          "npci-source-2a2548e5e8f1996b7025ae1e:p3:v3c1",
+          "npci-source-86176183bef6bbabbdd2a777:p2:v3c2",
+          "2026-OC-128A:p1:v3c4"
+        ],
+        "after_rerank": [
+          "2026-OC-128A:p1:v3c1",
+          "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c1",
+          "2026-OC-128A:p2:v3c9",
+          "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c2",
+          "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c1",
+          "2026-OC-128A:p2:v3c2",
+          "2026-OC-128A:p1:v3c4",
+          "2026-OC-128A:p2:v3c5",
+          "2026-OC-128A:p2:v3c3",
+          "2026-OC-128A:p2:v3c7",
+          "2026-OC-128A:p2:v3c6",
+          "npci-source-bec63b1dfb637e0fc1710057:p1:v3c1",
+          "npci-source-bec63b1dfb637e0fc1710057:p1:v3c3",
+          "2026-OC-128A:p2:v3c4",
+          "npci-source-ede614019fb2bb1fff724e50:p4:v3c2",
+          "2026-OC-128A:p2:v3c1",
+          "npci-source-f58ac099b203ba88029726f5:p2:v3c1",
+          "2025-OC-213:p1:v3c1",
+          "npci-source-355d6ccab17f024f40168668:p1:v3c2",
+          "npci-source-b46ab77f9c89add99339c841:p1:v3c2",
+          "2025-OC-39A:p1:v3c7",
+          "2025-OC-228:p2:v3c5",
+          "npci-source-311a177fcf285ffb4855bbe2:p2:v3c1",
+          "2025-OC-228:p1:v3c1",
+          "2026-OC-227A:p1:v3c5",
+          "npci-source-bae562c201bc625b79811aac:p1:v3c11",
+          "npci-source-8dab8c88e6dc9045ee43708e:p1:v3c3",
+          "npci-source-311a177fcf285ffb4855bbe2:p1:v3c1",
+          "npci-source-311a177fcf285ffb4855bbe2:p1:v3c2",
+          "npci-source-311a177fcf285ffb4855bbe2:p5:v3c2",
+          "2025-OC-39A:p1:v3c1",
+          "npci-source-4969aa77732f1d364cb2d4eb:p1:v3c1",
+          "2025-OC-39A:p1:v3c3",
+          "npci-source-bec63b1dfb637e0fc1710057:p1:v3c2",
+          "npci-source-e4e7b4622e804536f0dce608:p1:v3c1",
+          "npci-source-bec63b1dfb637e0fc1710057:p5:v3c2",
+          "2025-OC-228:p1:v3c9",
+          "npci-source-311a177fcf285ffb4855bbe2:p1:v3c3",
+          "2025-OC-228:p2:v3c8",
+          "npci-source-2a2548e5e8f1996b7025ae1e:p3:v3c1",
+          "npci-source-4969aa77732f1d364cb2d4eb:p1:v3c4",
+          "npci-source-cfbaa8f808d28ca74ee03c09:p2:v3c4",
+          "npci-source-311a177fcf285ffb4855bbe2:p2:v3c2",
+          "npci-source-dfd8b3b5d8b987616469dc05:p5:v3c2",
+          "npci-source-2a2548e5e8f1996b7025ae1e:p3:v3c3",
+          "npci-source-de4682af42ff63abab0baa53:p2:v3c1",
+          "npci-source-faa94e379857a1152ea6c955:p1:v3c2",
+          "2025-OC-39A:p1:v3c6",
+          "2025-OC-228:p1:v3c6",
+          "npci-source-4bb2c0a6d8ea4c54db9194e9:p1:v3c1",
+          "npci-source-de090e40d7ea41ea8baa93ea:p1:v3c1",
+          "2024-OC-200:p2:v3c1",
+          "2025-OC-39A:p1:v3c4",
+          "npci-source-86176183bef6bbabbdd2a777:p2:v3c2",
+          "2025-OC-228:p2:v3c1",
+          "2023-UPI-161:p2:v3c1",
+          "2023-UPI-161:p2:v3c3",
+          "2025-OC-39A:p1:v3c2",
+          "npci-source-d8fd06e0e407c8697b0bab75:p1:v3c4",
+          "2023-UPI-169:p1:v3c2",
+          "npci-source-1f3b09d07eda2f279cb2ceac:p1:v3c2",
+          "npci-source-9640fe8641c53bf9d402d7ce:p1:v3c1",
+          "rbi:payment-aggregators:2025-09-15:p1:v3c115",
+          "npci-source-86176183bef6bbabbdd2a777:p1:v3c2",
+          "npci-source-789849cff2721416087f56b4:p1:v3c1"
+        ],
+        "protected_seed_ids": [
+          "2026-OC-128A:p1:v3c1",
+          "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c2",
+          "npci-source-b46ab77f9c89add99339c841:p1:v3c2",
+          "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c1"
+        ],
+        "topic_query": "When do the UPI   deemed debit changes take effect, and what did   exclude?",
+        "table_focus_ids": [],
+        "phase_focus_ids": [],
+        "overview_change_ids": [],
+        "phase_companion_ids": []
+      },
+      "retrieval_seed_policy": "balanced",
+      "research_policy": "publisher_neutral_v2",
+      "followup_query": null,
+      "query_plan": {
+        "query": "When do the UPI OC 128A deemed debit changes take effect, and what did OC 128 exclude?",
+        "entity": "",
+        "entity_basis": "unspecified",
+        "requested_aspects": [
+          "timing"
+        ],
+        "product_filter": null,
+        "issue_date_cutoff": null,
+        "selected_document_ids": [],
+        "focus_terms": [
+          "128",
+          "128a",
+          "changes",
+          "debit",
+          "deemed",
+          "did",
+          "effect",
+          "exclude",
+          "oc",
+          "take",
+          "upi"
+        ],
+        "note": "Entity is research context, not an automatic legal-applicability decision. Unknown metadata stays eligible."
+      },
+      "evidence_map": [
+        {
+          "citation": "S1",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "applicability",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S2",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "applicability",
+            "timing"
+          ],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S3",
+          "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+          "title": "UPI OC 128 - Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements",
+            "applicability"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S4",
+          "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+          "title": "UPI OC 128 - Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Remitter Bank",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S5",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S6",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S7",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S8",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "applicability"
+          ],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S9",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S10",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S11",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S12",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "graph_anchor"
+        },
+        {
+          "citation": "S13",
+          "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+          "title": "UPI OC 128 - Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Annex I.",
+          "aspects": [
+            "applicability",
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S14",
+          "document_id": "npci-source-b46ab77f9c89add99339c841",
+          "title": "Circular 45 - UPI OC 45 – Solution to reduce Deemed Transactions",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S15",
+          "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+          "title": "UPI OC 128 - Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Remitter Bank",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S16",
+          "document_id": "2026-OC-128A",
+          "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 2,
+          "section": "Document opening",
+          "aspects": [],
+          "applicability": {},
+          "issue_date": "2026-07-03",
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "machine_extraction_not_verified_word_for_word",
+          "retrieval_reason": "direct_match"
+        },
+        {
+          "citation": "S17",
+          "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+          "title": "UPI OC 128 - Extension of additional response codes under Deemed Debit for mandate execution",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 3,
+          "section": "Annex I.",
+          "aspects": [
+            "changes"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        },
+        {
+          "citation": "S18",
+          "document_id": "npci-source-b46ab77f9c89add99339c841",
+          "title": "Circular 45 - UPI OC 45 – Solution to reduce Deemed Transactions",
+          "source_group": "www.npci.org.in",
+          "document_type": "Unrecorded",
+          "page": 1,
+          "section": "Document opening",
+          "aspects": [
+            "requirements"
+          ],
+          "applicability": {},
+          "issue_date": null,
+          "updated_on": null,
+          "effective_date": null,
+          "extraction_review": "imported_text_not_verified",
+          "retrieval_reason": "qualification_context"
+        }
+      ],
+      "aspect_coverage": [
+        {
+          "aspect": "timing",
+          "label": "Dates and timelines",
+          "citations": [
+            "S2"
+          ],
+          "status": "passages_found"
+        }
+      ],
+      "coverage_basis": "Heuristic passage labels; finding a passage does not prove completeness or legal applicability.",
+      "graph_context": {
+        "status": "active",
+        "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+        "topics": [
+          "upi_deemed_debit"
+        ],
+        "max_hops": 2,
+        "max_graph_chunks": 12,
+        "relationships": [
+          {
+            "from_id": "2026-OC-128A",
+            "to_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+            "type": "amends_aspect",
+            "aspect": "deemed_debit_response_codes_and_operations",
+            "evidence_anchor": "dd_amendment",
+            "effective_date": "2026-07-15",
+            "effective_date_anchor": "dd_effective",
+            "review_status": "proposed_ai_assisted"
+          }
+        ],
+        "expected_anchor_ids": [
+          "dd_original",
+          "dd_original_codes",
+          "dd_amendment",
+          "dd_capital_market",
+          "dd_other_otm",
+          "dd_settlement",
+          "dd_genuine",
+          "dd_report",
+          "dd_reconciliation",
+          "dd_expiry",
+          "dd_claim_window",
+          "dd_execution",
+          "dd_effective"
+        ],
+        "source_gaps": [],
+        "cautions": [],
+        "review_status": "proposed_ai_assisted",
+        "limitation": "Proposed links guide source retrieval only. No automatic supersession or current-applicability decision.",
+        "anchor_coverage": [
+          {
+            "anchor_id": "dd_original",
+            "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_original_codes",
+            "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_amendment",
+            "document_id": "2026-OC-128A",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_capital_market",
+            "document_id": "2026-OC-128A",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_other_otm",
+            "document_id": "2026-OC-128A",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_settlement",
+            "document_id": "2026-OC-128A",
+            "page": 1,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_genuine",
+            "document_id": "2026-OC-128A",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_report",
+            "document_id": "2026-OC-128A",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_reconciliation",
+            "document_id": "2026-OC-128A",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_expiry",
+            "document_id": "2026-OC-128A",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_claim_window",
+            "document_id": "2026-OC-128A",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_execution",
+            "document_id": "2026-OC-128A",
+            "page": 2,
+            "included": true
+          },
+          {
+            "anchor_id": "dd_effective",
+            "document_id": "2026-OC-128A",
+            "page": 2,
+            "included": true
+          }
+        ],
+        "complete_within_pilot": true
+      }
+    },
+    "sources": [
+      {
+        "id": "2026-OC-128A:p1:v3c1",
+        "document_id": "2026-OC-128A",
+        "page": 1,
+        "text": "NATIONAL PAYMENTS: piste S00 | FORWPRD NPCI/UPI/OC-128A/2026-27 3° July 2026 To, All Members — Unified Payments Interface (UPI) a Dear Sir/Madam, Sub: Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution With reference to UP! OC no. NPCI/UPI/OC No. 128/2021-22 dated 14°\" December 2021, response codes VH, K1, 59, and VO were excluded from the deemed debit scope. Basis the ecosystem feedback, the scope of Deemed Debit (DD) scenario are updated as mentioned below: Changes in the Deemed Debit Scenario: Decline Response Code and Description Decline B bee! P P ¥ Applicabilit 59 — Suspected fraud, decline/transaction declined | . | 1 | based on risk score by remitter | Remitter Bank Yes 2 K1 — Suspected fraud, decline/transaction declined Remitter Bank Yes based on risk score by remitter 3 | VO — Payment stopped by court order Remitter Bank No 4 |VH-— Mandate signature is tampered or corrupt Remitter Bank No 5 | VU/QD-— Mandate expired ae ae eed No 6 | VSs- Duplicate mandate request | ali Bank & Payer No | Note: No changes for any other response codes",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 88,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 0,
+        "end_word": 187,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "2026-OC-128A:p1:v3c2",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "remitter_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_amendment",
+        "graph_scope": [],
+        "citation": "S1",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_amendment",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "applicability",
+          "changes"
+        ]
+      },
+      {
+        "id": "2026-OC-128A:p2:v3c9",
+        "document_id": "2026-OC-128A",
+        "page": 2,
+        "text": "e) Issuer may raise chargebacks with appropriate reason codes for mandates executed post their validity period (Chargeback reason code 1081 — Transaction not settled within the specified timeframes) and duplicate executions (Chargeback reason code 1084 - Duplicate/Multiple Transaction), wherever applicable. Members to take note of the above and update the process accordingly. The changes in deemed debit applicability in the URCS system will be effective from 15\" July 2026. Your Sincerely, 7 SD/- Giridhar GM Chief Customer Success 1001A, The Capital, B Wing, 10\" Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 051. Togethen (3 ee aera ener Rie CIN: U74990MH2008NPL189067",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 212,
+        "end_word": 313,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "e)",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-128A:p2:v3c8",
+        "next_chunk_id": "",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_effective",
+        "graph_scope": [],
+        "citation": "S2",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_effective",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "applicability",
+          "timing"
+        ]
+      },
+      {
+        "id": "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c1",
+        "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+        "page": 1,
+        "text": "NPCI e Lpe hi at NATIONALPAYMENTSCORPORATIONOFINDIA NPCI/UPI/OCNo.128/2021-22 14th December, 2021 To All Members-Unified Payment Interface DearMadam/Sir, Subiect: Extension of additional response codes under Deemed Debit for mandate execution Mandate transactions functions with the premise that any mandate that is created successfully must also be executed successfully. To reduce the remitter end declines in case of the mandates execution including use case of [POs, we have developed the functionality of Deemed Debit (DD) for financial mandate execution which was introduced through UPI OC 88 dated 14th May, 2020 - Migration of \"UP] - RGCS\" system to “UPI Real Time Clearing & Settlement\" (URCS) system w.e.f. 25th May 2020 wherein a few response codes under mandate execution was considered as Deemed Debit. Basis the ecosystem feedback, we have now extended the scope of Deemed Debit at the remitter side further wherein any declines at the remitter end shall be considered as Deemed Debit. Only in case if the remitter bank declines the transaction with the below mentioned response codes the transaction shall be considered as failure and shall not be treated as Deemed Debit. Sr. No Decline ResponseCode and Description Decline by 59-- Suspected fraud,decline/transaction declinedbased on",
+        "title": "UPI OC 128 - Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_6b390acecf.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 128",
+        "fiscal_year": "2021-22",
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 0,
+        "end_word": 195,
+        "section_id": "npci-source-1a52e564b7b10a4cc8b13dde:s0",
+        "section_heading": "Document opening",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "",
+        "next_chunk_id": "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c2",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "remitter_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_original",
+        "graph_scope": [],
+        "citation": "S3",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_original",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements",
+          "applicability"
+        ],
+        "citation_companions": [
+          "S4"
+        ]
+      },
+      {
+        "id": "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c2",
+        "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+        "page": 1,
+        "text": "Remitter Bank risk scoreby remitter K1- Suspected fraud, decline/transaction declined based on RemitterBank risk score by remitter VO- Payment stopped by court order Remitter Bank VH- Mandate signature is tampered or corrupt Remitter Bank Any un-responded/declined transactions with invalid response code apart from the above for mandate execution by remitter bank with Purpose Code 1, response shall be treated as Deemed Debit and settlement shall be done by debiting respective remitter bank and credit the same to acquirer bank. The identifier for such settlement shall be with response code RC- 1001A, The Capital, B Wing, 10th Flo0r, BandraKurlaComplex,Bandra(E),Mumbai4ooO51. T: +91 22 40009100 F: +91 22 40009101 contact@npci.org.in www.npci.org.in CIN:U74990MH2008NPL189067",
+        "title": "UPI OC 128 - Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_6b390acecf.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 128",
+        "fiscal_year": "2021-22",
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 195,
+        "end_word": 304,
+        "section_id": "npci-source-1a52e564b7b10a4cc8b13dde:s1",
+        "section_heading": "Remitter Bank",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c1",
+        "next_chunk_id": "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c1",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "remitter_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_original_codes",
+        "graph_scope": [],
+        "citation": "S4",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_original_codes",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ],
+        "citation_companions": [
+          "S3"
+        ]
+      },
+      {
+        "id": "2026-OC-128A:p1:v3c2",
+        "document_id": "2026-OC-128A",
+        "page": 1,
+        "text": "41. For 1PO, RDS and SBMD secondary markets use case (Purpose code ‘01’, ‘25’, ‘76 and where MCC is 6211): In case of declines with response codes ‘VO’, ‘VH’, ‘VU’, ‘QD’ or ‘VS’ i.e. from Sr. No. 3 to 6 mentioned above, Acquirer / Payee may claim the transaction amount if it is as per the mandate created; through BGGD option made available in URCS. [NPCVUPI/OC No. 206A/2024-25 dated 12'\" March 2025]",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 88,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 187,
+        "end_word": 259,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "41.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-128A:p1:v3c1",
+        "next_chunk_id": "2026-OC-128A:p1:v3c3",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_capital_market",
+        "graph_scope": [],
+        "citation": "S5",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_capital_market",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "2026-OC-128A:p1:v3c3",
+        "document_id": "2026-OC-128A",
+        "page": 1,
+        "text": "2. For other OTM use cases (i.e. purpose code ‘01’ and MCC other than 6211) Declines with response codes ‘VO’, ‘VH’, ‘VU’, ‘QD’ or ‘VS’ i.e. from Sr. No. 3 to 6 mentioned above, are to be considered as declined and no service should be rendered by the Acquirer/Payee.",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 88,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 259,
+        "end_word": 308,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-128A:p1:v3c2",
+        "next_chunk_id": "2026-OC-128A:p1:v3c4",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_other_otm",
+        "graph_scope": [],
+        "citation": "S6",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_other_otm",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "2026-OC-128A:p1:v3c4",
+        "document_id": "2026-OC-128A",
+        "page": 1,
+        "text": "3. Any un-responded/declined transactions with response codes apart from those mentioned above for mandate execution transactions with Purpose Code ‘01’ or ‘25’ or ‘76’, shall continue to be treated as Deemed Debit and settlement shall be done by debiting respective Remitter bank and crediting the Acquirer bank. JOOTA, The Capital, B Wing, 10° Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 051- sae T: +91 22 40009100 F: +91 22 40009101 oer ‘on contact@npci.org.in www.npci.org.in eBuild Neem CIN: U74990MH2008NPL189067",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 88,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 308,
+        "end_word": 387,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "3.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-128A:p1:v3c3",
+        "next_chunk_id": "2026-OC-128A:p2:v3c1",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "remitter_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_settlement",
+        "graph_scope": [],
+        "citation": "S7",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_settlement",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "2026-OC-128A:p2:v3c7",
+        "document_id": "2026-OC-128A",
+        "page": 2,
+        "text": "c) Acquirer banks can raise BGGD, wherever applicable, within the mandate validity period.",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 168,
+        "end_word": 181,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "c)",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-128A:p2:v3c6",
+        "next_chunk_id": "2026-OC-128A:p2:v3c8",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_claim_window",
+        "graph_scope": [],
+        "citation": "S8",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_claim_window",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "applicability"
+        ]
+      },
+      {
+        "id": "2026-OC-128A:p2:v3c8",
+        "document_id": "2026-OC-128A",
+        "page": 2,
+        "text": "d) Acquirer/Payee are advised to process executions within the mandate validity period and no duplicate executions are processed. In case of such instances, Acquirers should reconcile and process credit adjustments upfront.",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 181,
+        "end_word": 212,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "d)",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-128A:p2:v3c7",
+        "next_chunk_id": "2026-OC-128A:p2:v3c9",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_execution",
+        "graph_scope": [],
+        "citation": "S9",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_execution",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "2026-OC-128A:p2:v3c6",
+        "document_id": "2026-OC-128A",
+        "page": 2,
+        "text": "b) Remitter banks to ensure that funds blocked in the customer's account are auto unblocked upon expiry of the mandate period.",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 147,
+        "end_word": 168,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "b)",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-128A:p2:v3c5",
+        "next_chunk_id": "2026-OC-128A:p2:v3c7",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "remitter_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_expiry",
+        "graph_scope": [],
+        "citation": "S10",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_expiry",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "2026-OC-128A:p2:v3c5",
+        "document_id": "2026-OC-128A",
+        "page": 2,
+        "text": "a) Remitter and Acquirer banks are advised to perform three (3) way reconciliation for non- financial requests (create, update, revoke) and financial requests (execution) both with Mandate raw file and transaction raw file (including ‘Deemed Debit’ file) respectively.",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 109,
+        "end_word": 147,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "a)",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-128A:p2:v3c4",
+        "next_chunk_id": "2026-OC-128A:p2:v3c6",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_reconciliation",
+        "graph_scope": [],
+        "citation": "S11",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_reconciliation",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "2026-OC-128A:p2:v3c3",
+        "document_id": "2026-OC-128A",
+        "page": 2,
+        "text": "5. The identifier for such settlement shall be with response code ‘DD’ (Deemed Debit) in URCS for identifying the deemed debit transactions separately and initiate suitable actions. Also, additional report for transaction treated as Deemed Debit is made available to the member banks in URCS. All member banks are advised to use the Deemed Debit report and raw files for reconciliation purpose and necessary actions.",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 37,
+        "end_word": 102,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "5.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-128A:p2:v3c2",
+        "next_chunk_id": "2026-OC-128A:p2:v3c4",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "graph_anchor": "dd_report",
+        "graph_scope": [],
+        "citation": "S12",
+        "retrieval_reason": "graph_anchor",
+        "via_document_id": "",
+        "relation": {
+          "anchor_id": "dd_report",
+          "review_status": "proposed_ai_assisted"
+        },
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c2",
+        "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+        "page": 2,
+        "text": "Annex I. With the increase of scope of Deemed Debit, the acquirer bank has to ensure that there should transactions and reverse the same to respective remitter bank through credit adjustments on same day or T+1 where T is the execution day of the transaction. Remitter banks are aiso advised use the Deemed Debit report for reconciliation purpose and necessary actions. With reference to the above request the member banks to take note of the above enhancement and undertake the requisite changes. Yours sincerely, Saiprasad Nabar Chief Online Products Operations & Technology 1001A, The Capital, B Wing, 10th Floor, BandraKurlaComplex,Bandra(E),Mumbai4ooQ51. T: +91 22 40009100 F: +91 22 40009101 contact@npci.org.inwww.npci.org.in CIN:U74990MH2008NPL189067",
+        "title": "UPI OC 128 - Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_6b390acecf.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 128",
+        "fiscal_year": "2021-22",
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 49,
+        "end_word": 159,
+        "section_id": "npci-source-1a52e564b7b10a4cc8b13dde:s2",
+        "section_heading": "Annex I.",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c1",
+        "next_chunk_id": "npci-source-1a52e564b7b10a4cc8b13dde:p3:v3c1",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "remitter_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03062,
+        "citation": "S13",
+        "rerank_score": 3.72723,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "applicability",
+          "changes"
+        ]
+      },
+      {
+        "id": "npci-source-b46ab77f9c89add99339c841:p1:v3c2",
+        "document_id": "npci-source-b46ab77f9c89add99339c841",
+        "page": 1,
+        "text": "2) Best practices to reduce - ‘Deemed approved’ transactions, ‘Unsuccessful debit Reversals’ and ‘overall declines’ Objective: Objective of this circular is to explain the process to reduce deemed approved & debit time out transactions (requiring DRC from Member banks) in UPI. This shall help to reduce operational work, avoid customer complaints and enhance positive user experience. To meet the above objective, we propose following changes: Other key requirements:",
+        "title": "Circular 45 - UPI OC 45 – Solution to reduce Deemed Transactions",
+        "circular_number": "45",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_45_Solutions_to_reduce_deemed_approved_transaction_d745e97fed.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 45",
+        "fiscal_year": "2018-19",
+        "source_coverage": {
+          "total_pages": 7,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 30,
+        "end_word": 98,
+        "section_id": "npci-source-b46ab77f9c89add99339c841:s0",
+        "section_heading": "Document opening",
+        "clause_label": "2)",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-b46ab77f9c89add99339c841:p1:v3c1",
+        "next_chunk_id": "npci-source-b46ab77f9c89add99339c841:p1:v3c3",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.03151,
+        "citation": "S14",
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      },
+      {
+        "id": "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c1",
+        "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+        "page": 2,
+        "text": "NPCI NATIONAL PAYMENTS CORPORATION OFINDIA DD (Deemed Debit) in URCS for identifying the deemed debit transactions separately and initiate suitable actions in CBs. Also, additional report for transaction treated as Deemed Debit is also provided to the member banks in URCs. The format of such report is mentioned in",
+        "title": "UPI OC 128 - Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_6b390acecf.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 128",
+        "fiscal_year": "2021-22",
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 0,
+        "end_word": 49,
+        "section_id": "npci-source-1a52e564b7b10a4cc8b13dde:s1",
+        "section_heading": "Remitter Bank",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-1a52e564b7b10a4cc8b13dde:p1:v3c2",
+        "next_chunk_id": "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c2",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "remitter_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.0315,
+        "citation": "S15",
+        "rerank_score": 3.60054,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "2026-OC-128A:p2:v3c2",
+        "document_id": "2026-OC-128A",
+        "page": 2,
+        "text": "4. Payer PSPs / Remitter Banks to ensure that declines under the above mentioned response codes which are excluded for ‘Deémed Debit’ are populated strictly for genuine scenarios only.",
+        "title": "Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128A",
+        "series": "UPI",
+        "issue_date": "2026-07-03",
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_A_Addendum_to_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_3b1e59eab2.pdf",
+        "method": "ocr",
+        "review_status": "machine_extraction_not_verified_word_for_word",
+        "needs_priority_review": false,
+        "ocr_confidence": 91,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "OC 128A",
+        "fiscal_year": null,
+        "source_coverage": {
+          "total_pages": 2,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "existing_v04"
+        },
+        "metadata_quality": "existing_source_metadata",
+        "start_word": 8,
+        "end_word": 37,
+        "section_id": "2026-OC-128A:s0",
+        "section_heading": "Document opening",
+        "clause_label": "4.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "2026-OC-128A:p2:v3c1",
+        "next_chunk_id": "2026-OC-128A:p2:v3c3",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "128",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "payer_psp",
+          "remitter_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "score": 0.02947,
+        "citation": "S16",
+        "rerank_score": 1.21768,
+        "retrieval_reason": "direct_match",
+        "via_document_id": "",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": []
+      },
+      {
+        "id": "npci-source-1a52e564b7b10a4cc8b13dde:p3:v3c1",
+        "document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+        "page": 3,
+        "text": "Annex! Please find the details available in the transaction Deemed Debit File Sr, No Particulars (Headers in report) Description TXN ID TransactionID TXN Type Transaction Type TXN Date Transaction Date TXN Time TransactionTime Settlement Date TransactionSettlementDate Response Code Response Code Error Code Error Code RRN Reference No STAN System Trace Audit Number 10 UMN/PayerAddress UMN/PayerAddress 11 InitiationMode Initiation Mode 12 Purpose Code Purpose Code 13 Payer Mcc Payer Merchant CategoryCode 14 Payee Mcc Payee Merchant Category Code 15 Payee Address Payee VPA 16 RemitterBank Remitter Bank 17 BeneficiaryBank BeneficiaryBank 18 BeneficiaryAccount Number Beneficiary Account Number 19 RemitterAccount Number RemitterAccountNumber 20 Amount Transaction Amount 21 PayerpSP PayerPSP",
+        "title": "UPI OC 128 - Extension of additional response codes under Deemed Debit for mandate execution",
+        "circular_number": "128",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_128_Extension_of_additional_response_codes_under_Deemed_Debit_for_mandate_execution_6b390acecf.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 128",
+        "fiscal_year": "2021-22",
+        "source_coverage": {
+          "total_pages": 3,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 0,
+        "end_word": 106,
+        "section_id": "npci-source-1a52e564b7b10a4cc8b13dde:s2",
+        "section_heading": "Annex I.",
+        "clause_label": "",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-1a52e564b7b10a4cc8b13dde:p2:v3c2",
+        "next_chunk_id": "",
+        "feature_ids": [
+          "autopay"
+        ],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [
+          "remitter_bank"
+        ],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S17",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-1a52e564b7b10a4cc8b13dde",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "changes"
+        ]
+      },
+      {
+        "id": "npci-source-b46ab77f9c89add99339c841:p1:v3c3",
+        "document_id": "npci-source-b46ab77f9c89add99339c841",
+        "page": 1,
+        "text": "1. Robust Infrastructure You are all aware that UPI volumes are growing significantly day by day. Thus, with the increase in volumes, if the infrastructure (switching capacity, network bandwidth & servers/DB capacity etc.) is not resized on time, then the volume of decline & deemed approved transactions will increase. Hence, to mitigate the above issue, it is proposed that all UPI members are required to check the system capacity (switching capacity, network bandwidth & servers/DB capacity, application capacity etc.) and resize the same immediately when the need arises. Please ensure that your systems i.e. Production (PR), High Availability (HA)/Backup system & Disaster Recovery (DR) systems are in sync and DR should be ready so as to invoke in case of any issue in Production/Primary or HA systems. Sr. No Proposal/Developments For detailed process refer- 1 Implementation of new response code RC-CS for CRR (Credit Reversal Request)",
+        "title": "Circular 45 - UPI OC 45 – Solution to reduce Deemed Transactions",
+        "circular_number": "45",
+        "series": "UPI",
+        "issue_date": null,
+        "listed_update_date": null,
+        "source_url": "https://www.npci.org.in/uploads/UPI_OC_45_Solutions_to_reduce_deemed_approved_transaction_d745e97fed.pdf",
+        "method": "imported_markdown",
+        "review_status": "imported_text_not_verified",
+        "needs_priority_review": false,
+        "ocr_confidence": null,
+        "product_memberships": [
+          "UPI"
+        ],
+        "reference_label": "Reference 45",
+        "fiscal_year": "2018-19",
+        "source_coverage": {
+          "total_pages": 7,
+          "empty_pages": [],
+          "thin_pages": [],
+          "page_count_verified": true,
+          "origin": "imported_markdown"
+        },
+        "metadata_quality": "inventory_unverified",
+        "start_word": 98,
+        "end_word": 244,
+        "section_id": "npci-source-b46ab77f9c89add99339c841:s0",
+        "section_heading": "Document opening",
+        "clause_label": "1.",
+        "chunker_version": "clauses-v1",
+        "segmentation_status": "heuristic_not_reviewed",
+        "previous_chunk_id": "npci-source-b46ab77f9c89add99339c841:p1:v3c2",
+        "next_chunk_id": "npci-source-b46ab77f9c89add99339c841:p1:v3c4",
+        "feature_ids": [],
+        "family": "",
+        "feature_basis": "title_and_clause_regex_unreviewed",
+        "roles": [],
+        "role_basis": "text_regex_unreviewed",
+        "citation": "S18",
+        "retrieval_reason": "qualification_context",
+        "via_document_id": "npci-source-b46ab77f9c89add99339c841",
+        "relation": null,
+        "source_group": "www.npci.org.in",
+        "document_type": "Unrecorded",
+        "applicability": {},
+        "evidence_aspects": [
+          "requirements"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "The UPI OC 128A deemed debit changes take effect from 15th July 2026.",
+        "sources": [
+          "S2"
+        ],
+        "draft_index": 1,
+        "support_status": "automated_supported"
+      },
+      {
+        "text": "UPI OC 128 excluded response codes VH, K1, 59, and VO from the deemed debit scope.",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "draft_index": 2,
+        "support_status": "automated_supported"
+      }
+    ],
+    "warnings": [
+      "Coverage is limited to the imported snapshot. Issue dates are not effective dates. OCR text may contain errors; verify figures and tables against the original.",
+      "Graph-assisted retrieval: source-anchored proposed links; independent review is pending. Preserve each requirement's scope and effective date. A partial amendment does not replace the entire original circular. Current applicability beyond the indexed sources is unverified.",
+      "Some evidence was omitted by the passage/character budget. Coverage is partial.",
+      "Imported document metadata and extraction remain unverified; consult the original PDFs. Unknown issue dates are excluded when using an issue-date cutoff.",
+      "Claims are automatically checked against cited excerpts. This is not independent expert verification. Uncertain or unsupported claims are withheld for review.",
+      "Citation IDs are validated. Whether each citation supports its claim still requires review.",
+      "The answer may omit a material qualification or contain an unresolved difference in scope. Inspect the evidence review below."
+    ],
+    "answer": "Potentially incomplete draft — the advisory review flagged a possible qualification or scope gap. Inspect the evidence before reuse.",
+    "abstained": false,
+    "central_answer_status": "retained",
+    "response_status": "incomplete",
+    "coverage_check": {
+      "status": "issues_flagged",
+      "findings": [
+        {
+          "kind": "possible_conflict",
+          "reason": "The answer states that OC 128 excluded response codes VH, K1, 59, and VO from the deemed debit scope. However, evidence S3.2 and S4.1 list only five specific codes (59, K1, VO, VH, VU/QD) as exceptions in the original OC 128 text provided. The answer includes 'K1' which is listed in S4.1 but the phrasing in S1.1 ('response codes VH, K1, 59, and VO were excluded') matches the answer exactly, while S3.2/S4.1 lists them as part of a longer list where VU/QD is also mentioned later in S4.1. The answer does not mention VU/QD or VSs which are listed in S4.1 and S5.1 as excluded codes under the same circular. This creates an omission of other excluded codes present in the source text.",
+          "quotes": [
+            {
+              "citation": "S1",
+              "quote": "NATIONAL PAYMENTS: piste S00 | FORWPRD NPCI/UPI/OC-128A/2026-27 3° July 2026 To, All Members — Unified Payments Interface (UPI) a Dear Sir/Madam, Sub: Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution With reference to UP! OC no. NPCI/UPI/OC No. 128/2021-22 dated 14°\" December 2021, response codes VH, K1, 59, and VO were excluded from the deemed debit scope. Basis the ecosystem feedback, the scope of Deemed Debit (DD) scenario are updated as mentioned below: Changes in the Deemed Debit Scenario: Decline Response Code and Description Decline B bee! P P ¥ Applicabilit 59 — Suspected fraud, decline/transaction declined | . | 1 | based on risk"
+            },
+            {
+              "citation": "S3",
+              "quote": " (URCS) system w.e.f. 25th May 2020 wherein a few response codes under mandate execution was considered as Deemed Debit. Basis the ecosystem feedback, we have now extended the scope of Deemed Debit at the remitter side further wherein any declines at the remitter end shall be considered as Deemed Debit. Only in case if the remitter bank declines the transaction with the below mentioned response codes the transaction shall be considered as failure and shall not be treated as Deemed Debit. Sr. No Decline ResponseCode and Description Decline by 59-- Suspected fraud,decline/transaction declinedbased on"
+            },
+            {
+              "citation": "S4",
+              "quote": "Remitter Bank risk scoreby remitter K1- Suspected fraud, decline/transaction declined based on RemitterBank risk score by remitter VO- Payment stopped by court order Remitter Bank VH- Mandate signature is tampered or corrupt Remitter Bank Any un-responded/declined transactions with invalid response code apart from the above for mandate execution by remitter bank with Purpose Code 1, response shall be treated as Deemed Debit and settlement shall be done by debiting respective remitter bank and credit the same to acquirer bank. The identifier for such settlement shall be with response code RC- 1001A, The Capital, B Wing, 10th Flo0r, BandraKurlaComplex,Bandra(E),Mumbai4ooO51. T: +91 22"
+            }
+          ]
+        },
+        {
+          "kind": "scope_unclear",
+          "reason": "The answer claims OC 128 excluded specific response codes, but S3.2 and S4.1 show that the original circular (OC 128) defines a list of excluded codes including VU/QD and VSs alongside VH, K1, 59, and VO. The answer omits VU/QD and VSs from its statement about what was excluded, potentially implying an incomplete or inaccurate summary of the exclusions defined in OC 128.",
+          "quotes": [
+            {
+              "citation": "S3",
+              "quote": " (URCS) system w.e.f. 25th May 2020 wherein a few response codes under mandate execution was considered as Deemed Debit. Basis the ecosystem feedback, we have now extended the scope of Deemed Debit at the remitter side further wherein any declines at the remitter end shall be considered as Deemed Debit. Only in case if the remitter bank declines the transaction with the below mentioned response codes the transaction shall be considered as failure and shall not be treated as Deemed Debit. Sr. No Decline ResponseCode and Description Decline by 59-- Suspected fraud,decline/transaction declinedbased on"
+            },
+            {
+              "citation": "S4",
+              "quote": "Remitter Bank risk scoreby remitter K1- Suspected fraud, decline/transaction declined based on RemitterBank risk score by remitter VO- Payment stopped by court order Remitter Bank VH- Mandate signature is tampered or corrupt Remitter Bank Any un-responded/declined transactions with invalid response code apart from the above for mandate execution by remitter bank with Purpose Code 1, response shall be treated as Deemed Debit and settlement shall be done by debiting respective remitter bank and credit the same to acquirer bank. The identifier for such settlement shall be with response code RC- 1001A, The Capital, B Wing, 10th Flo0r, BandraKurlaComplex,Bandra(E),Mumbai4ooO51. T: +91 22"
+            },
+            {
+              "citation": "S5",
+              "quote": "41. For 1PO, RDS and SBMD secondary markets use case (Purpose code ‘01’, ‘25’, ‘76 and where MCC is 6211): In case of declines with response codes ‘VO’, ‘VH’, ‘VU’, ‘QD’ or ‘VS’ i.e. from Sr. No. 3 to 6 mentioned above, Acquirer / Payee may claim the transaction amount if it is as per the mandate created; through BGGD option made available in URCS. [NPCVUPI/OC No. 206A/2024-25 dated 12'\" March 2025]"
+            }
+          ]
+        },
+        {
+          "kind": "possible_conflict",
+          "reason": "Evidence S2.1 states that changes in deemed debit applicability will be effective from 15th July 2026. However, evidence S1.1 references UP! OC no. NPCI/UPI/OC No. 128/2021-22 dated 14th December 2021 as the basis for excluding certain codes, while S3.2 and S4.1 confirm that OC 128 was issued on 14th December 2021. The answer correctly identifies the effective date of changes in OC 128A (July 2026) but does not clarify whether the exclusions mentioned were part of the original OC 128 or introduced later, which could lead to confusion about when those specific exclusions took effect versus when the addendum changed them.",
+          "quotes": [
+            {
+              "citation": "S1",
+              "quote": "NATIONAL PAYMENTS: piste S00 | FORWPRD NPCI/UPI/OC-128A/2026-27 3° July 2026 To, All Members — Unified Payments Interface (UPI) a Dear Sir/Madam, Sub: Addendum to OC-128 Extension of additional response codes under Deemed Debit for mandate execution With reference to UP! OC no. NPCI/UPI/OC No. 128/2021-22 dated 14°\" December 2021, response codes VH, K1, 59, and VO were excluded from the deemed debit scope. Basis the ecosystem feedback, the scope of Deemed Debit (DD) scenario are updated as mentioned below: Changes in the Deemed Debit Scenario: Decline Response Code and Description Decline B bee! P P ¥ Applicabilit 59 — Suspected fraud, decline/transaction declined | . | 1 | based on risk"
+            },
+            {
+              "citation": "S2",
+              "quote": "e) Issuer may raise chargebacks with appropriate reason codes for mandates executed post their validity period (Chargeback reason code 1081 — Transaction not settled within the specified timeframes) and duplicate executions (Chargeback reason code 1084 - Duplicate/Multiple Transaction), wherever applicable. Members to take note of the above and update the process accordingly. The changes in deemed debit applicability in the URCS system will be effective from 15\" July 2026. Your Sincerely, 7 SD/- Giridhar GM Chief Customer Success 1001A, The Capital, B Wing, 10\" Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400 051. Togethen (3 ee aera ener Rie CIN: U74990MH2008NPL189067"
+            },
+            {
+              "citation": "S3",
+              "quote": " (URCS) system w.e.f. 25th May 2020 wherein a few response codes under mandate execution was considered as Deemed Debit. Basis the ecosystem feedback, we have now extended the scope of Deemed Debit at the remitter side further wherein any declines at the remitter end shall be considered as Deemed Debit. Only in case if the remitter bank declines the transaction with the below mentioned response codes the transaction shall be considered as failure and shall not be treated as Deemed Debit. Sr. No Decline ResponseCode and Description Decline by 59-- Suspected fraud,decline/transaction declinedbased on"
+            }
+          ]
+        },
+        {
+          "kind": "scope_unclear",
+          "reason": "The answer states that OC 128 excluded response codes VH, K1, 59, and VO, but S4.1 and S5.1 indicate that additional codes like VU/QD and VSs were also excluded under the same circular for certain scenarios (e.g., mandate expired or duplicate mandate request). The answer fails to mention these additional exclusions, creating an incomplete picture of what OC 128 actually excluded.",
+          "quotes": [
+            {
+              "citation": "S4",
+              "quote": "Remitter Bank risk scoreby remitter K1- Suspected fraud, decline/transaction declined based on RemitterBank risk score by remitter VO- Payment stopped by court order Remitter Bank VH- Mandate signature is tampered or corrupt Remitter Bank Any un-responded/declined transactions with invalid response code apart from the above for mandate execution by remitter bank with Purpose Code 1, response shall be treated as Deemed Debit and settlement shall be done by debiting respective remitter bank and credit the same to acquirer bank. The identifier for such settlement shall be with response code RC- 1001A, The Capital, B Wing, 10th Flo0r, BandraKurlaComplex,Bandra(E),Mumbai4ooO51. T: +91 22"
+            },
+            {
+              "citation": "S5",
+              "quote": "41. For 1PO, RDS and SBMD secondary markets use case (Purpose code ‘01’, ‘25’, ‘76 and where MCC is 6211): In case of declines with response codes ‘VO’, ‘VH’, ‘VU’, ‘QD’ or ‘VS’ i.e. from Sr. No. 3 to 6 mentioned above, Acquirer / Payee may claim the transaction amount if it is as per the mandate created; through BGGD option made available in URCS. [NPCVUPI/OC No. 206A/2024-25 dated 12'\" March 2025]"
+            },
+            {
+              "citation": "S6",
+              "quote": "2. For other OTM use cases (i.e. purpose code ‘01’ and MCC other than 6211) Declines with response codes ‘VO’, ‘VH’, ‘VU’, ‘QD’ or ‘VS’ i.e. from Sr. No. 3 to 6 mentioned above, are to be considered as declined and no service should be rendered by the Acquirer/Payee."
+            }
+          ]
+        }
+      ],
+      "basis": "Automated same-model review of supplied evidence only; not exhaustive or independent verification."
+    },
+    "elapsed_ms": 20485,
+    "timing": {
+      "total_seconds": 20.485,
+      "budget_seconds": 120.0,
+      "stages": [
+        {
+          "stage": "retrieval",
+          "seconds": 0.032
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.015
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.094
+        },
+        {
+          "stage": "embedding",
+          "seconds": 0.015
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 0.0
+        },
+        {
+          "stage": "model_metadata",
+          "seconds": 0.016
+        },
+        {
+          "stage": "retrieval",
+          "seconds": 1.375
+        },
+        {
+          "stage": "generation",
+          "seconds": 5.14
+        },
+        {
+          "stage": "claim_support",
+          "seconds": 1.985
+        },
+        {
+          "stage": "coverage",
+          "seconds": 11.797
+        }
+      ],
+      "model_calls": [
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 39,
+          "output_tokens": null,
+          "load_seconds": 0.003,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.015
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.016
+        },
+        {
+          "stage": "embedding",
+          "status": "completed",
+          "timeout_seconds": 20.0,
+          "prompt_tokens": 48,
+          "output_tokens": null,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.0,
+          "decode_seconds": 0.0,
+          "done_reason": null,
+          "seconds": 0.015
+        },
+        {
+          "stage": "model_metadata",
+          "status": "completed",
+          "timeout_seconds": 10.0,
+          "seconds": 0.016
+        },
+        {
+          "stage": "generation",
+          "status": "completed",
+          "timeout_seconds": 60.0,
+          "prompt_tokens": 8753,
+          "output_tokens": 128,
+          "load_seconds": 0.003,
+          "prompt_seconds": 2.998,
+          "decode_seconds": 1.946,
+          "done_reason": "stop",
+          "seconds": 5.14
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 558,
+          "output_tokens": 31,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.258,
+          "decode_seconds": 0.514,
+          "done_reason": "stop",
+          "seconds": 0.985
+        },
+        {
+          "stage": "claim_support",
+          "status": "completed",
+          "timeout_seconds": 12.0,
+          "prompt_tokens": 1523,
+          "output_tokens": 31,
+          "load_seconds": 0.002,
+          "prompt_seconds": 0.539,
+          "decode_seconds": 0.415,
+          "done_reason": "stop",
+          "seconds": 1.0
+        },
+        {
+          "stage": "coverage",
+          "status": "completed",
+          "timeout_seconds": 15.0,
+          "prompt_tokens": 5589,
+          "output_tokens": 719,
+          "load_seconds": 0.002,
+          "prompt_seconds": 1.861,
+          "decode_seconds": 9.798,
+          "done_reason": "stop",
+          "seconds": 11.781
+        }
+      ]
+    }
+  },
+  "seconds": 20.485,
+  "citation_ids_resolve": true,
+  "answer_characters": 151
+}

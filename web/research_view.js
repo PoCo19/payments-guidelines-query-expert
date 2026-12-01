@@ -2,6 +2,18 @@
   'use strict';
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const cite = value => '<button class="citation-button" data-citation="'+esc(value)+'">'+esc(value)+'</button>';
+  function warningText(warning, sources=[]) {
+    let text=String(warning);
+    // Match only the leading source identifier, never rewrite source quotations.
+    const source=sources.find(s=>s.document_id && text.startsWith(s.document_id+':'));
+    if(source?.title) text=source.title+text.slice(source.document_id.length);
+    return text.replace('Some evidence was omitted by the passage/character budget. Coverage is partial.',
+      'Not all retrieved evidence fit in this answer. Coverage is partial.')
+      .replace('Research entity was not specified. Source-specific applicability must remain explicit in the answer.',
+      'No participant role was selected. Check which requirements apply to your organisation.')
+      .replace('additional completeness review','automated completeness check')
+      .replace('Inspect the evidence review below.','Open Evidence limitations to inspect the flagged points.');
+  }
   function answerNotice(result) {
     if (result.response_status === 'incomplete' && result.claims?.length)
       return 'This answer may be incomplete. Evidence checks found a possible gap in support, scope or qualifications; inspect the sources and the details below.';
@@ -38,7 +50,7 @@
     }
     html += '<ul>'+Array.from(documents.values()).map(s=>'<li>'+esc(s.title)+' · '+esc(s.source_group)+(s.document_type && s.document_type!=='Unrecorded' ? ' · '+esc(s.document_type) : '')+'<br>'+s.citations.map(cite).join(' ')+'</li>').join('')+'</ul></details>';
     if (review?.status === 'issues_flagged') {
-      html += '<details class="notice" open><summary>Evidence limitations — possible gaps or conflicting qualifications</summary><p>Automatic checks flagged these points. Compare them with the sources; this is not a request sent to a human reviewer.</p>'+(review.findings || []).map(f=>'<p><b>'+esc(f.kind.replaceAll('_',' '))+':</b> '+esc(f.reason)+'</p>'+f.quotes.map(q=>'<blockquote>'+cite(q.citation)+' '+esc(q.quote)+'</blockquote>').join('')).join('')+'</details>';
+      html += '<details class="notice"><summary>Evidence limitations — inspect flagged points</summary><p>Automated checks flagged these possible gaps or conflicting qualifications. Verify them against the cited sources.</p>'+(review.findings || []).map(f=>'<p><b>'+esc(f.kind.replaceAll('_',' '))+':</b> '+esc(f.reason)+'</p>'+f.quotes.map(q=>'<blockquote>'+cite(q.citation)+' '+esc(q.quote)+'</blockquote>').join('')).join('')+'</details>';
     } else if (review) {
       html += '<p class="micro">'+esc(checkLabel(review.status))+'</p>';
       if (review.failure_reason) html += '<details class="trace-box"><summary>Why the check could not complete</summary><p>'+esc(review.failure_reason)+'</p><p>An unsuccessful check does not establish completeness.</p></details>';
@@ -58,7 +70,7 @@
     }
     return text;
   }
-  const api = {render, markdown, answerNotice, checkLabel, progressLabel};
+  const api = {render, markdown, answerNotice, checkLabel, progressLabel, warningText};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.ResearchView = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

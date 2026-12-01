@@ -59,7 +59,13 @@ class Engine:
         self.data_dir = Path(data_dir or ROOT / self.config.get("data_dir", "data"))
         self.corpus = read_json(self.data_dir / "corpus.json") if (self.data_dir / "corpus.json").exists() else {}
         self.docs = read_json(self.data_dir / "index.json")
+        if self.config.get('source_scope') == 'npci':
+            from npci_scope import is_npci
+            if any(not is_npci(d) for d in self.docs):
+                raise ValueError('NPCI-only configuration contains other or unverified sources. Prepare the NPCI release first.')
         self.by_id = {d["id"]: d for d in self.docs}
+        self.withdrawn_sources={}
+        self.refresh_lifecycle()
         self.pages = [json.loads(x) for x in (self.data_dir / "all_circular_pages.jsonl").read_text(encoding="utf-8-sig").split("\n") if x.strip()]
         self.reviews = load_reviews(self.data_dir) if self.config.get("review_overlays",False) else []
         self.docs,self.pages = apply_reviews(self.docs,self.pages,self.reviews)
@@ -301,8 +307,19 @@ class Engine:
             adaptive_retrieval=self.config.get("adaptive_retrieval",False),reranker_enabled=self.config.get("reranker_enabled",False),claim_check_enabled=self.config.get("claim_check_enabled",False),review_annotations=len(self.reviews),
             fingerprint=self.fingerprint, embedding_model=self.config.get("embedding_model") or None)
 
-    @staticmethod
-    def eligible(doc, series="", cutoff=""):
+    def refresh_lifecycle(self):
+        if not hasattr(self,'withdrawn_sources'):self.withdrawn_sources={}
+        if self.config.get('source_scope')!='npci':return
+        from source_lifecycle import SourceLifecycle,DEFAULT_DB
+        if not hasattr(self,'source_lifecycle'):
+            self.source_lifecycle=SourceLifecycle(Path(self.config.get('monitor_db',DEFAULT_DB)).resolve())
+        previous=self.source_lifecycle.signature
+        self.source_lifecycle.refresh()
+        if previous!=self.source_lifecycle.signature:
+            self.withdrawn_sources={d['id']:proof for d in self.docs if (proof:=self.source_lifecycle.match(d))}
+
+    def eligible(self,doc, series="", cutoff=""):
+        if doc.get('availability') in ('cancelled','withdrawn') or doc['id'] in getattr(self,'withdrawn_sources',{}):return False
         if series and series not in doc.get("product_memberships",[doc["series"]]):
             return False
         if cutoff:
@@ -314,6 +331,7 @@ class Engine:
         return True
 
     def library(self, query="", series="", availability="", cutoff="", fiscal_year=""):
+        self.refresh_lifecycle()
         validate_date(cutoff)
         terms = tokens(query)
         docs = [d for d in self.docs if self.eligible(d, series, cutoff)
@@ -323,6 +341,7 @@ class Engine:
         return [{k:v for k,v in d.items() if k not in ("source_listings","import_variants")} for d in sorted(docs, key=lambda d: d.get("issue_date") or "", reverse=True)]
 
     def search(self, query, method="bm25", series="", cutoff="", k=6, feature="", candidate_mode=False, document_ids=None):
+        self.refresh_lifecycle()
         query = query.strip()
         if not query or len(query) > 2000:
             raise ValueError("Enter a question between 1 and 2000 characters.")
@@ -406,18 +425,25 @@ class Engine:
             note="Same-family grouping and recorded references help navigation. They do not establish supersession or current applicability.")
 
     def document(self, document_id):
-        return dict(document=self.by_id[document_id], pages=[p for p in self.pages if p["document_id"] == document_id],
+        self.refresh_lifecycle()
+        return dict(document=dict(self.by_id[document_id],withdrawal=self.withdrawn_sources.get(document_id)), pages=[p for p in self.pages if p["document_id"] == document_id],
             relationships=self.relationships(document_id), chunks=self.parts_by_doc.get(document_id, []),
             source_coverage=__import__("product_scope").source_coverage(self,document_id),
             features=self.registry.features[document_id], reference_edges=[e for e in self.registry.edges if e["from_id"] == document_id or e["target_id"] == document_id])
 
     @tracked_answer
     def answer(self, payload):
+        self.refresh_lifecycle()
         start = time.perf_counter()
         query = str(payload.get("query", ""))
         answer_style = requested_style(payload.get("answer_style", "auto"), query)
         evidence, trace = assemble(self, query, payload.get("method", "bm25"), payload.get("series", ""),
             payload.get("cutoff", ""), payload.get("feature", ""), payload.get("scope", self.config.get("context_scope", "strict")), payload.get("route","auto"),payload.get("rerank"),payload.get("fiscal_year",""),payload.get("document_ids"),payload.get("entity",""))
+        self.refresh_lifecycle()
+        withdrawn=[s for s in evidence if s.get('document_id') in self.withdrawn_sources]
+        if withdrawn:
+            evidence=[s for s in evidence if s.get('document_id') not in self.withdrawn_sources]
+            trace.setdefault('notes',[]).append('Sources newly listed as withdrawn were excluded before generation; evidence may be incomplete.')
         stage("generation" if payload.get("mode")=="generate" else "retrieval")
         mode = payload.get("mode", "evidence")
         from source_quality_gate import gate_sources
@@ -588,6 +614,14 @@ class Handler(BaseHTTPRequestHandler):
             parsed = urllib.parse.urlsplit(self.path)
             args = {k: v[0] for k,v in urllib.parse.parse_qs(parsed.query).items()}
             path = parsed.path
+            if path == '/api/conversations':return self.send(200,self.conversations.list())
+            if path == '/api/conversation':return self.send(200,self.conversations.get(args.get('id','')))
+            if path == '/api/conversation/export':return self.send(200,self.conversations.export(args.get('id','')).encode('utf-8'),'text/markdown; charset=utf-8')
+            if path == '/api/monitor':
+                self.engine.refresh_lifecycle()
+                from source_lifecycle import pending_identity_review
+                return self.send(200,dict(self.monitor.status(),excluded_library_documents=len(self.engine.withdrawn_sources),
+                    withdrawal_identity_review=pending_identity_review(self.engine.docs,self.engine.withdrawn_sources)))
             if path == "/api/work-items":
                 return self.send(200,self.work.list(self.engine))
             if path == "/api/work-related":
@@ -621,6 +655,7 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send(404, {"error": "Local PDF unavailable. Use the official source link."})
                 return self.send(200, pdf.read_bytes(), "application/pdf")
             static = {"/navigation.js": ("navigation.js", "text/javascript; charset=utf-8"), "/work.css": ("work.css", "text/css; charset=utf-8"), "/work": ("work.html", "text/html; charset=utf-8"), "/work.js": ("work.js", "text/javascript; charset=utf-8"), "/": ("index.html", "text/html; charset=utf-8"), "/jobs.js": ("jobs.js", "text/javascript; charset=utf-8"), "/intake.js": ("intake.js", "text/javascript; charset=utf-8"), "/app.js": ("app.js", "text/javascript; charset=utf-8"), "/research_view.js": ("research_view.js", "text/javascript; charset=utf-8"), "/answer_format.js": ("answer_format.js", "text/javascript; charset=utf-8"), "/style.css": ("style.css", "text/css; charset=utf-8")}
+            static.update({'/conversations.js':('conversations.js','text/javascript; charset=utf-8'),'/monitor.js':('monitor.js','text/javascript; charset=utf-8')})
             if path in static:
                 name, kind = static[path]
                 return self.send(200, (ROOT / "web" / name).read_bytes(), kind)
@@ -644,7 +679,7 @@ class Handler(BaseHTTPRequestHandler):
                         self.rfile.read(size)
                 except (ValueError,OSError):pass
                 return self.send(415,{"error":"JSON requests required"})
-            if self.path not in ("/api/work-import","/api/work-visibility","/api/work-create","/api/work-generate","/api/work-edit","/api/work-review","/api/answer","/api/review","/api/answers","/api/intake/upload","/api/intake/prepare","/api/intake/build","/api/intake/activate","/api/intake/rollback"):
+            if self.path not in ("/api/conversation/create","/api/conversation/delete","/api/conversation/answer","/api/monitor/check","/api/monitor/settings","/api/monitor/download","/api/monitor/analyse","/api/work-import","/api/work-visibility","/api/work-create","/api/work-generate","/api/work-edit","/api/work-review","/api/answer","/api/review","/api/answers","/api/intake/upload","/api/intake/prepare","/api/intake/build","/api/intake/activate","/api/intake/rollback"):
                 return self.send(404, {"error": "Not found"})
             origin = self.headers.get("Origin")
             if origin and urllib.parse.urlsplit(origin).netloc != self.headers.get("Host"):
@@ -655,6 +690,23 @@ class Handler(BaseHTTPRequestHandler):
             payload = json.loads(self.rfile.read(size))
             if not isinstance(payload, dict):
                 raise ValueError("Expected a JSON object")
+            if self.path=='/api/conversation/create':return self.send(200,self.conversations.create())
+            if self.path=='/api/conversation/delete':return self.send(200,self.conversations.delete(payload.get('id','')))
+            if self.path=='/api/conversation/answer':return self.send(202,self.jobs.answer(payload,self.conversations))
+            if self.path=='/api/monitor/check':return self.send(202,self.monitor.start_check())
+            if self.path=='/api/monitor/settings':return self.send(200,self.monitor.settings(payload))
+            if self.path=='/api/monitor/analyse':
+                return self.send(202,self.jobs.start('Reading official document with the local model',lambda update:self.monitor.analyse(payload.get('key',''))))
+            if self.path=='/api/monitor/download':
+                def download(update):
+                    import base64
+                    item,raw=self.monitor.download(payload.get('key',''))
+                    from npci_monitor import PRODUCTS,digest
+                    return self.jobs.upload(dict(filename='npci-circular.pdf',data_base64=base64.b64encode(raw).decode(),metadata=dict(
+                        id='npci:monitor:'+digest([item['key'],__import__('hashlib').sha256(raw).hexdigest()])[:24],
+                        title=item['title'],issuer='NPCI',document_type='Consolidated circular' if item.get('section')=='consolidated' else 'Circular',reference=item['title'],
+                        products=[PRODUCTS[item['product']]],source_url=item['file_url'])))
+                return self.send(202,self.jobs.start('Downloading official circular for extraction preview',download))
             if self.path=="/api/work-create":return self.send(200,self.work.create(payload,self.engine))
             if self.path=="/api/work-import":return self.send(200,self.work.import_answer(self.jobs.get(payload.get('job_id','')),self.engine))
             if self.path=="/api/work-visibility":return self.send(200,self.work.visibility(payload.get('id',''),payload,self.engine))
@@ -698,13 +750,28 @@ def main():
         (ROOT / "evaluation" / "results.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
         print(json.dumps({k:v for k,v in report.items() if k != "rows"}, indent=2))
     else:
+        # Bind before recovery/scheduling: a duplicate launch on the same port
+        # must not mark the running server's conversation turns interrupted.
+        server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
         Handler.engine = engine
         from work_items import WorkStore
         Handler.work=WorkStore(ROOT/"data"/"workflows.sqlite3")
+        from conversations import ConversationStore
+        Handler.conversations=ConversationStore(ROOT/'data/conversations.sqlite3')
+        Handler.conversations.recover()
+        from npci_monitor import Monitor
+        Handler.monitor=Monitor(config=engine.config)
         from local_jobs import LocalJobs
         Handler.jobs=LocalJobs(lambda:Handler.engine,lambda value:setattr(Handler,"engine",value),args.config)
+        if engine.config.get('monitor_auto_analysis',True):
+            def dispatch_analysis(keys):
+                from local_jobs import BusyError
+                try:Handler.jobs.start('Analysing newly discovered documents',lambda update:[Handler.monitor.analyse(key) for key in keys])
+                except BusyError:pass # Pending records stay visible for a later check/manual retry.
+            Handler.monitor.analysis_dispatch=dispatch_analysis
+        Handler.monitor.serve()
         print(f"Circular Intelligence {VERSION}: http://127.0.0.1:{args.port}", flush=True)
-        ThreadingHTTPServer(("127.0.0.1", args.port), Handler).serve_forever()
+        server.serve_forever()
 
 if __name__ == "__main__":
     main()

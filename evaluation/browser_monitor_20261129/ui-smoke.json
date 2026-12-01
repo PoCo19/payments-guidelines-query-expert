@@ -1,0 +1,26 @@
+{
+  "state": "Last run: Completed \u00b7 11/30/2026, 9:20:26 PM. Next scheduled check: 12/1/2026, 9:19:29 AM",
+  "withdrawal_notice": "95 existing library documents excluded by verified withdrawal matches. Original files remain available for inspection. AI briefings are advisory; ingestion still requires review.",
+  "identity_review_notice": "119 older document identities need review",
+  "withdrawn_listings": "43 matching listings; showing up to 50. Narrow by product or title.",
+  "open_briefing_survives_refresh": true,
+  "ai_briefing_visible": true,
+  "partial_warning": true,
+  "intake_preview": "UPI Consolidated Circular",
+  "intake_visible": true,
+  "preview_visible_in_viewport": true,
+  "pages": {
+    "/": 200,
+    "/?view=library": 200,
+    "/?view=monitor": 200,
+    "/?view=intake": 200,
+    "/?view=about": 200,
+    "/work": 200,
+    "/work?kind=impact": 200
+  },
+  "products_ok": 12,
+  "library_records": 1826,
+  "withdrawn_absent_from_library": true,
+  "withdrawn_source_reader_has_notice": true,
+  "errors": []
+}

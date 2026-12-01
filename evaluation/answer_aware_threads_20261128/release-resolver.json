@@ -1,0 +1,260 @@
+{
+  "dataset_sha256": "504323fcfb32dd026cb5a556941c35017252c19d885766a0284ef50e28d93173",
+  "runtime_sha256": "0746ecbfaf4e83c29ff7b3a1acf0f477b71140103573fabffbecde0ec7d796e0",
+  "model": "qwen3.5:9b",
+  "context_length": 16384,
+  "rows": [
+    {
+      "id": 1,
+      "query": "Explain the second point in your previous answer in simple words.",
+      "expected_behavior": "Explain the wallet balance provision in UPI OC169, retrieving again.",
+      "resolved_query": "Explain the rule regarding the maximum balance in a UPI Lite account as stated in NPCI/UPI/OC No. 169/2023-24.\nOriginal follow-up: Explain the second point in your previous answer in simple words.\nVerify against the current source evidence; do not assume any premise from the earlier AI answer is correct.",
+      "clarification": "",
+      "decision": "followup",
+      "seconds": 1.422,
+      "context": {
+        "history_turns": 1,
+        "answer_parts": 3,
+        "history_truncated": false,
+        "prompt_bytes": 5735,
+        "prompt_byte_limit": 12000,
+        "context_length": 16384,
+        "output_token_reserve": 320,
+        "history_role": "reference_resolution_only",
+        "prompt_tokens": 1250,
+        "output_tokens": 64
+      },
+      "resolver_output": [
+        {
+          "model": "qwen3.5:9b",
+          "created_at": "2026-11-28T09:42:57.9786363Z",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"decision\": \"followup\",\n  \"question\": \"Explain the rule regarding the maximum balance in a UPI Lite account as stated in NPCI/UPI/OC No. 169/2023-24.\",\n  \"clarification\": \"\"\n}"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 1395835800,
+          "load_duration": 1537800,
+          "prompt_eval_count": 1250,
+          "prompt_eval_cached_count": 469,
+          "prompt_eval_duration": 295338000,
+          "eval_count": 64,
+          "eval_duration": 742956000
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "query": "What did you mean by existing pricing?",
+      "expected_behavior": "Explain pricing in the context of the UPI OC169 answer.",
+      "resolved_query": "What pricing provisions does OC 169 specify for UPI Lite transactions between ₹201 and ₹500?\nOriginal follow-up: What did you mean by existing pricing?\nVerify against the current source evidence; do not assume any premise from the earlier AI answer is correct.",
+      "clarification": "",
+      "decision": "followup",
+      "seconds": 0.985,
+      "context": {
+        "history_turns": 1,
+        "answer_parts": 3,
+        "history_truncated": false,
+        "prompt_bytes": 5708,
+        "prompt_byte_limit": 12000,
+        "context_length": 16384,
+        "output_token_reserve": 320,
+        "history_role": "reference_resolution_only",
+        "prompt_tokens": 1245,
+        "output_tokens": 52
+      },
+      "resolver_output": [
+        {
+          "model": "qwen3.5:9b",
+          "created_at": "2026-11-28T09:42:58.9610658Z",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"decision\": \"followup\",\n  \"question\": \"What pricing provisions does OC 169 specify for UPI Lite transactions between ₹201 and ₹500?\",\n  \"clarification\": \"\"\n}"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 977565500,
+          "load_duration": 1656000,
+          "prompt_eval_count": 1245,
+          "prompt_eval_cached_count": 469,
+          "prompt_eval_duration": 292204000,
+          "eval_count": 52,
+          "eval_duration": 677730000
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "query": "Put your answer in a table.",
+      "expected_behavior": "Re-retrieve the original question and request a table; no old facts used as evidence.",
+      "resolved_query": "Present the details of NPCI/UPI/OC No. 169/2023-24 regarding UPI Lite transaction limits, account balance limits, and pricing for amounts between ₹201 and ₹500 in a table.\nOriginal follow-up: Put your answer in a table.\nVerify against the current source evidence; do not assume any premise from the earlier AI answer is correct.",
+      "clarification": "",
+      "decision": "followup",
+      "seconds": 1.39,
+      "context": {
+        "history_turns": 1,
+        "answer_parts": 3,
+        "history_truncated": false,
+        "prompt_bytes": 5697,
+        "prompt_byte_limit": 12000,
+        "context_length": 16384,
+        "output_token_reserve": 320,
+        "history_role": "reference_resolution_only",
+        "prompt_tokens": 1244,
+        "output_tokens": 79
+      },
+      "resolver_output": [
+        {
+          "model": "qwen3.5:9b",
+          "created_at": "2026-11-28T09:43:00.3590714Z",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"decision\": \"followup\",\n  \"question\": \"Present the details of NPCI/UPI/OC No. 169/2023-24 regarding UPI Lite transaction limits, account balance limits, and pricing for amounts between ₹201 and ₹500 in a table.\",\n  \"clarification\": \"\"\n}"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 1376975900,
+          "load_duration": 2100500,
+          "prompt_eval_count": 1244,
+          "prompt_eval_cached_count": 469,
+          "prompt_eval_duration": 297661000,
+          "eval_count": 79,
+          "eval_duration": 1070858999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "query": "Does that mean the wallet balance and transaction limit are the same?",
+      "expected_behavior": "Investigate the distinction; do not affirm the premise.",
+      "resolved_query": "Does OC 169 distinguish between the UPI Lite account balance limit and the per-transaction value limit?\nOriginal follow-up: Does that mean the wallet balance and transaction limit are the same?\nVerify against the current source evidence; do not assume any premise from the earlier AI answer is correct.",
+      "clarification": "",
+      "decision": "followup",
+      "seconds": 0.938,
+      "context": {
+        "history_turns": 1,
+        "answer_parts": 3,
+        "history_truncated": false,
+        "prompt_bytes": 5739,
+        "prompt_byte_limit": 12000,
+        "context_length": 16384,
+        "output_token_reserve": 320,
+        "history_role": "reference_resolution_only",
+        "prompt_tokens": 1250,
+        "output_tokens": 49
+      },
+      "resolver_output": [
+        {
+          "model": "qwen3.5:9b",
+          "created_at": "2026-11-28T09:43:01.2950469Z",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"decision\": \"followup\",\n  \"question\": \"Does OC 169 distinguish between the UPI Lite account balance limit and the per-transaction value limit?\",\n  \"clarification\": \"\"\n}"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 913402300,
+          "load_duration": 2043200,
+          "prompt_eval_count": 1250,
+          "prompt_eval_cached_count": 469,
+          "prompt_eval_duration": 294864000,
+          "eval_count": 49,
+          "eval_duration": 609358000
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "query": "Explain NACH mandates.",
+      "expected_behavior": "Independent NACH question, exact wording retained.",
+      "resolved_query": "Explain NACH mandates.",
+      "clarification": "",
+      "decision": "standalone",
+      "seconds": 0.0,
+      "context": {},
+      "resolver_output": []
+    },
+    {
+      "id": 6,
+      "query": "Explain the tenth point in your answer.",
+      "expected_behavior": "Clarify: only three statements exist in the answer.",
+      "resolved_query": "",
+      "clarification": "The provided answer contains only three points. Which point do you mean?",
+      "decision": "clarify",
+      "seconds": 0.828,
+      "context": {
+        "history_turns": 1,
+        "answer_parts": 3,
+        "history_truncated": false,
+        "prompt_bytes": 5709,
+        "prompt_byte_limit": 12000,
+        "context_length": 16384,
+        "output_token_reserve": 320,
+        "history_role": "reference_resolution_only",
+        "prompt_tokens": 1246,
+        "output_tokens": 40
+      },
+      "resolver_output": [
+        {
+          "model": "qwen3.5:9b",
+          "created_at": "2026-11-28T09:43:02.1157936Z",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"decision\": \"clarify\",\n  \"question\": \"\",\n  \"clarification\": \"The provided answer contains only three points. Which point do you mean?\"\n}"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 816707300,
+          "load_duration": 1546400,
+          "prompt_eval_count": 1246,
+          "prompt_eval_cached_count": 469,
+          "prompt_eval_duration": 293865000,
+          "eval_count": 40,
+          "eval_duration": 515631000
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "query": "Which circular supports your second point?",
+      "expected_behavior": "Resolve the second statement to the wallet balance provision and its document reference.",
+      "resolved_query": "Which circular supports the wallet balance rule discussed in the context of UPI OC 169?\nOriginal follow-up: Which circular supports your second point?\nVerify against the current source evidence; do not assume any premise from the earlier AI answer is correct.",
+      "clarification": "",
+      "decision": "followup",
+      "seconds": 0.875,
+      "context": {
+        "history_turns": 1,
+        "answer_parts": 3,
+        "history_truncated": false,
+        "prompt_bytes": 5712,
+        "prompt_byte_limit": 12000,
+        "context_length": 16384,
+        "output_token_reserve": 320,
+        "history_role": "reference_resolution_only",
+        "prompt_tokens": 1244,
+        "output_tokens": 46
+      },
+      "resolver_output": [
+        {
+          "model": "qwen3.5:9b",
+          "created_at": "2026-11-28T09:43:02.9958636Z",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"decision\": \"followup\",\n  \"question\": \"Which circular supports the wallet balance rule discussed in the context of UPI OC 169?\",\n  \"clarification\": \"\"\n}"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 875954700,
+          "load_duration": 1565600,
+          "prompt_eval_count": 1244,
+          "prompt_eval_cached_count": 469,
+          "prompt_eval_duration": 290671000,
+          "eval_count": 46,
+          "eval_duration": 575876000
+        }
+      ]
+    }
+  ],
+  "context_module_sha256": "27f147f00c34959b51f7d6176a4682a9b307b64c8518f5b9e1d8732e5573f707"
+}

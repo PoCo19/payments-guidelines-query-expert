@@ -43,3 +43,30 @@ h1{font-size:clamp(29px,3vw,43px);letter-spacing:-1.2px}.intro{max-width:830px;f
 input::placeholder,textarea::placeholder{color:#65716b;opacity:1}
 #product-navigation .brand{font-size:14px;line-height:1.4}
 #product-navigation .nav:focus-visible,#product-navigation summary:focus-visible{outline:3px solid #b6a34a;outline-offset:3px}
+
+.conversation-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:20px 0}.conversation-controls label{display:grid;gap:5px;font-size:13px}.conversation-controls select{max-width:350px}.conversation-controls button,.conversation-controls input,.conversation-controls select,#monitor button{padding:10px;border:1px solid var(--line);border-radius:8px}.conversation-turn{margin:18px 0;padding:22px;background:#fff;border:1px solid var(--line);border-radius:12px}.conversation-turn h3{font-size:18px;margin:0 0 14px}.conversation-turn details{margin-top:12px}.conversation-turn .source-card{margin:10px 0}#monitor-interval{max-width:85px}
+
+#monitor-settings{align-items:center}#monitor-settings label:has(input[type=checkbox]){display:flex;align-items:center;gap:8px}#monitor-enabled{width:18px;height:18px;accent-color:var(--green)}
+
+/* Presentation copy: readable help text and aligned conversation actions. */
+.conversation-controls{align-items:flex-end}
+#explore>.micro{font-size:12px;line-height:1.6;margin:12px 0}
+#about .note-card{max-width:980px}
+#about .note-card h3{margin-top:26px}
+#about .note-card li{margin:10px 0;line-height:1.7}
+#about .note-card ul,#about .note-card ol{padding-left:22px}
+#monitor>details{margin:20px 0}
+#monitor>h2{margin-top:30px}
+
+/* Audit follow-up: readable supporting text without changing answer content. */
+.micro,.source-limitations{font-size:12px;color:#59675e;line-height:1.7}
+.notice{font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+.tag{font-size:11px}.suggestions button{font-size:12px}
+input,select{font-size:12px}
+.conversation-controls a{font-size:13px;padding:9px 0}
+#conversation-continue{border-color:var(--green);color:var(--green);background:#fff}
+.conversation-turn .notice{margin-top:14px}
+.sidebar{overflow-y:auto}
+.workbench .work-row>div{min-width:0}
+.workbench .work-row .state-badge{white-space:normal;max-width:270px;line-height:1.6}
+#monitor-failure{border-left:4px solid #9b4235}

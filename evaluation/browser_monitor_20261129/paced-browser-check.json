@@ -1,0 +1,278 @@
+[
+  {
+    "product": "upi",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 294
+      },
+      {
+        "section": "consolidated",
+        "label": "Consolidated Circulars",
+        "tab_key": "upi-consolidated",
+        "is_default": false,
+        "count": 1
+      },
+      {
+        "section": "cancelled",
+        "label": "Withdrawn Circulars",
+        "tab_key": "upi-withdrawn",
+        "is_default": false,
+        "count": 43
+      }
+    ],
+    "ignored": [],
+    "seconds": 5.17
+  },
+  {
+    "product": "rupay",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 244
+      },
+      {
+        "section": "consolidated",
+        "label": "Consolidated Circular",
+        "tab_key": "rupay-consolidated",
+        "is_default": false,
+        "count": 1
+      },
+      {
+        "section": "cancelled",
+        "label": "Withdrawn Circulars",
+        "tab_key": "rupay-withdrawn",
+        "is_default": false,
+        "count": 47
+      }
+    ],
+    "ignored": [
+      "Vendor List"
+    ],
+    "seconds": 5.95
+  },
+  {
+    "product": "aeps",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 137
+      },
+      {
+        "section": "consolidated",
+        "label": "Consolidated Circulars",
+        "tab_key": "consolidated",
+        "is_default": false,
+        "count": 1
+      },
+      {
+        "section": "cancelled",
+        "label": "Withdrawn Circulars",
+        "tab_key": "withdrawn",
+        "is_default": false,
+        "count": 25
+      }
+    ],
+    "ignored": [
+      "Notifications"
+    ],
+    "seconds": 5.01
+  },
+  {
+    "product": "bhim-aadhaar",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 2
+      }
+    ],
+    "ignored": [],
+    "seconds": 2.05
+  },
+  {
+    "product": "cts",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 248
+      }
+    ],
+    "ignored": [
+      "Notifications"
+    ],
+    "seconds": 3.95
+  },
+  {
+    "product": "e-kyc-setu-system",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 4
+      }
+    ],
+    "ignored": [
+      "Product Brochure"
+    ],
+    "seconds": 2.03
+  },
+  {
+    "product": "e-rupi",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 5
+      }
+    ],
+    "ignored": [],
+    "seconds": 1.95
+  },
+  {
+    "product": "imps",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 190
+      },
+      {
+        "section": "consolidated",
+        "label": "Consolidated Circulars",
+        "tab_key": "consolidated",
+        "is_default": false,
+        "count": 1
+      },
+      {
+        "section": "cancelled",
+        "label": "Withdrawn Circulars",
+        "tab_key": "withdrawn",
+        "is_default": false,
+        "count": 45
+      }
+    ],
+    "ignored": [],
+    "seconds": 4.98
+  },
+  {
+    "product": "nach",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 420
+      }
+    ],
+    "ignored": [
+      "Notifications"
+    ],
+    "seconds": 6.06
+  },
+  {
+    "product": "netc",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 60
+      },
+      {
+        "section": "consolidated",
+        "label": "Consolidated Circulars",
+        "tab_key": "consolidated",
+        "is_default": false,
+        "count": 1
+      },
+      {
+        "section": "cancelled",
+        "label": "Withdrawn Circulars",
+        "tab_key": "withdrawn",
+        "is_default": false,
+        "count": 4
+      }
+    ],
+    "ignored": [
+      "Notifications"
+    ],
+    "seconds": 4.11
+  },
+  {
+    "product": "nfs",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 739
+      },
+      {
+        "section": "consolidated",
+        "label": "Consolidated Circulars",
+        "tab_key": "consolidated",
+        "is_default": false,
+        "count": 1
+      },
+      {
+        "section": "cancelled",
+        "label": "Withdrawn Circulars",
+        "tab_key": "withdrawn",
+        "is_default": false,
+        "count": 288
+      }
+    ],
+    "ignored": [],
+    "seconds": 13.0
+  },
+  {
+    "product": "others",
+    "status": "completed",
+    "sections": [
+      {
+        "section": "circulars",
+        "label": "Circulars",
+        "tab_key": null,
+        "is_default": true,
+        "count": 1
+      }
+    ],
+    "ignored": [],
+    "seconds": 1.97
+  }
+]

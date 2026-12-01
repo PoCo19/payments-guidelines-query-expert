@@ -138,6 +138,8 @@ def prepare(manifest_path, name, active_path=None):
     submitted = set()
     for item in request['documents']:
         validate_item(item)
+        from npci_scope import validate_intake
+        validate_intake(config, item)
         key = item['id']
         if key in submitted:
             raise ValueError('Repeated manifest id: ' + key)
@@ -352,6 +354,8 @@ def activate(name):
     if sha(active.read_bytes()) != state['previous_config_sha256'] or input_hashes(Path(state['baseline'])) != state['baseline_inputs']:
         raise ValueError('Live config or source/review inputs changed. Prepare a fresh release from the current corpus.')
     config = read(directory / 'candidate_config.json')
+    from npci_scope import validate_transition
+    validate_transition(read(active), config)
     engine = Engine(config=config)
     current = validate_engine(engine)
     from graph_context import graph_status
@@ -376,7 +380,10 @@ def rollback(name):
         raise ValueError('Previous source inputs changed; inspect before restoring.')
     if sha((directory/'previous_config.json').read_bytes()) != state['previous_config_copy_sha256']:
         raise ValueError('Saved rollback configuration changed.')
-    write(active, read(directory / 'previous_config.json'))
+    previous = read(directory / 'previous_config.json')
+    from npci_scope import validate_transition
+    validate_transition(read(active), previous)
+    write(active, previous)
     state.update(status='rolled_back', rolled_back_at=stamp())
     write(directory / 'intake_state.json', state)
     return dict(status='rolled_back', next_step='Restart run.cmd. Both source releases were retained.')

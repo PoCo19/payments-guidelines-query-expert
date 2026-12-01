@@ -32,6 +32,7 @@ data/registry/
 data/*.sqlite3*
 data/**/embedding_build.json
 data/launches/
+data/monitor/
 data/source-originals/
 data/releases/
 inbox/

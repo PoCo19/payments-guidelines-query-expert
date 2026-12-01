@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "fingerprint": "52c2486192075b9af67384f2e31982f00606af225bdecd1af006162fbdb1e96b",
+  "registry_fingerprint": "35d93649e11117af0aa1ced8019d6ebb3a3fe8571f44d92f25ae97e6e0776034",
+  "model_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "documents": 1921,
+  "chunks": 14060,
+  "limitation": "Structural and per-intake-document retrieval checks; not expert answer correctness.",
+  "graph_assistance": {
+    "status": "active",
+    "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+    "anchors": 55,
+    "relationships": 13,
+    "topics": [
+      "upi_deemed_debit",
+      "upi_biometric",
+      "upi_modes_76",
+      "upi_safeguards_141",
+      "upi_category_limits_185",
+      "upi_ipo_limit"
+    ],
+    "review_status": "proposed_ai_assisted",
+    "warning": null,
+    "corpus_expansion": "not_selected_for_release",
+    "limitation": "Graph coverage is bounded. All other eligible documents remain searchable. Links do not establish supersession."
+  },
+  "created_at": "2026-11-27T16:52:50.108689+00:00",
+  "embeddings": {
+    "chunks": 14060,
+    "computed": 0,
+    "cache_hits": 14060,
+    "dimension": 1024,
+    "model": "qwen3-embedding:0.6b",
+    "model_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+    "fingerprint": "52c2486192075b9af67384f2e31982f00606af225bdecd1af006162fbdb1e96b",
+    "elapsed_seconds": 15.44
+  }
+}

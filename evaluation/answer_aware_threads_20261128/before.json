@@ -1,0 +1,71 @@
+{
+  "dataset_sha256": "504323fcfb32dd026cb5a556941c35017252c19d885766a0284ef50e28d93173",
+  "runtime_sha256": "72a0fd030f52759c8c1c913707ed6d8f60695ba27ed0df21ca36e5c0951c3e8e",
+  "model": "qwen3.5:9b",
+  "context_length": 16384,
+  "rows": [
+    {
+      "id": 1,
+      "query": "Explain the second point in your previous answer in simple words.",
+      "expected_behavior": "Explain the wallet balance provision in UPI OC169, retrieving again.",
+      "resolved_query": "",
+      "clarification": "Which specific point from my previous answer are you referring to as the 'second point'?",
+      "decision": "clarify",
+      "seconds": 7.031
+    },
+    {
+      "id": 2,
+      "query": "What did you mean by existing pricing?",
+      "expected_behavior": "Explain pricing in the context of the UPI OC169 answer.",
+      "resolved_query": "What did you mean by existing pricing?",
+      "clarification": "",
+      "decision": "standalone",
+      "seconds": 0.0
+    },
+    {
+      "id": 3,
+      "query": "Put your answer in a table.",
+      "expected_behavior": "Re-retrieve the original question and request a table; no old facts used as evidence.",
+      "resolved_query": "Put your answer in a table.",
+      "clarification": "",
+      "decision": "standalone",
+      "seconds": 0.0
+    },
+    {
+      "id": 4,
+      "query": "Does that mean the wallet balance and transaction limit are the same?",
+      "expected_behavior": "Investigate the distinction; do not affirm the premise.",
+      "resolved_query": "",
+      "clarification": "Are you asking if the wallet balance and the transaction limit are the same for UPI Lite, or are you asking about a different product?",
+      "decision": "clarify",
+      "seconds": 1.203
+    },
+    {
+      "id": 5,
+      "query": "Explain NACH mandates.",
+      "expected_behavior": "Independent NACH question, exact wording retained.",
+      "resolved_query": "Explain NACH mandates.",
+      "clarification": "",
+      "decision": "standalone",
+      "seconds": 0.0
+    },
+    {
+      "id": 6,
+      "query": "Explain the tenth point in your answer.",
+      "expected_behavior": "Clarify: only three statements exist in the answer.",
+      "resolved_query": "Explain the tenth point in your answer.",
+      "clarification": "",
+      "decision": "standalone",
+      "seconds": 0.0
+    },
+    {
+      "id": 7,
+      "query": "Which circular supports your second point?",
+      "expected_behavior": "Resolve the second statement to the wallet balance provision and its document reference.",
+      "resolved_query": "Which circular supports your second point?",
+      "clarification": "",
+      "decision": "standalone",
+      "seconds": 0.0
+    }
+  ]
+}

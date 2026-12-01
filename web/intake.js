@@ -69,5 +69,5 @@ const Intake = (() => {
       window.location.reload();
     });
   });
-  return {refresh};
+  return {refresh,addPreview(preview){if(uploads.length>=10)throw Error('Prepare the current intake batch first.');uploads.push(preview);renderUploads();progress('Review the official source extraction below.');}};
 })();

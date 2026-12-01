@@ -3,7 +3,7 @@ import json,re,unicodedata
 from quality import norm
 from request_runtime import CURRENT, stage
 from evidence_spans import source_spans
-from scope_guard import table_scope_issue,attribution_scope_issue,beyond_ceiling_issue,notification_phase_issue,collective_attribution_issue,monetary_support_issue
+from scope_guard import table_scope_issue,attribution_scope_issue,beyond_ceiling_issue,notification_phase_issue,collective_attribution_issue,monetary_support_issue,referenced_introduction_issue
 
 REASONS={
     'direct_support':'The selected evidence supports the claim.',
@@ -75,7 +75,7 @@ def check_claims(engine,claims,sources):
         text=' '.join(s['text']+' '+str(s.get('circular_number',''))+' '+str(s.get('issue_date') or '')+' '+str(s.get('listed_update_date') or '') for s in cited)
         notes=[];status='uncertain';quotes=[];failure_reason=None
         numbers=lambda s:set(re.findall(r'\d+(?:[.,]\d+)*',s.replace(',','')))
-        scope_issue=monetary_support_issue(claim['text'],cited) or collective_attribution_issue(claim['text'],cited) or attribution_scope_issue(claim['text'],cited) or beyond_ceiling_issue(claim['text'],cited) or table_scope_issue(claim['text'],cited) or notification_phase_issue(claim['text'],cited)
+        scope_issue=monetary_support_issue(claim['text'],cited) or collective_attribution_issue(claim['text'],cited) or attribution_scope_issue(claim['text'],cited) or beyond_ceiling_issue(claim['text'],cited) or table_scope_issue(claim['text'],cited) or notification_phase_issue(claim['text'],cited) or referenced_introduction_issue(claim['text'],cited)
         if not cited:
             status='unsupported';notes.append('No valid cited evidence.')
         elif not numbers(claim['text']).issubset(numbers(text)):

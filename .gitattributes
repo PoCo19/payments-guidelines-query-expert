@@ -42,3 +42,9 @@
 # Preserve historical raw browser captures and patch artifacts verbatim.
 /evaluation/ipo_regression_20261017/browser-final.txt -text whitespace=-blank-at-eol,cr-at-eol
 /evaluation/quality_review_20261019/production.patch -text whitespace=-blank-at-eol,cr-at-eol
+
+/config.npci.json -text whitespace=cr-at-eol
+/source_status/** -text whitespace=cr-at-eol
+# Browser text snapshots and historical patch evidence retain their exact bytes.
+/evaluation/presentation_copy_20261130/*.txt -text whitespace=-blank-at-eol,cr-at-eol
+/evaluation/answer_quality_20261101/*.patch -text whitespace=-blank-at-eol,cr-at-eol
