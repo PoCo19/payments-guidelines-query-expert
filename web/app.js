@@ -27,6 +27,7 @@ function setView(view) {
   history.replaceState(null,"",view==="explore"?"/":"/?view="+view);
   document.querySelectorAll(".view").forEach(el => el.hidden = el.id !== view);
   window.scrollTo(0,0);
+  if(typeof Desk!=="undefined")Desk.setView(view);
   document.querySelectorAll(".nav").forEach(el => {el.classList.toggle("active", el.dataset.view === view); el.setAttribute("aria-current", el.dataset.view === view ? "page" : "false");});
   $("#view-label").textContent = {explore:"Ask a question",library:"Document library",experiments:"Retrieval checks",about:"About this project",review:"Source review",intake:"Add documents",monitor:"Source updates"}[view];
   if(view === "library") loadLibrary();
@@ -49,6 +50,7 @@ $("#search-form").addEventListener("submit", async event => {
   const query = $("#question").value.trim();
   const request = {query,entity:$("#entity").value.trim(),answer_style:$("#answer-style").value,fiscal_year:$("#fiscal-year").value,document_ids:selectedDocuments.map(d=>d.id),method:$("#method").value,series:$("#series").value,cutoff:$("#cutoff").value,mode:$("#mode").value,scope:$("#scope").value,feature:$("#feature").value,route:$("#route").value,rerank:$("#rerank").value === "true"};
   $("#results").innerHTML = ""; lastResult = null; lastResearchJob = null;
+  if(typeof Desk!=="undefined")Desk.sources(null);
   $("#empty-state").hidden = true;
   try {
     Conversations.busy(true);
@@ -56,6 +58,7 @@ $("#search-form").addEventListener("submit", async event => {
     const result = await LocalJob.run("/api/conversation/answer", threadRequest, (stage,seconds) => {button.textContent=ResearchView.progressLabel(stage)+" · "+Math.round(seconds)+"s";}, id => {lastResearchJob=id;});
     await Conversations.completed(result);
     lastResult = {...request,...result};
+    if(typeof Desk!=="undefined")Desk.sources(result);
     if(result.retrieval_trace.clarification) {
       const clarify=result.retrieval_trace.clarification;
       $("#results").innerHTML='<div class="results-head"><h2>Choose the product</h2></div><div class="answer-card"><p>'+esc(clarify.question)+'</p><p>'+clarify.options.map(product=>'<button type="button" data-clarify-product="'+esc(product)+'">'+esc(product)+'</button>').join(' ')+'</p></div>';
@@ -87,6 +90,7 @@ $("#search-form").addEventListener("submit", async event => {
       };
     }
     $("#export").addEventListener("click", exportNotes);
+    if(typeof Desk!=="undefined")Desk.organiseSources(result);
   } catch (err) {showError(err.message); await Conversations.failed().catch(()=>{}); $("#empty-state").hidden = false;}
   finally {clearInterval(progressTimer);button.disabled = false; Conversations.busy(false); updateAskButton();}
 });
@@ -113,14 +117,16 @@ function exportNotes() {
 async function loadLibrary() {
   try {
     libraryPage=0;
+    if(typeof Desk!=="undefined")Desk.clearPreview();
     const params = new URLSearchParams({series:$("#library-product").value,fiscal_year:$("#library-year").value,query:$("#library-query").value,availability:$("#availability").value});
     const docs = await api("/api/library?"+params);
     libraryDocs=docs;renderLibrary();
   } catch(err) {showError(err.message);}
 }
 function renderLibrary(){
+    if(typeof Desk!=="undefined")Desk.clearPreview();
     $("#library-count").textContent = libraryDocs.length+(libraryDocs.length===1?" entry":" entries")+" · sorted by issue date · unknown dates appear last";
-    $("#library-list").innerHTML = libraryDocs.slice(libraryPage*50,libraryPage*50+50).map(d=>'<article class="library-row"><span class="library-number">'+esc(d.series)+'<br>'+esc(refLabel(d))+'</span><div class="library-detail"><h3>'+esc(d.subject)+'</h3><p>'+esc(d.issue_date || "Issue date unknown")+(d.listed_update_date ? " · Public version updated "+esc(d.listed_update_date) : "")+'</p></div><span class="tag '+(d.availability !== "converted" ? "warn" : "")+'">'+esc(availabilityName(d.availability))+'</span><button class="subtle-button" data-document="'+esc(d.id)+'">Open ↗</button></article>').join("") || '<div class="notice">No entries match this search.</div>';
+    $("#library-list").innerHTML = libraryDocs.slice(libraryPage*50,libraryPage*50+50).map(d=>'<article class="library-row"><span class="library-number">'+esc(d.series)+'<br>'+esc(refLabel(d))+'</span><div class="library-detail"><h3>'+esc(d.subject)+'</h3><p>'+esc(d.issue_date || "Issue date unknown")+(d.listed_update_date ? " · Public version updated "+esc(d.listed_update_date) : "")+'</p></div><span class="tag '+(d.availability !== "converted" ? "warn" : "")+'">'+esc(availabilityName(d.availability))+'</span><button class="subtle-button" data-library-preview="'+esc(d.id)+'">Preview</button></article>').join("") || '<div class="notice">No entries match this search.</div>';
 
  $('#library-page').textContent='Page '+(libraryPage+1)+' of '+Math.max(1,Math.ceil(libraryDocs.length/50));
  $('#library-prev').disabled=libraryPage===0;$('#library-next').disabled=(libraryPage+1)*50>=libraryDocs.length;
@@ -159,7 +165,7 @@ document.addEventListener("click", event => {
   const documentButton = event.target.closest("[data-document]");
   if(documentButton) readDocument(documentButton.dataset.document, documentButton.dataset.page);
   const citation = event.target.closest("[data-citation]");
-  if(citation) $("#citation-"+citation.dataset.citation)?.scrollIntoView({block:"center",behavior:"smooth"});
+  if(citation && !(typeof Desk!=="undefined" && Desk.citation(citation.dataset.citation,lastResult?.sources || []))) $("#citation-"+citation.dataset.citation)?.scrollIntoView({block:"center",behavior:"smooth"});
 });
 $("#close-reader").addEventListener("click", () => $("#reader").close());
 $("#evaluate").addEventListener("click", async () => {

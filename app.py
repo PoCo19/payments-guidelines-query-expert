@@ -656,6 +656,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(200, pdf.read_bytes(), "application/pdf")
             static = {"/navigation.js": ("navigation.js", "text/javascript; charset=utf-8"), "/work.css": ("work.css", "text/css; charset=utf-8"), "/work": ("work.html", "text/html; charset=utf-8"), "/work.js": ("work.js", "text/javascript; charset=utf-8"), "/": ("index.html", "text/html; charset=utf-8"), "/jobs.js": ("jobs.js", "text/javascript; charset=utf-8"), "/intake.js": ("intake.js", "text/javascript; charset=utf-8"), "/app.js": ("app.js", "text/javascript; charset=utf-8"), "/research_view.js": ("research_view.js", "text/javascript; charset=utf-8"), "/answer_format.js": ("answer_format.js", "text/javascript; charset=utf-8"), "/style.css": ("style.css", "text/css; charset=utf-8")}
             static.update({'/conversations.js':('conversations.js','text/javascript; charset=utf-8'),'/monitor.js':('monitor.js','text/javascript; charset=utf-8')})
+            static.update({'/desk.css':('desk.css','text/css; charset=utf-8'),'/desk.js':('desk.js','text/javascript; charset=utf-8'),'/desk-icons.js':('desk-icons.js','text/javascript; charset=utf-8'),'/inter.woff2':('inter.woff2','font/woff2'),'/source-serif-4.woff2':('source-serif-4.woff2','font/woff2')})
             if path in static:
                 name, kind = static[path]
                 return self.send(200, (ROOT / "web" / name).read_bytes(), kind)
