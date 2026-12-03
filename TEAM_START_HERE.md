@@ -1,47 +1,35 @@
-# Start here: Payments Guidelines Query Expert
+# Teammate guide
 
-This guide is for teammates joining the project for the first time. You do not need to understand the code before reading it.
+Payments Guidelines Query Expert is our capstone project. The application, Payments Research Desk, helps users research NPCI circulars through cited answers and document comparisons.
 
-We are building a local research assistant for people working with payment guidelines. It finds relevant document passages, uses a language model to explain them, and attaches citations so a person can check the evidence. The active library contains only NPCI circulars across its products. RBI directions are outside this submission.
+## Where to start
 
-**Current status: final capstone development release, 3 December 2026.** The application is Payments Research Desk, with an NPCI-only library, grounded follow-ups, change summaries and source monitoring. Use [the final package](output/final/START_HERE.md), [current evaluation](evaluation/final_20261203/README.md) and [guardrails](docs/FINAL_GUARDRAILS.md). Independent acceptance remains pending.
+| Your task | Start here |
+|---|---|
+| Understand the product | [Product guide](docs/PRODUCT_DOCUMENT.md) |
+| Learn the technical concepts | [RAG, embeddings, reranking and graph links](docs/team/CONCEPTS.md) |
+| Understand the implementation | [System flow](docs/team/PROJECT_FLOW.md) |
+| Run the application | [Windows setup](HOW_TO_RUN.md) |
+| Try the user workflows | [Application walkthrough](docs/team/USING_THE_APP.md) |
+| Work on the presentation or report | [Final submission package](output/final/START_HERE.md) |
+| Make a code change | [Code map and collaboration guide](docs/team/WORKING_TOGETHER.md) |
 
-## Read in this order
+The presentation and report can be edited without installing models. To run the application, follow the setup guide and build the vector index on your computer.
 
-| Guide | What you will learn | Approximate reading time |
-|---|---|---|
-| [Project flow](docs/team/PROJECT_FLOW.md) | What we built, how documents become answers, and why each module exists | 10 minutes |
-| [Concepts in plain language](docs/team/CONCEPTS.md) | RAG, embeddings, Chroma, reranking, graph links, citations and evaluation | 8 minutes |
-| [How to run](HOW_TO_RUN.md) | First-time Windows setup, everyday startup and troubleshooting | 10 minutes; downloads/indexing take additional time |
-| [Using the application](docs/team/USING_THE_APP.md) | The two tasks, saved work and optional human sign-off | 8 minutes |
-| [Working together](docs/team/WORKING_TOGETHER.md) | Where the code lives, how to make a change, and how to report a failure | 8 minutes |
+## The two workflows
 
-You can read the guides and work on the presentation/report without installing models. Running the complete assistant requires the local runtime and model setup. Each teammate's computer must build its own vector index; the repository does not contain model weights or private saved work.
+**Ask a question** provides a cited answer and supports follow-ups in the same conversation. Each turn retrieves fresh passages from the library. You can open a citation to inspect its source.
 
-## Two tasks, one shared evidence engine
+**Understand a change** compares selected documents and produces a cited summary of changes, conditions and unresolved questions.
 
-**Ask a question:** explain a requirement, summarise or compare documents, then inspect citations. Save a useful answer without generating it again.
+Both workflows can save results to **Saved work** for editing, export and optional reviewer sign-off. Conversations keep the sequence of questions and answers; Saved work keeps an individual research result.
 
-**Understand a change:** choose the document to investigate, confirm earlier/comparison sources, and generate a cited summary of changes, conditions and unresolved points.
+## Keeping the library current
 
-**Saved work** is where both results live. You can reopen, edit, export, archive or restore them. Human sign-off and History are optional supporting controls, not another AI task.
+**Source updates** checks official NPCI product listings on a schedule while the server runs. New documents pass through download, extraction review, indexing and activation before they can support answers. The monitor also distinguishes consolidated and withdrawn circulars.
 
-Use the [six-minute demonstration](docs/team/DEMONSTRATION.md) to explain the distinction to the group.
+## Preparing the demonstration
 
-## Conversations and fresh sources
+Use the [demo sequence](docs/team/DEMONSTRATION.md) and [speaker notes](output/final/SPEAKER_NOTES.md). The [evaluation report](evaluation/final_20261203/README.md) explains the measured results and open findings; the [submission checklist](output/final/SUBMISSION_CHECKLIST.md) tracks remaining team tasks.
 
-A conversation saves successive questions and their source-backed answers. It is distinct from **Saved work**, which keeps a selected answer or change brief for editing and optional sign-off. Each follow-up uses recent questions and displayed answers to identify its meaning, then is independently searched; the assistant does not treat its previous answer as evidence. Try “Explain your second point” within the same conversation. Long histories are bounded; see [the context guide](docs/ANSWER_AWARE_CONVERSATIONS.md).
-
-**Source updates** monitors official NPCI product listings while the app runs. It finds candidate documents and can prepare a local AI briefing; reviewed extraction and explicit indexing/activation are still necessary before a new source can support answers. Regular, consolidated and withdrawn sections are distinguished; unresolved older withdrawal identities are visible. See [monitor setup and coverage](docs/NPCI_BROWSER_MONITOR.md).
-
-## What to say when explaining the project
-
-> We use pretrained local models to retrieve and explain payment guidelines with source attribution. Our current corpus covers NPCI circulars only. The system includes hybrid retrieval, bounded graph assistance, evidence checks and two tasks with optional saved work. Human review and independent evaluation remain necessary, especially for current limits, applicability and amendments.
-
-Do not claim that the project knows every current rule, that Graph RAG covers every document relationship, or that passing software tests proves the answers are correct.
-
-## Where to find the current version
-
-The December release includes the November implementation and presentation cleanup. Record the matching commit with `git rev-parse HEAD`. Follow [HOW_TO_RUN.md](HOW_TO_RUN.md), which uses `config.npci.json` and the 3 December NPCI-only source package. Older dated guides and the mid-sem slides are retained as historical records; their counts, limitations and startup paths may describe earlier versions.
-
-For exact evidence, see [current project status](PROJECT_STATUS.md), [the final submission package](output/final/START_HERE.md), and [current checks and known failures](evaluation/final_20261203/README.md).
+The current setup uses `config.npci.json` and the 3 December NPCI source package. Record `git rev-parse HEAD` with any new evaluation run so the results can be traced to the code used.
