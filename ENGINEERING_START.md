@@ -1,6 +1,6 @@
 # Payments workbench — engineering candidate
 
-This guide applies to the frozen **24 October archive**, not the latest Git checkout. For the current repository use [the 27 October colleague handoff](docs/GITHUB_HANDOFF_20261027.md).
+This guide applies to the frozen **24 October archive**, not the latest Git checkout. For the current repository use [the current setup guide](HOW_TO_RUN.md).
 
 This package reproduces the local Payments Query Desk and Change-Impact Brief prototypes. It is an engineering candidate, **not an independently accepted payments product**. Graph links, expected answers and material qualifications still need the payments review described in `docs/ACTION_ITEMS_20261022.md`.
 

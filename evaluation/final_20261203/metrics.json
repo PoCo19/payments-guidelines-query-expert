@@ -1,0 +1,183 @@
+{
+  "date": "3 December 2026",
+  "label": "AI-assisted development evaluation, not independent acceptance",
+  "retrieval": {
+    "bm25": {
+      "cases": 50,
+      "failures": 0,
+      "anchors_found": 55,
+      "anchors_expected": 55,
+      "anchor_recall": 1.0,
+      "negative_cases": 6,
+      "negative_empty": 6,
+      "median_ms": 15.0
+    },
+    "vector": {
+      "cases": 50,
+      "failures": 0,
+      "anchors_found": 55,
+      "anchors_expected": 55,
+      "anchor_recall": 1.0,
+      "negative_cases": 6,
+      "negative_empty": 5,
+      "median_ms": 63.0
+    },
+    "hybrid": {
+      "cases": 50,
+      "failures": 0,
+      "anchors_found": 55,
+      "anchors_expected": 55,
+      "anchor_recall": 1.0,
+      "negative_cases": 6,
+      "negative_empty": 5,
+      "median_ms": 78.0
+    },
+    "hybrid_reranked": {
+      "cases": 50,
+      "failures": 0,
+      "anchors_found": 55,
+      "anchors_expected": 55,
+      "anchor_recall": 1.0,
+      "negative_cases": 6,
+      "negative_empty": 5,
+      "median_ms": 156.0
+    }
+  },
+  "retrieval_snapshot_unchanged": true,
+  "graph": {
+    "baseline": {
+      "cases": 40,
+      "errors": 0,
+      "anchors_found": 63,
+      "anchors_expected": 78,
+      "model_usable_anchors_found": 63,
+      "all_anchor_cases": 17,
+      "positive_cases": 28,
+      "control_passed": 12,
+      "control_cases": 12,
+      "model_fallbacks": 0,
+      "required_gaps_disclosed": 0,
+      "required_gap_cases": 2,
+      "median_seconds": 1.349,
+      "positive_median_seconds": 1.543,
+      "response_status_counts": {
+        "abstained": 4,
+        "clarification_needed": 2,
+        "source_excerpts": 34
+      }
+    },
+    "graph": {
+      "cases": 40,
+      "errors": 0,
+      "anchors_found": 73,
+      "anchors_expected": 78,
+      "model_usable_anchors_found": 73,
+      "all_anchor_cases": 25,
+      "positive_cases": 28,
+      "control_passed": 12,
+      "control_cases": 12,
+      "model_fallbacks": 0,
+      "required_gaps_disclosed": 2,
+      "required_gap_cases": 2,
+      "median_seconds": 1.394,
+      "positive_median_seconds": 1.471,
+      "response_status_counts": {
+        "abstained": 4,
+        "clarification_needed": 2,
+        "source_excerpts": 34
+      }
+    }
+  },
+  "graph_valid": true,
+  "ragas": {
+    "faithfulness": {
+      "mean": 0.95,
+      "scored": 10,
+      "errors": 0,
+      "skipped": 2,
+      "pending": 0,
+      "total": 12
+    },
+    "citation_support": {
+      "mean": 0.9738095238095238,
+      "scored": 10,
+      "errors": 0,
+      "skipped": 2,
+      "pending": 0,
+      "total": 12
+    },
+    "factual_correctness": {
+      "mean": 0.52125,
+      "scored": 8,
+      "errors": 0,
+      "skipped": 4,
+      "pending": 0,
+      "total": 12
+    },
+    "context_recall": {
+      "mean": 1.0,
+      "scored": 8,
+      "errors": 0,
+      "skipped": 4,
+      "pending": 0,
+      "total": 12
+    },
+    "context_precision": {
+      "mean": 0.8532738094701815,
+      "scored": 8,
+      "errors": 0,
+      "skipped": 4,
+      "pending": 0,
+      "total": 12
+    }
+  },
+  "ragas_version": "0.4.3",
+  "same_model_judge": true,
+  "answers": {
+    "captured": 12,
+    "capture_errors": 0,
+    "substantive": 10,
+    "negative_abstained": 2,
+    "negative_cases": 2,
+    "claims": 25,
+    "invalid_citations": 0,
+    "uncited_claims": 0,
+    "median_positive_seconds": 8.93,
+    "p95_positive_seconds": 27.25,
+    "status_counts": {
+      "abstained": 2,
+      "draft": 9,
+      "incomplete": 1
+    }
+  },
+  "workflow": {
+    "cases": 10,
+    "errors": 0,
+    "controls_passed": 4,
+    "controls": 5
+  },
+  "corpus": {
+    "documents": 1922,
+    "converted": 1563,
+    "pages": 4848,
+    "chunks": 14167,
+    "graph_assistance": {
+      "status": "active",
+      "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+      "anchors": 55,
+      "relationships": 13,
+      "topics": [
+        "upi_deemed_debit",
+        "upi_biometric",
+        "upi_modes_76",
+        "upi_safeguards_141",
+        "upi_category_limits_185",
+        "upi_ipo_limit"
+      ],
+      "review_status": "proposed_ai_assisted",
+      "warning": null,
+      "corpus_expansion": "not_selected_for_release",
+      "limitation": "Graph coverage is bounded. All other eligible documents remain searchable. Links do not establish supersession."
+    }
+  }
+}

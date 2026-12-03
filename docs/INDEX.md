@@ -1,4 +1,22 @@
-# Current capstone documents
+# Current project and submission documents
+
+**Final release, 3 December 2026. NPCI-only implemented scope.** Payments Guidelines Query Expert is the capstone title; Payments Research Desk is the application.
+
+- [Final report, slides, speaker notes and submission checklist](../output/final/START_HERE.md)
+- [Current product guide](PRODUCT_DOCUMENT.md)
+- [Fresh evaluation and retained failures](../evaluation/final_20261203/README.md)
+- [Implemented guardrails and their limits](FINAL_GUARDRAILS.md)
+- [Teammate reading order](../TEAM_START_HERE.md) and [setup](../HOW_TO_RUN.md)
+- [Project flow](team/PROJECT_FLOW.md), [concepts](team/CONCEPTS.md), [UI walkthrough](team/USING_THE_APP.md)
+- [Release status](../PROJECT_STATUS.md)
+
+## Historical documentation index
+
+The material below preserves earlier implementation decisions and dated results. It does not override the final package above. In particular, RBI expansion and the separate orchestration application are outside this submission.
+
+# Earlier capstone documents
+
+Preview assessment, 3 December 2026: [Evaluation, guardrails and source-monitor verification](EVALUATION_AND_GUARDRAILS_20261203.md).
 
 New teammates: start with [the reading guide](../TEAM_START_HERE.md), [how to run](../HOW_TO_RUN.md), [current flow](team/PROJECT_FLOW.md), [concepts](team/CONCEPTS.md), [application walkthrough](team/USING_THE_APP.md) and [team contribution guide](team/WORKING_TOGETHER.md).
 
@@ -47,6 +65,6 @@ The selected capstone is Payments Guidelines Query Expert. NPCI is the initial c
 - [Local RAGAS evaluation and pilot](../evaluation/RAGAS_EVALUATION.md)
 - [Collaboration and setup](../CONTRIBUTING.md)
 
-The other versioned documents in this folder retain historical engineering context. Use the current midterm package for submission content. Older binary exports and backup releases are kept locally outside Git.
+The other versioned documents in this folder retain historical engineering context. The midterm package is retained unchanged as historical submission evidence. Older binary exports and backup releases are kept locally outside Git.
 
 - [Workbench product flows and implementation — 25 October](WORKBENCH_PRODUCT_20261025.md): guided workflows, provenance, recovery, verification and deferred acceptance.

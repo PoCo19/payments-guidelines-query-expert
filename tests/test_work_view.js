@@ -25,10 +25,10 @@ assert.match(nextAction({state:'Draft',draft:{text:'Model unavailable',result:{r
 assert.equal(savedState('Draft'),'Saved');
 assert.equal(humanState('Needs review'),'Awaiting human review');
 assert.equal(humanState('Approved'),'Human sign-off recorded');
-assert.match(nextAction({state:'Draft',draft:{text:'Claim [S1]',result:{sources:[{citation:'S1'}]}}}),/Human sign-off is optional/);
+assert.equal(nextAction({state:'Draft',draft:{text:'Claim [S1]',result:{sources:[{citation:'S1'}]}}}),'');
 assert.match(nextAction({state:'Needs review',draft:{}}),/No one has been notified or assigned/);
 assert.match(nextAction({state:'Approved',draft:{}}),/Editing clears the sign-off/);
-assert.match(nextAction({state:'Needs revalidation',draft:{result:{response_status:'model_unavailable'}}}),/Sources or model settings changed/);
+assert.match(nextAction({state:'Needs revalidation',draft:{result:{response_status:'model_unavailable'}}}),/Sources or settings changed/);
 const fs=require('node:fs');
 const htmlPage=fs.readFileSync(require('node:path').join(__dirname,'../web/work.html'),'utf8');
 const optional=htmlPage.slice(htmlPage.indexOf('<details id="human-review"'),htmlPage.indexOf('<details><summary>History'));

@@ -1,0 +1,519 @@
+{
+  "title": "Payments Guidelines Query Expert",
+  "team": "T27",
+  "members": [
+    "Aryan Sinha",
+    "Umang Singh Chauhan",
+    "Varghese C",
+    "Preetha S Nair",
+    "Neha Pandey"
+  ],
+  "date": "3 December 2026",
+  "metrics": {
+    "date": "3 December 2026",
+    "label": "AI-assisted development evaluation, not independent acceptance",
+    "retrieval": {
+      "bm25": {
+        "cases": 50,
+        "failures": 0,
+        "anchors_found": 55,
+        "anchors_expected": 55,
+        "anchor_recall": 1.0,
+        "negative_cases": 6,
+        "negative_empty": 6,
+        "median_ms": 15.0
+      },
+      "vector": {
+        "cases": 50,
+        "failures": 0,
+        "anchors_found": 55,
+        "anchors_expected": 55,
+        "anchor_recall": 1.0,
+        "negative_cases": 6,
+        "negative_empty": 5,
+        "median_ms": 63.0
+      },
+      "hybrid": {
+        "cases": 50,
+        "failures": 0,
+        "anchors_found": 55,
+        "anchors_expected": 55,
+        "anchor_recall": 1.0,
+        "negative_cases": 6,
+        "negative_empty": 5,
+        "median_ms": 78.0
+      },
+      "hybrid_reranked": {
+        "cases": 50,
+        "failures": 0,
+        "anchors_found": 55,
+        "anchors_expected": 55,
+        "anchor_recall": 1.0,
+        "negative_cases": 6,
+        "negative_empty": 5,
+        "median_ms": 156.0
+      }
+    },
+    "retrieval_snapshot_unchanged": true,
+    "graph": {
+      "baseline": {
+        "cases": 40,
+        "errors": 0,
+        "anchors_found": 63,
+        "anchors_expected": 78,
+        "model_usable_anchors_found": 63,
+        "all_anchor_cases": 17,
+        "positive_cases": 28,
+        "control_passed": 12,
+        "control_cases": 12,
+        "model_fallbacks": 0,
+        "required_gaps_disclosed": 0,
+        "required_gap_cases": 2,
+        "median_seconds": 1.349,
+        "positive_median_seconds": 1.543,
+        "response_status_counts": {
+          "abstained": 4,
+          "clarification_needed": 2,
+          "source_excerpts": 34
+        }
+      },
+      "graph": {
+        "cases": 40,
+        "errors": 0,
+        "anchors_found": 73,
+        "anchors_expected": 78,
+        "model_usable_anchors_found": 73,
+        "all_anchor_cases": 25,
+        "positive_cases": 28,
+        "control_passed": 12,
+        "control_cases": 12,
+        "model_fallbacks": 0,
+        "required_gaps_disclosed": 2,
+        "required_gap_cases": 2,
+        "median_seconds": 1.394,
+        "positive_median_seconds": 1.471,
+        "response_status_counts": {
+          "abstained": 4,
+          "clarification_needed": 2,
+          "source_excerpts": 34
+        }
+      }
+    },
+    "graph_valid": true,
+    "ragas": {
+      "faithfulness": {
+        "mean": 0.95,
+        "scored": 10,
+        "errors": 0,
+        "skipped": 2,
+        "pending": 0,
+        "total": 12
+      },
+      "citation_support": {
+        "mean": 0.9738095238095238,
+        "scored": 10,
+        "errors": 0,
+        "skipped": 2,
+        "pending": 0,
+        "total": 12
+      },
+      "factual_correctness": {
+        "mean": 0.52125,
+        "scored": 8,
+        "errors": 0,
+        "skipped": 4,
+        "pending": 0,
+        "total": 12
+      },
+      "context_recall": {
+        "mean": 1.0,
+        "scored": 8,
+        "errors": 0,
+        "skipped": 4,
+        "pending": 0,
+        "total": 12
+      },
+      "context_precision": {
+        "mean": 0.8532738094701815,
+        "scored": 8,
+        "errors": 0,
+        "skipped": 4,
+        "pending": 0,
+        "total": 12
+      }
+    },
+    "ragas_version": "0.4.3",
+    "same_model_judge": true,
+    "answers": {
+      "captured": 12,
+      "capture_errors": 0,
+      "substantive": 10,
+      "negative_abstained": 2,
+      "negative_cases": 2,
+      "claims": 25,
+      "invalid_citations": 0,
+      "uncited_claims": 0,
+      "median_positive_seconds": 8.93,
+      "p95_positive_seconds": 27.25,
+      "status_counts": {
+        "abstained": 2,
+        "draft": 9,
+        "incomplete": 1
+      }
+    },
+    "workflow": {
+      "cases": 10,
+      "errors": 0,
+      "controls_passed": 4,
+      "controls": 5
+    },
+    "corpus": {
+      "documents": 1922,
+      "converted": 1563,
+      "pages": 4848,
+      "chunks": 14167,
+      "graph_assistance": {
+        "status": "active",
+        "fingerprint": "6f31ab81eccd69f0568728cb0c4ae7da244295851e7f72e52c69cd073c9d2c45",
+        "anchors": 55,
+        "relationships": 13,
+        "topics": [
+          "upi_deemed_debit",
+          "upi_biometric",
+          "upi_modes_76",
+          "upi_safeguards_141",
+          "upi_category_limits_185",
+          "upi_ipo_limit"
+        ],
+        "review_status": "proposed_ai_assisted",
+        "warning": null,
+        "corpus_expansion": "not_selected_for_release",
+        "limitation": "Graph coverage is bounded. All other eligible documents remain searchable. Links do not establish supersession."
+      }
+    }
+  },
+  "slides": [
+    {
+      "title": "Payments Guidelines Query Expert",
+      "subtitle": "Answers to payment questions, with sources you can inspect",
+      "kind": "cover",
+      "body": [
+        "Final capstone submission",
+        "T27",
+        "Application: Payments Research Desk",
+        "NPCI circulars"
+      ],
+      "notes": "Our project addresses a payments research task. A question can depend on an introductory circular, a later amendment and a condition elsewhere. We built a local assistant that retrieves those sources and explains them with citations. The application is called Payments Research Desk. This presentation describes what works today, what the current evaluations establish and the limitations that still require independent review.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "The problem is interpreting scattered requirements",
+      "subtitle": "For product, operations and compliance teams in banks and fintechs",
+      "kind": "columns",
+      "sections": [
+        [
+          "Research challenge",
+          "A relevant document may omit the condition needed to answer the question.\n\nSimilar terminology and revised provisions make attribution difficult."
+        ],
+        [
+          "Our scope",
+          "Research NPCI circulars, inspect cited evidence and compare documents.\n\nCompliance decisions and automatic implementation actions remain outside scope."
+        ]
+      ],
+      "notes": "The user needs more than a matching sentence. They need the conditions that restrict a requirement and the source that introduced or amended it. A plausible answer with an incorrect date or scope can be misleading. We keep the implemented corpus NPCI-only so that the team can demonstrate a manageable end-to-end product. Reduced research effort is our intended benefit. We have not yet measured time saved against a manual task baseline.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "Two workflows share the same evidence engine",
+      "subtitle": "Saved work supports both workflows without making approval mandatory",
+      "kind": "columns",
+      "sections": [
+        [
+          "Ask a question",
+          "Ask a question and continue with grounded follow-ups.\n\nRead citations, inspect the original and save or export the result."
+        ],
+        [
+          "Understand a change",
+          "Select a document and comparison sources.\n\nReview a cited change summary and unresolved questions. Proposed actions remain separate from documented requirements."
+        ]
+      ],
+      "notes": "Ask a question is the everyday research flow. A conversation keeps the user’s follow-ups together. Understand a change starts with selected documents and provides a comparison. Saving and optional human sign-off concern an individual work item. They are separate from the benchmark used to evaluate the product. Neither approving an answer nor editing saved work retrains the model. The older cross-functional orchestration experiment is outside this submission.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "Fresh evidence enters every generated answer",
+      "subtitle": "Pretrained local models with bounded retrieval and support checks",
+      "kind": "flow",
+      "flows": [
+        [
+          "Prepare",
+          "Source review",
+          "Owned chunks",
+          "BM25 / Chroma",
+          "SQLite / graph"
+        ],
+        [
+          "Answer",
+          "Question / scope",
+          "Retrieve / rank",
+          "Bounded evidence",
+          "Generate / check"
+        ]
+      ],
+      "body": [
+        "Follow-ups use recent turns from the current conversation to resolve intent.",
+        "The answer uses newly retrieved source passages. Earlier AI answers are not source evidence."
+      ],
+      "notes": "The upper path prepares the library. The lower path runs for each answer. BM25 handles exact terminology, embeddings handle semantic similarity and the local reranker orders eligible candidates on applicable routes. Summary and comparison routes prioritize document coverage. The model proposes cited statements, then the support path validates them and may attempt bounded repair. We use pretrained models because the knowledge changes and must retain attribution; fine-tuning is not required to update documents.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "Chunks retain circular and page ownership",
+      "subtitle": "Final source package includes OC242 and preserves unavailable inventory records",
+      "kind": "data",
+      "values": [
+        [
+          "Inventory records",
+          "1,922"
+        ],
+        [
+          "Converted documents",
+          "1,563"
+        ],
+        [
+          "Source pages",
+          "4,848"
+        ],
+        [
+          "Chunks",
+          "14,167"
+        ]
+      ],
+      "body": [
+        "Split by recognised page, heading and clause boundaries.",
+        "Long blocks: at most 220 words, with 35-word overlap.",
+        "Retain document ID, page, headings and neighbouring passage links.",
+        "Converted totals precede runtime withdrawal exclusions."
+      ],
+      "notes": "The register contains records even when text is unavailable. Converted does not mean every document is currently eligible: verified withdrawals are excluded during retrieval. Chunks never mix different circulars or pages. Markdown can still contain OCR errors, so source corrections require checking the original and rebuilding affected chunks. OC242 is a 22-page scanned source added through the versioned intake pipeline. Its transcription has an AI visual-review trail; independent source review remains pending.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "Graph assistance recovers selected related evidence",
+      "subtitle": "Maintained coverage: 55 anchors and 13 relationships across six UPI topic groups",
+      "kind": "columns",
+      "sections": [
+        [
+          "What it adds",
+          "Source-backed links connect an introduction, amendment and relevant qualification.\n\nTraversal remains bounded and respects selected scope."
+        ],
+        [
+          "What it does not infer",
+          "A shared number, suffix or topic does not prove supersession.\n\nWhole-corpus automatic expansion remains excluded. All other eligible documents remain searchable."
+        ]
+      ],
+      "notes": "Graph assistance is part of the supported retrieval flow, with defined coverage. It uses source anchors rather than asking a model to invent unrestricted relationships. We retained it because selected development comparisons recovered missing evidence. We did not activate automatic whole-corpus expansion because a larger experiment showed no net retrieval gain. The relationships remain AI-assisted proposals awaiting independent review. This is a measured engineering choice, not a claim that graph retrieval universally improves every answer.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "Source monitoring feeds a controlled intake process",
+      "subtitle": "Twelve official NPCI product pages, including published consolidated and cancelled sections",
+      "kind": "flow",
+      "flows": [
+        [
+          "Discover",
+          "Scheduled check",
+          "New listing",
+          "Download / review",
+          "Build / activate"
+        ]
+      ],
+      "body": [
+        "Latest full check: 12/12 products, 2,344 listings. Earlier same-day run: 4/12.",
+        "Failed checks retain the last successful snapshot. Scheduling requires a running server.",
+        "Discovery does not automatically index a document or establish that all rules are current."
+      ],
+      "notes": "Playwright reads the public product pages and their published sections, including pagination. The monitor tracks new and changed listing metadata. Qwen can provide an advisory briefing, but it does not approve a withdrawal or activate a new source. Withdrawals use exact identity checks and do not remove a whole amendment family. Access is intermittent, as the two preserved runs show. The current monitor cannot detect a PDF silently replaced behind an unchanged URL and listing metadata.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "A question leads to an inspectable source",
+      "subtitle": "Real current-version result: “What is the purpose of UPI OC 242?”",
+      "kind": "screenshot",
+      "image": "assets/answer-and-source.jpg",
+      "body": [
+        "UPI filter selected. Answer completed in 38.1 seconds. S10 opens the cited OC242 passage."
+      ],
+      "notes": "This is a genuine browser result, not a mocked answer. The user can read the response, click a citation and inspect the passage beside it. The final UI keeps detailed diagnostics collapsed while retaining actual incomplete or unavailable states. During verification this question exposed a reference-label mismatch between OC 242 and 242. We fixed whole-reference normalization and added tests for suffix identity, ambiguity and filters. No source text or embeddings changed for that lookup fix. This one example is not an accuracy result.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "Retrieval coverage ties on the original 50 questions",
+      "subtitle": "Fresh run on the final source snapshot, 3 December 2026",
+      "kind": "table",
+      "table": [
+        [
+          "Method",
+          "Evidence found",
+          "Empty negatives",
+          "Median ms"
+        ],
+        [
+          "bm25",
+          "55/55",
+          "6/6",
+          "15.0"
+        ],
+        [
+          "vector",
+          "55/55",
+          "5/6",
+          "63.0"
+        ],
+        [
+          "hybrid",
+          "55/55",
+          "5/6",
+          "78.0"
+        ],
+        [
+          "hybrid + reranker",
+          "55/55",
+          "5/6",
+          "156.0"
+        ]
+      ],
+      "body": [
+        "50 questions = 44 positives + 6 negatives. Positive cases contain 55 expected source anchors.",
+        "Graph on: 73/78 anchors. Graph off: 63/78. Separate 40-case graph development comparison."
+      ],
+      "notes": "The four retrieval methods use identical questions and the same corpus. All find the expected passages on this relatively explicit-reference-heavy set. Reranking increases retrieval time without improving measured anchor coverage here. Summary and comparison routes bypass it, so this table is not a pure ranking test for every case. The graph comparison uses a separate development set with graph on and off. Both evaluations measure passage recovery, not whether the final answer is correct or complete.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "Answer evaluation shows support and remaining gaps",
+      "subtitle": "Twelve captured answers; the same local model generates and judges",
+      "kind": "table",
+      "table": [
+        [
+          "Metric",
+          "Mean",
+          "Scored cases"
+        ],
+        [
+          "Faithfulness",
+          "0.950",
+          "10"
+        ],
+        [
+          "Citation support",
+          "0.974",
+          "10"
+        ],
+        [
+          "Factual correctness",
+          "0.521",
+          "8"
+        ],
+        [
+          "Context recall",
+          "1.000",
+          "8"
+        ],
+        [
+          "Context precision",
+          "0.853",
+          "8"
+        ]
+      ],
+      "body": [
+        "Negative abstention: 2/2. Citation IDs: 0 invalid across 25 retained claims.",
+        "Ten substantive requests: median 8.93s, observed p95 27.25s."
+      ],
+      "notes": "These are provisional metric means, not an overall accuracy percentage. Ten cases have substantive answers. Eight have suitable draft references; summary, comparison and negatives explain different denominators. The same Qwen model generates and judges, which can share mistakes. RAG-030 remained incomplete and the RAG-039 completeness review was unavailable. Additional workflow checks passed four of five predefined negative controls. The instruction override was rejected, but a cited rebuttal violated the expected no-claims response. An isolated vague follow-up also answered too broadly. These are retained limitations, not acceptance passes. Independent source and answer review is still required.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "Guardrails preserve scope and source attribution",
+      "subtitle": "Presentation cleanup keeps the checks active and makes diagnostics easier to inspect",
+      "kind": "columns",
+      "sections": [
+        [
+          "Implemented controls",
+          "Source and withdrawal eligibility.\nProduct, date and document filters.\nCitation IDs and claim-support checks.\nBounded repair and graph traversal.\nFresh evidence for each conversation turn."
+        ],
+        [
+          "Practical limits",
+          "Same-model review can share errors.\nChecks can time out or miss conditions.\nA valid citation can still be incomplete.\nOptional human sign-off is not benchmark validation."
+        ]
+      ],
+      "notes": "We distinguish deterministic controls from model judgments. Scope filters and citation-ID resolution are software checks. Claim support and advisory completeness also use the local language model and can be wrong. The system can withhold unsupported statements and attempt bounded repairs, but it cannot guarantee correctness. Saved-work versions retain provenance and invalidate approval when relevant sources change. Local reviewer names provide attribution only. Public multi-user deployment would need a separate authentication and operational-hardening effort.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    },
+    {
+      "title": "The final build supports a reproducible demonstration",
+      "subtitle": "Close human validation and observed usefulness before an operational pilot",
+      "kind": "columns",
+      "sections": [
+        [
+          "Delivered",
+          "Local application and versioned source package.\nCurrent retrieval and answer-evaluation records.\nSource-linked questions and change summaries.\nSetup guides, report, slides and demo notes."
+        ],
+        [
+          "Next evidence needed",
+          "Independent review of answers and graph links.\nObserved research tasks and time saved.\nSource/date repairs guided by failed cases.\nTeam contribution log and backup recording."
+        ]
+      ],
+      "notes": "The engineering foundation is suitable for a supervised capstone demonstration. It does not justify unattended compliance decisions. The next priorities are evidence review and practical task evaluation, not automatically larger models or more agents. We preserved historical experiments and failed outcomes so the results can be audited. The repository includes setup instructions and a source archive; colleagues rebuild vectors locally. The team still needs to supply actual individual contributions, complete an outside-user trial, record a backup demo and rehearse within the allotted time.",
+      "sources": [
+        "docs/PRODUCT_DOCUMENT.md",
+        "evaluation/final_20261203/README.md",
+        "docs/FINAL_GUARDRAILS.md"
+      ]
+    }
+  ]
+}

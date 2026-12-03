@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "command": "restore",
+  "documents": 1922,
+  "pages": 4848,
+  "chunks": 14167,
+  "corpus_fingerprint": "bb410eb8f9d333813c89b8f5443894b15a21e7d5c377ecd8784a09eff68526ef",
+  "registry_fingerprint": "19fa3477b7d584b7db5753e9838785298841c361fc0b0994c30216a05302812c",
+  "mixed_source_cases_validated": 0,
+  "model_calls": 0
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "documents": [
+    {
+      "id": "npci:monitor:72a783689dece0bd215c6bbb",
+      "title": "UPI | OC 242 | FY 26-27 | UPI Vyapaar Saksham Scheme for Promoting UPI Acceptance among Small Merchants",
+      "issuer": "NPCI",
+      "document_type": "Circular",
+      "reference": "OC 242",
+      "products": [
+        "UPI"
+      ],
+      "source_url": "https://www.npci.org.in/uploads/UPI_OC_242_UPI_Vyapaar_Saksham_Scheme_for_Promoting_UPI_Acceptance_among_Small_Merchants_1842428cd7.pdf",
+      "file": "reviewed.md",
+      "retrieved_on": "2026-12-02",
+      "original_pdf": "original.pdf",
+      "issue_date": "2026-11-11",
+      "source_notes": [
+        "Windows OCR corrected by AI visual comparison with all 22 original PDF pages; independent review pending.",
+        "Source inconsistencies preserved: section 11(b) monthly contributions versus Annexure V quarterly; section 11(e) settlement from claim submission versus Annexure V from claim validation."
+      ]
+    }
+  ]
+}

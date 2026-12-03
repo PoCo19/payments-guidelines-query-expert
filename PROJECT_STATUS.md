@@ -1,3 +1,19 @@
+# Final submission release — 3 December 2026
+
+Current product: **Payments Research Desk**, NPCI-only, with Ask a question, grounded conversations, Understand a change, Saved work and source monitoring. The final package includes OC242.
+
+**Verification:** 562 Python tests and seven JavaScript suites passed. Fresh retrieval, RAGAS, graph on/off and workflow results are retained in [final evaluation](evaluation/final_20261203/README.md). Source restoration reproduces 1,922 records, 4,848 pages, 14,167 chunks and matching corpus/graph fingerprints.
+
+[Final deliverables](output/final/START_HERE.md) include editable slides, PDF slides/report, editable report text, speaker notes and a requirement checklist. See [current setup](HOW_TO_RUN.md) and [guardrails](docs/FINAL_GUARDRAILS.md).
+
+Independent acceptance, outside-user task measurements, actual contribution entries and the team recording remain pending. This is a supervised demonstration build, not an unattended compliance product.
+
+---
+
+## Historical release records
+
+Entries below describe their dated versions; their counts and “no push” statements are historical.
+
 # Current release — 1 December 2026
 
 The latest development handoff includes the NPCI-only library, conversations, browser monitoring, withdrawal handling and presentation cleanup. See [teammate update and verification notes](docs/GITHUB_UPDATE_20261201.md). The active source archive is unchanged; dependency and portable-configuration pins have been refreshed. Independent answer acceptance and complete legacy withdrawal reconciliation remain open.

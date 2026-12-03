@@ -1,0 +1,7 @@
+{
+  "candidate_files": 3064,
+  "total_bytes": 343241768,
+  "files_over_50mb": [],
+  "findings": [],
+  "limitation": "Checks known credential patterns and local-file exclusions only; not a security certification."
+}

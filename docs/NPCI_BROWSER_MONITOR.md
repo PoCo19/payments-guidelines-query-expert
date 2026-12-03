@@ -1,3 +1,5 @@
+> Final update, 3 December 2026: OC242 is now in the versioned source package. The page distinguishes discovered listings from indexed library documents using exact URL/product matches. The saved scan completed 12/12 products; an earlier same-day scan completed only 4/12. See [final evidence](../evaluation/final_20261203/README.md) and [setup](../HOW_TO_RUN.md). The dated verification below remains historical.
+
 # NPCI source updates: browser collection and local AI
 
 Verified on 29 November 2026. This increment adds section-aware discovery, an advisory document briefing, and withdrawal exclusions. It does not automatically approve or index downloaded documents.

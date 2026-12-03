@@ -3,7 +3,10 @@ import re
 ALIASES={'AePS':r'\baeps\b','BHIM Aadhaar':r'\bbhim\s+aadhaar\b','CTS':r'\bcts\b','e-KYC Setu':r'\be[ -]?kyc\s+setu\b','e-RUPI':r'\be[ -]?rupi\b','IMPS':r'\bimps\b','NACH':r'\bnach\b','NETC':r'\bnetc\b|\bfastag\b','NFS':r'\bnfs\b','RuPay':r'\brupay\b','UPI':r'\bupi\b'}
 def memberships(doc):return doc.get('product_memberships') or [doc['series']]
 def number(value):
- value=str(value or '').upper().strip();m=re.fullmatch(r'0*(\d+)([A-Z]*)',value)
+ # Intake retains printed reference labels. Match only a whole reference,
+ # preserving amendment suffixes and leaving compound identifiers untouched.
+ value=str(value or '').upper().strip()
+ m=re.fullmatch(r'(?:(?:OC|CIRCULAR)\s*(?:NO\.?\s*)?[-\u2013\u2014 ]*)?0*(\d+)([A-Z]*)',value)
  return str(int(m[1]))+m[2] if m else value
 
 def fiscal_year(doc):

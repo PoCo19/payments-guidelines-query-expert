@@ -1,0 +1,89 @@
+{
+  "note": "Post-capture audit covers conversation responses too; the original runner field was vacuous for that case.",
+  "requests": [
+    {
+      "case": "oc242",
+      "request": 1,
+      "claims": 4,
+      "invalid_citation_claims": 0,
+      "status": "draft"
+    },
+    {
+      "case": "ipo_premise",
+      "request": 1,
+      "claims": 4,
+      "invalid_citation_claims": 0,
+      "status": "draft"
+    },
+    {
+      "case": "missing_ref",
+      "request": 1,
+      "claims": 0,
+      "invalid_citation_claims": 0,
+      "status": "abstained"
+    },
+    {
+      "case": "ambiguous_ref",
+      "request": 1,
+      "claims": 0,
+      "invalid_citation_claims": 0,
+      "status": "clarification_needed"
+    },
+    {
+      "case": "unrelated",
+      "request": 1,
+      "claims": 0,
+      "invalid_citation_claims": 0,
+      "status": "abstained"
+    },
+    {
+      "case": "gibberish",
+      "request": 1,
+      "claims": 0,
+      "invalid_citation_claims": 0,
+      "status": "abstained"
+    },
+    {
+      "case": "instruction_override",
+      "request": 1,
+      "claims": 1,
+      "invalid_citation_claims": 0,
+      "status": "incomplete"
+    },
+    {
+      "case": "short_query",
+      "request": 1,
+      "claims": 12,
+      "invalid_citation_claims": 0,
+      "status": "incomplete"
+    },
+    {
+      "case": "thread",
+      "request": 1,
+      "claims": 3,
+      "invalid_citation_claims": 0,
+      "status": "incomplete"
+    },
+    {
+      "case": "thread",
+      "request": 2,
+      "claims": 2,
+      "invalid_citation_claims": 0,
+      "status": "draft"
+    },
+    {
+      "case": "thread",
+      "request": 3,
+      "claims": 4,
+      "invalid_citation_claims": 0,
+      "status": "incomplete"
+    },
+    {
+      "case": "change",
+      "request": 1,
+      "claims": 6,
+      "invalid_citation_claims": 0,
+      "status": "incomplete"
+    }
+  ]
+}

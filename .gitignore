@@ -39,6 +39,7 @@ inbox/
 # Current submission only
 output/*
 !output/midsem/
+!output/final/
 output/midsem/archive/
 output/midsem/*.zip
 *.mp4
@@ -61,3 +62,11 @@ tools/prepare_collaboration.py
 # Raw copies retained locally; lossless frozen comparison archive is versioned.
 /evaluation/product_maturity_20261027/retrieval-pairs.json
 /evaluation/product_maturity_20261027/final-retrieval/retrieval-pairs.json
+
+# Final evaluation copies retain these complete runs in evaluation/final_20261203.
+/output/midsem/evidence/20261203T081521Z/
+/evaluation/graph_runs/20261203T092657316300Z/
+/evaluation/graph_runs/20261203T094017311557Z/
+
+# Deliberate final test records; ordinary logs remain ignored.
+!/evaluation/final_20261203/*.log

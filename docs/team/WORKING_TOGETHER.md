@@ -19,7 +19,7 @@ Start with [TEAM_START_HERE.md](../../TEAM_START_HERE.md). This guide is for mak
 | `tests/` | Software regression tests |
 | `evaluation/` | Question sets, evaluation runners, saved results and limitations |
 | `docs/`, `output/midsem/` | Explanations and the historical submission package |
-| `handoff/workbench-20261027/`, `config.workbench.json` | Frozen corrected sources and portable configuration |
+| `handoff/npci-20261203/`, `config.npci.json` | Current NPCI-only source package and portable configuration |
 | `data/` | Local/restored sources, generated indexes and private work records; not all of it belongs in Git |
 
 Some experimental modules remain in the repository. Their presence does not mean they are active. Check [current flow](PROJECT_FLOW.md) and the configuration before describing a feature as implemented in normal use.
@@ -61,6 +61,9 @@ node tests\test_answer_format.js
 node tests\test_research_view.js
 node tests\test_intake_view.js
 node tests\test_work_view.js
+node tests\test_conversations_view.js
+node tests\test_monitor_view.js
+node tests\test_desk_view.js
 ```
 
 The optional acquisition dependency is needed by parts of the test suite. The real reranker test needs the pinned assets installed by setup. Use the test output's actual counts; do not copy a historical number into a new report.
@@ -85,4 +88,4 @@ Keep `config.json`, workflow databases, uploaded documents, model weights and ge
 
 The immediate quality follow-up is the documented current-versus-historical evidence gap. Independent payments review and the provisional acceptance benchmark are also open. More models, bigger context windows or broader graph expansion should be evaluated against evidence, not added merely because the technology is available.
 
-For current evidence and open decisions, use [PROJECT_STATUS.md](../../PROJECT_STATUS.md) and [the release checks](../../evaluation/release_20261027/README.md). Dated experiment folders preserve history; they are not the current product specification.
+For current evidence and open decisions, use [PROJECT_STATUS.md](../../PROJECT_STATUS.md) and [the release checks](../../evaluation/final_20261203/README.md). Dated experiment folders preserve history; they are not the current product specification.

@@ -1,0 +1,15 @@
+{
+  "staged_tree": "32d5aa4e46d57e092d421caf251b69d6afd32133",
+  "source_restore": "passed",
+  "documents": 1922,
+  "pages": 4848,
+  "chunks": 14167,
+  "corpus_fingerprint": "bb410eb8f9d333813c89b8f5443894b15a21e7d5c377ecd8784a09eff68526ef",
+  "isolated_source_restore": true,
+  "cache_rebuild": {
+    "computed": 0,
+    "cache_hits": 14167,
+    "dimension": 1024
+  },
+  "limitation": "Isolated staged-file source restoration used the existing Python environment. A new-machine dependency installation and from-zero embedding computation were not performed. Subsequent edits are documentation and an all-turn citation audit in the evaluation harness."
+}

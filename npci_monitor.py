@@ -108,6 +108,31 @@ def parse_listing(raw,product):
     return rows
 
 
+def attach_library_status(listings, library_docs, indexed_ids, withdrawn_ids=()):
+    """Match exact source URLs and products, never circular-number families.
+
+    A listing check proves discovery, not ingestion or byte-level freshness.
+    Indexed status refers to the saved snapshot with searchable passages.
+    """
+    by_url={}
+    for doc in library_docs:
+        if doc.get('source_pdf'):
+            by_url.setdefault(doc['source_pdf'],[]).append(doc)
+    for item in listings:
+        product=PRODUCTS.get(item['product'],item['product'])
+        matches=[d for d in by_url.get(item.get('file_url'),[])
+                 if product in (d.get('product_memberships') or [d.get('series')])]
+        active=[d for d in matches if d['id'] in indexed_ids and d['id'] not in withdrawn_ids
+                and d.get('availability')=='converted']
+        if item.get('section')=='cancelled': status='withdrawn'
+        elif item.get('section') not in ('circulars','consolidated'): status='section_unverified'
+        elif active: status='indexed'
+        elif matches: status='needs_review'
+        elif item.get('availability')!='public_pdf': status='unavailable'
+        else: status='not_indexed'
+        item.update(library_status=status,library_document_ids=[d['id'] for d in active])
+
+
 class Monitor:
     def __init__(self,root=None,products=None,fetcher=fetch,config=None):
         self.root=Path(root or ROOT/'data/monitor');self.root.mkdir(parents=True,exist_ok=True)
@@ -139,7 +164,7 @@ class Monitor:
         with self.db() as db:db.execute('UPDATE monitor_settings SET enabled=?,interval_hours=? WHERE id=1',(int(payload['enabled']),payload['interval_hours']))
         return self.status()
 
-    def status(self):
+    def status(self, library_docs=None, indexed_ids=None, withdrawn_ids=()):
         with self.db() as db:
             settings=dict(db.execute('SELECT * FROM monitor_settings').fetchone())
             sources={r['product']:dict(r) for r in db.execute('SELECT * FROM monitor_sources')}
@@ -151,6 +176,8 @@ class Monitor:
             document['analysis']=analyses.get(document['key'])
             if document['analysis'] and document['analysis'].get('listing_fingerprint') and document['analysis']['listing_fingerprint']!=digest({k:v for k,v in document.items() if k not in ('event','first_seen','last_seen','analysis')}):
                 document['analysis']=dict(document['analysis'],status='stale')
+        if library_docs is not None:
+            attach_library_status(documents, library_docs, indexed_ids or set(), withdrawn_ids)
         last=dict(run) if run else None
         return dict(settings=settings,last_run=last,next_check_epoch=(last['started']+settings['interval_hours']*3600 if last else time.time()) if settings['enabled'] else None,
             sources=[dict(product=p,label=PRODUCTS[p],url='https://www.npci.org.in/circulars/'+p,section_coverage=section_states.get(p),**{k:v for k,v in sources.get(p,{}).items() if k!='product'}) for p in self.products],documents=documents,

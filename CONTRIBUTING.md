@@ -1,33 +1,17 @@
-# Current workbench setup
-
-First read [TEAM_START_HERE.md](TEAM_START_HERE.md). [HOW_TO_RUN.md](HOW_TO_RUN.md) covers setup; [Working together](docs/team/WORKING_TOGETHER.md) maps the code and explains the branch/test/review process.
-
-For the latest code, corrected source snapshot and maintained graph, follow [the 27 October handoff](docs/GITHUB_HANDOFF_20261027.md). Earlier handoff tags remain historical. This is a development build with documented answer-quality limitations.
-
 # Working together
 
-Start with [the current midterm files](output/midsem/START_HERE.md). You do not need Ollama or Python to edit the presentation, report or narration.
+Start with [TEAM_START_HERE.md](TEAM_START_HERE.md), [HOW_TO_RUN.md](HOW_TO_RUN.md) and [the code map](docs/team/WORKING_TOGETHER.md). Current scope is NPCI-only; use `config.npci.json` with the 3 December source package. Earlier mixed-source handoffs are historical.
 
-1. Clone the repository or download its ZIP from GitHub.
-2. Make code changes on a branch and open a pull request.
-3. Coordinate PowerPoint and Word edits: Git cannot reliably merge simultaneous changes to these binary files. Use one editor per file at a time.
-4. Keep slides, report and narration consistent with [the agreed scope](output/midsem/CURRENT_SCOPE.md). Update matching PDFs after editing originals.
-5. Record actual team contributions; speaker assignments do not establish who implemented a module.
+## Submission editing
 
-The owner can invite colleagues through GitHub Settings → Collaborators. Their GitHub usernames are needed; no invitations are sent automatically.
+Open [the final package](output/final/START_HERE.md). No Ollama installation is needed to edit the presentation or report. Keep the PPTX, PDF, report text and speaker notes consistent. Coordinate one editor per binary file. Record actual contributions in the team checklist; narration roles are not contribution evidence.
 
-## Run locally
+The editable report is Markdown, with a four-page PDF. The slide deck is native editable PowerPoint with notes. Authoring scripts use the Codex bundled Artifact Tool and ReportLab; these are not application runtime dependencies. PDF slides are visual exports. The finalizer refuses to overwrite a final deck or receipt: preserve earlier revisions before rebuilding.
 
-Follow [the frozen colleague handoff](docs/COLLEAGUE_HANDOFF.md) for the exact version, source restoration, Python/model setup and evaluation commands. Use `config.handoff.json` explicitly for reproducible comparisons. Your personal `config.json` remains ignored.
+## Code changes
 
-## Checks
+Work on a branch and open a pull request. Preserve local changes; do not force-push or reset shared work. Run `setup.cmd`, install `requirements-acquisition.txt` for acquisition tests, then `run.cmd test` and all `tests/test*.js` scripts with Node. Keep the source and model fingerprints with model-dependent experiments.
 
-Run `setup.cmd` before `run.cmd test`: one integration test requires the downloaded reranker weights. If Python dependencies are already installed, `run.cmd reranker` downloads and verifies those files separately. The full suite includes the separate workflow experiment. Tests use included text datasets and temporary storage; model generation is mocked where appropriate. Saved baseline results are preliminary, not independently established answer-accuracy scores.
+[The final evaluation](evaluation/final_20261203/README.md) includes actual model outputs, missing anchors, unavailable checks and failures. RAGAS is optional offline evaluation; use `setup-eval.cmd`. Do not present its same-model judge scores as independent answer accuracy.
 
-## Edit submission files
-
-For generated-answer evaluation, see [the RAGAS guide](evaluation/RAGAS_EVALUATION.md). Use `setup-eval.cmd` and `run-eval.cmd` for its separate environment. The default is a 12-case local pilot; human reference review remains pending. Do not present automated pilot scores as independent answer accuracy.
-
-Use PowerPoint/Word or compatible software to edit `.pptx` and `.docx`. Scripts in `tools/` preserve the authoring process. The deck builder requires OpenAI Artifact Tool and the Codex bundled runtime; PDF export uses Microsoft Office on Windows. These authoring tools are not prerequisites for running the RAG app or editing submission files manually. The presentation finalizer refuses to overwrite an existing final deck or validation receipt: preserve the previous revision before rebuilding.
-
-Do not commit environments, tokens, model weights, databases, uploaded workspace documents, logs or old exports. Preserve source attribution and extraction limitations when changing the corpus.
+Do not commit private configuration, credentials, databases, conversations, uploaded private files, model weights or temporary exports. Reviewed public source snapshots, deliberate evaluation records and final submission artifacts are versioned. Source corrections require original-document verification and versioned intake; rebuild only affected embeddings.

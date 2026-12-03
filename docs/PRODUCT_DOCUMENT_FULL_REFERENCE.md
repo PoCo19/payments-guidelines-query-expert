@@ -1,3 +1,5 @@
+> Historical full reference. For the final NPCI release use [the current product guide](PRODUCT_DOCUMENT.md), [flow](team/PROJECT_FLOW.md) and [final evaluation](../evaluation/final_20261203/README.md). Older scope, model observations and counts below describe their original version.
+
 # Circular Intelligence
 ## Product and implementation document
 

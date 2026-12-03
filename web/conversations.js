@@ -24,7 +24,7 @@ const Conversations=(()=>{
         (t.resolved_query && t.resolved_query!==t.request.query?'<details><summary>Question used for retrieval</summary><p>'+esc(t.resolved_query)+'</p></details>':'')+
         (t.conversation_context?.history_truncated?'<p class="micro">Recent conversation context was shortened to fit the model. Name an earlier document or point explicitly if needed.</p>':'')+
         (t.error?'<p class="notice">'+esc(t.error)+'</p>':'<p class="micro">'+esc(ResearchView.answerNotice(r))+'</p>'+AnswerFormat.renderHTML(r))+
-        sourceNotices(r.warnings || [],sources)+ResearchView.render(r.retrieval_trace || {},r.coverage_check)+'<details class="turn-sources"><summary>Saved source excerpts ('+sources.length+')</summary>'+sources.map(s=>sourceCard(s).replace('id="citation-'+esc(s.citation)+'"','id="turn-'+esc(t.id)+'-'+esc(s.citation)+'"')).join('')+'</details></article>';
+        ResearchView.details(sourceNotices(r.warnings || [],sources)+ResearchView.render(r.retrieval_trace || {},r.coverage_check))+'<details class="turn-sources"><summary>Saved source excerpts ('+sources.length+')</summary>'+sources.map(s=>sourceCard(s).replace('id="citation-'+esc(s.citation)+'"','id="turn-'+esc(t.id)+'-'+esc(s.citation)+'"')).join('')+'</details></article>';
     }).join('');
   }
   async function open(id){

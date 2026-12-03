@@ -1,4 +1,6 @@
-# NPCI Circular Intelligence
+# Payments Guidelines Query Expert
+
+**Application: Payments Research Desk.** [Final slides, report and narration](output/final/START_HERE.md) · [Fresh evaluation](evaluation/final_20261203/README.md) · [Guardrails](docs/FINAL_GUARDRAILS.md)
 
 A local, evidence-grounded research assistant for NPCI circulars. Ask questions, continue a saved conversation, inspect cited sources, and compare documents. The active submission covers **NPCI only**. It does not determine authoritative compliance or guarantee that every current rule has been collected.
 
@@ -14,7 +16,7 @@ Start with [the teammate guide](TEAM_START_HERE.md), [Windows setup](HOW_TO_RUN.
 
 ## Current implementation
 
-The November NPCI-only snapshot contains **1,921 inventory records, 1,562 converted documents before current withdrawal exclusions, 4,826 page records and 14,060 chunks**. Inventory records without usable text are not silently treated as evidence. The eight RBI directions from the earlier expansion are excluded from this active release and its source package. Historical source releases and experiment records are preserved for rollback and reproducibility.
+The 3 December NPCI-only package includes OC242 and contains **1,922 inventory records, 1,563 converted documents before withdrawal exclusions, 4,848 page records and 14,167 chunks**. Inventory records without usable text are not silently treated as evidence. The eight RBI directions from the earlier expansion are excluded from this active release and its source package. Historical source releases and experiment records are preserved for rollback and reproducibility.
 
 The existing RAG engine combines BM25, Qwen3 0.6B embeddings, Chroma, local reranking and bounded graph-assisted retrieval. Qwen 3.5 9B generates answers with citation/support checks and advisory completeness review. The maintained graph supports its curated coverage; automatic whole-corpus graph expansion remains excluded. No model change, new dependency or larger context budget is introduced here.
 
@@ -26,7 +28,7 @@ Follow-ups use bounded recent questions and displayed answers to resolve context
 
 ## Run and reproduce
 
-Follow [HOW_TO_RUN.md](HOW_TO_RUN.md). The current source package is `handoff/npci-20261127/` with `config.npci.json`:
+Follow [HOW_TO_RUN.md](HOW_TO_RUN.md). The current source package is `handoff/npci-20261203/` with `config.npci.json`:
 
 ```powershell
 .\.venv\Scripts\python.exe tools\handoff.py restore --npci
@@ -38,6 +40,8 @@ Follow [HOW_TO_RUN.md](HOW_TO_RUN.md). The current source package is `handoff/np
 Open **http://127.0.0.1:8765/**. Existing local `config.json` takes precedence when using `run.cmd`; the fresh-checkout default also points to the NPCI package. The December release includes the NPCI-only source package, conversations, browser monitoring and presentation cleanup. Model weights, generated indexes, uploaded files, conversations and personal saved work stay out of Git.
 
 ## Verification and limits
+
+The final run passed **562 Python tests and seven JavaScript suites**. All four retrieval variants recovered **55/55 expected anchors** on the original 50-case development set. The separate graph repeat recovered **73/78 with graph assistance versus 63/78 without**. Twelve real answers were captured and scored using local RAGAS. These are development diagnostics, not independent accuracy. Additional challenge checks passed four of five predefined controls; failures and missing anchors remain documented. See [records, definitions and limitations](evaluation/final_20261203/README.md).
 
 [November implementation and evidence](docs/NPCI_SUBMISSION_20261128.md) records software checks, live conversation results, actual website checks and remaining limitations. Software regression success does not establish factual answer accuracy. Independent payments evaluation remains pending. Completeness warnings, unavailable checks and preserved generation failures must remain visible.
 

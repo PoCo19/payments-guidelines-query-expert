@@ -18,7 +18,7 @@ async function refresh(){await vm.runInContext('SourceMonitor.refresh()',context
   await refresh();assert($('#monitor-documents').innerHTML.includes('No verified listing records'));
   assert.equal($('#monitor-failure').hidden,true);
   state.last_run={status:'failed'};state.sources=[{product:'upi',label:'UPI',url:'https://www.npci.org.in/circulars/upi',error:'HTTP 403'}];
-  await refresh();assert.equal($('#monitor-failure').hidden,false);assert.match($('#monitor-failure').textContent,/Previously discovered listings/);
+  await refresh();assert.equal($('#monitor-failure').hidden,false);assert.match($('#monitor-failure').textContent,/Saved listings retained/);
   assert.match($('#monitor-failure').textContent,/NPCI denied automated access/);assert.equal($('#monitor-manual').hidden,false);
   assert.match($('#monitor-state').textContent,/Could not verify listings/);
   state.last_run={status:'completed'};state.sources[0].error='';await refresh();assert.equal($('#monitor-failure').hidden,true);
@@ -33,8 +33,14 @@ async function refresh(){await vm.runInContext('SourceMonitor.refresh()',context
   state.documents[0].section='consolidated';state.documents[0].analysis={status:'completed',findings:[{statement:'Unsafe <script>',quote:'Quote <b> tags',page:1}]};await refresh();
   assert.match($('#monitor-documents').innerHTML,/Dated compilation/);assert.match($('#monitor-documents').innerHTML,/data-monitor-analyse/);
   assert.match($('#monitor-documents').innerHTML,/Unsafe &lt;script&gt;/);
+  state.documents[0].library_status='not_indexed';await refresh();assert.match($('#monitor-documents').innerHTML,/Not yet in library/);assert.match($('#monitor-documents').innerHTML,/Add to library/);
+  state.documents[0].library_status='indexed';await refresh();assert.match($('#monitor-documents').innerHTML,/In library/);assert(!$('#monitor-documents').innerHTML.includes('data-monitor-download'));
+  $('#monitor-library').value='not_indexed';$('#monitor-library').listeners.input();assert.match($('#monitor-documents').innerHTML,/No listings match/);$('#monitor-library').value='';
   state.withdrawal_identity_review=[{old_title:'Old <title>',withdrawn_title:'Withdrawn subject',old_year:'2023-24',withdrawn_year:'FY 24-25',withdrawn_key:'upi:1'}];await refresh();
   assert.equal($('#monitor-identity-review').hidden,false);assert.match($('#monitor-identity-review').innerHTML,/remain searchable/);assert.match($('#monitor-identity-review').innerHTML,/Old &lt;title&gt;/);
+  state.documents[0].library_status='not_indexed';await refresh();assert.match($('#monitor-documents').innerHTML,/Not yet in library/);assert.match($('#monitor-documents').innerHTML,/Add to library/);
+  state.documents[0].library_status='indexed';await refresh();assert.match($('#monitor-documents').innerHTML,/In library/);assert(!$('#monitor-documents').innerHTML.includes('data-monitor-download'));
+  $('#monitor-library').value='not_indexed';$('#monitor-library').listeners.input();assert.match($('#monitor-documents').innerHTML,/No listings match/);$('#monitor-library').value='';
   state.withdrawal_identity_review=[];await refresh();assert.equal($('#monitor-identity-review').hidden,true);
   $('#monitor-section').value='cancelled';$('#monitor-section').listeners.input();assert.match($('#monitor-documents').innerHTML,/No listings match/);
   $('#monitor-section').value='';

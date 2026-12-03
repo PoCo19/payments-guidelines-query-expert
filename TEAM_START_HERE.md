@@ -4,7 +4,7 @@ This guide is for teammates joining the project for the first time. You do not n
 
 We are building a local research assistant for people working with payment guidelines. It finds relevant document passages, uses a language model to explain them, and attaches citations so a person can check the evidence. The active library contains only NPCI circulars across its products. RBI directions are outside this submission.
 
-**Current status: a supervised development prototype.** The November increment adds saved conversations and scheduled NPCI listing checks. Generated answers still need source inspection; independent acceptance is pending. See the [current verification and limitations](docs/NPCI_SUBMISSION_20261128.md).
+**Current status: final capstone development release, 3 December 2026.** The application is Payments Research Desk, with an NPCI-only library, grounded follow-ups, change summaries and source monitoring. Use [the final package](output/final/START_HERE.md), [current evaluation](evaluation/final_20261203/README.md) and [guardrails](docs/FINAL_GUARDRAILS.md). Independent acceptance remains pending.
 
 ## Read in this order
 
@@ -42,6 +42,6 @@ Do not claim that the project knows every current rule, that Graph RAG covers ev
 
 ## Where to find the current version
 
-The December release includes the November implementation and presentation cleanup. Record the matching commit with `git rev-parse HEAD`. Follow [HOW_TO_RUN.md](HOW_TO_RUN.md), which uses `config.npci.json` and the November NPCI-only source package. Older dated guides and the mid-sem slides are retained as historical records; their counts, limitations and startup paths may describe earlier versions.
+The December release includes the November implementation and presentation cleanup. Record the matching commit with `git rev-parse HEAD`. Follow [HOW_TO_RUN.md](HOW_TO_RUN.md), which uses `config.npci.json` and the 3 December NPCI-only source package. Older dated guides and the mid-sem slides are retained as historical records; their counts, limitations and startup paths may describe earlier versions.
 
-For exact evidence, see [current project status](PROJECT_STATUS.md), [the source handoff](docs/NPCI_SUBMISSION_20261128.md), and [additional checks and known failures](evaluation/release_20261027/README.md).
+For exact evidence, see [current project status](PROJECT_STATUS.md), [the final submission package](output/final/START_HERE.md), and [current checks and known failures](evaluation/final_20261203/README.md).

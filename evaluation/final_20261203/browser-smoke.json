@@ -1,0 +1,21 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "http_status": 200,
+      "title": "Payments Research Desk"
+    },
+    {
+      "route": "/work",
+      "http_status": 200,
+      "title": "Saved work \u00b7 Payments Research Desk"
+    },
+    {
+      "route": "/work?kind=impact",
+      "http_status": 200,
+      "title": "Saved work \u00b7 Payments Research Desk"
+    }
+  ],
+  "page_errors": [],
+  "scope": "Read-only route smoke and static dashboard rendering. Prior interactive UI checks are in design-qa.md."
+}

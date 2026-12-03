@@ -28,3 +28,30 @@ assert.equal(view.warningText('A quote mentions doc-9.',[{document_id:'doc-9',ti
 assert.match(view.warningText('Some evidence was omitted by the passage/character budget. Coverage is partial.'),/Coverage is partial/);
 assert.match(view.warningText('The additional completeness review was unavailable; omissions were not checked.'),/check was unavailable/);
 console.log('Answer wording: automated checks, human sign-off and unsuccessful checks remain distinct.');
+
+const notes=view.notices(['Coverage is partial.','<script>noise</script>']);
+assert(notes.startsWith('<details'));
+assert(notes.includes('Coverage is partial.') && notes.includes('&lt;script&gt;'));
+assert(!notes.includes('class="notice"') && !notes.includes('<script>'));
+assert.equal(view.notices([]),'');
+assert(failed.includes('Evidence check · unavailable'));
+assert(view.render(trace,{status:'invalid_output'}).includes('Evidence check · invalid output'));
+assert.equal(view.answerNotice({response_status:'draft',claims:[{}]}),'');
+assert.equal(view.answerNotice({response_status:'incomplete',claims:[{}]}),'This answer may be incomplete.');
+const grouped=view.details(notes+failed);
+assert(grouped.startsWith('<details class="answer-details"><summary>Answer details</summary>'));
+assert(!grouped.slice(0,grouped.indexOf('>')).includes('open'));
+assert(grouped.includes('Coverage is partial.') && grouped.includes('unavailable'));
+const provenance=view.sourceDetails({notes:['<unsafe>']},[{source_page:2,method:'imported_markdown',review_status:'pending',needs_priority_review:true}]);
+assert(provenance.includes('&lt;unsafe&gt;') && provenance.includes('Page 2') && provenance.includes('Priority review'));
+assert(!provenance.includes('<unsafe>'));
+let inserted;
+const diagnostic={matches:()=>true,before:n=>{inserted=n;}},action={matches:()=>false};
+global.document={createElement:tag=>({tag,append(...children){this.children=children;}})};
+try {
+  view.groupDetails({children:[action,diagnostic]});
+  assert.equal(inserted.tag,'details');
+  assert.equal(inserted.children[0].textContent,'Answer details');
+  assert.equal(inserted.children[1],diagnostic);
+  assert(!inserted.children.includes(action));
+} finally {delete global.document;}

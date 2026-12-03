@@ -1,3 +1,5 @@
+> Final release: 3 December 2026. Application: Payments Research Desk. Scope: NPCI only. See the [current evaluation](../../evaluation/final_20261203/README.md) and [guardrails](../FINAL_GUARDRAILS.md). The packaged library contains 1,922 inventory records, 4,848 pages and 14,167 chunks before runtime withdrawal exclusions.
+
 # The project flow, explained
 
 Start from [the team guide](../../TEAM_START_HERE.md). This page describes the current implementation, not every historical experiment in the repository.

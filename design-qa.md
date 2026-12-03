@@ -79,3 +79,53 @@ This is not an exhaustive accessibility audit or independent answer-quality acce
 - [x] Run and rollback instructions in `PREVIEW.md`.
 
 P3 follow-up: user review of preferred reading density and sidebar width during a real presentation. Adjusting those visual tokens does not require changing retrieval or generation.
+
+## 3 December 2026 follow-up: alignment, naming, notices and OC242
+
+This section supersedes the initial report's branding, full-size warning presentation and no-intake statements above; those sections remain a record of the initial redesign.
+
+- Renamed the preview **Payments Research Desk**; removed the capstone footer and generic pre-answer reminder. Kept the small preview label because this is still an isolated copy.
+- Put heading, conversation toolbar and question composer in the same reading column. At the 1720px desktop viewport the heading and composer both began at x=551 and were 850px wide. Disabled deletion is hidden for an empty conversation. Mobile navigation was exercised at 390px with no horizontal page overflow.
+- Replaced repeated amber answer warnings with compact, collapsed evidence details. Incomplete answers retain a concise visible status. Check failures, source qualifications, citation links and export warnings remain inspectable; no backend quality check was disabled.
+- Added exact-URL/product library matching to Source updates. A listing can be discovered without searchable passages. Indexed badges describe the saved snapshot and do not claim remote content freshness. Cancelled entries remain excluded; no circular-family withdrawal matching was introduced.
+- The saved 2 December monitor run completed successfully. OC242 was already discovered, but its image-only PDF had not been ingested. It is now available as a 22-page source release with the original PDF and AI-reviewed transcription. Details: `source_repairs/oc242-intake-20261202/README.md`.
+
+### Verification
+
+- **557 Python tests passed** in 16.696 seconds: `tmp/ui-polish-python-tests.txt`. A sandbox-only socket failure on the first run was resolved by rerunning with local networking permitted; it was not an application failure.
+- **All seven JavaScript suites passed**: `tmp/ui-polish-javascript-tests.txt`.
+- `git diff --check` passed. Original main stayed clean; original configuration, index, source pages and graph matched all four baseline hashes.
+- Browser checks: desktop alignment, phone menu/navigation, OC242 indexed badge, library preview, 22-page source reader, original-PDF link, live question/citation, change-workspace and saved-work pages. No browser-console errors appeared on the tested pages.
+- Live question: “What is the purpose of UPI OC 242?” completed in **20.8 seconds**, citing the correct OC242 opening page through S6. Existing advisory review flagged an incompleteness issue, which remained visible. The broad all-products retrieval also included unrelated candidates, including NACH circular 242; this run does not establish ideal retrieval precision or independently correct/comprehensive answers. Ranking and generation were not changed in this UI task.
+- Screenshots: `tmp/polish-desktop.jpg`, `tmp/polish-oc242-monitor.jpg`, `tmp/polish-oc242-answer.jpg`. Saved DOM: `tmp/polish-oc242-answer.txt`; conversation export: `tmp/polish-oc242-thread.md`. These are local QA evidence, not published artifacts.
+
+The preview source release passed structural and per-document retrieval validation. No fresh full-corpus model-quality evaluation or independent source review is claimed. Monitoring still requires a running application, and discovered documents still require extraction review, build and activation before search. The original project remains the backup; preview promotion and GitHub publication have not been performed.
+
+
+## 3 December 2026 final presentation audit
+
+This follow-up supersedes the earlier decision to retain a preview label. Scope: presentation copy, answer/source disclosures, fresh-answer verification, current source monitoring and the evaluation/guardrails explanation. The original main project remains the backup.
+
+### Journey checks and health
+
+1. **Ask a question / reopen a conversation — passed after a lookup repair.** Removed the header's NPCI library subtitle and preview label. Routine support-success text is gone. Diagnostics sit inside one collapsed Answer details disclosure; an actual incomplete result retains one concise line. Saved-answer citations and the source reader were exercised.
+2. **Fresh filtered question — defect found and corrected.** Intake preserves printed references such as `OC 242`, while lookup previously only normalized bare numbers. Whole-reference normalization now matches those forms without merging amendment suffixes or dropping product/date/availability controls. Five regression cases cover equivalent labels, compound identifiers, suffixes, cross-product ambiguity and unavailable/filtered sources. No source text or embeddings were changed. A stale duplicate preview server was stopped; one updated process serves port 8766.
+3. **Live model verification — passed as an integration check.** With product UPI selected, “What is the purpose of UPI OC 242?” now returned 18 excerpts and a cited answer in 38.1 seconds. Clicking S10 opened the matching OC242 source. The answer retained natural prose; Answer details remained closed. This is not independent answer-accuracy validation. The earlier no-evidence attempts remain saved as failure evidence.
+4. **Source inspection / saved change brief — passed.** Repeated per-page extraction labels moved into Source details. Review diagnostics and comparison guidance are collapsed. Actual withdrawn, unavailable, incomplete and stale-source states remain visible when applicable; stale saved work still requires regeneration. No approval or support-check logic was disabled.
+5. **Source updates — working, intermittently unavailable.** First fresh check: four of twelve products succeeded, eight JSON parsing failures. Focused UPI/RuPay probe succeeded; full repeat completed at 13:06 IST with all twelve products, 2,344 listings and no page errors. The UI shows OC242 as In library. Both runs remain recorded. The precise cause of transient invalid responses remains undetermined. Scheduling is paused in the isolated preview; discovery is not automatic ingestion.
+6. **Regression and documentation — passed.** All 562 Python tests passed in 23.593 seconds, including the five new reference cases. All seven JavaScript suites passed. Console inspection found no errors on tested pages. The evaluation/guardrails document separates historical development scores, active controls and pending independent acceptance.
+
+### Captured evidence
+
+Local evidence directory: `tmp/presentation-audit-20261203/`.
+
+- `01-answer-before.jpg`: original repeated disclosures/header copy.
+- `02-answer-after.jpg`: saved-answer layout after cleanup.
+- `03-source-after.jpg`: source reader with consolidated provenance.
+- `04-change-after.jpg`: saved change brief with collapsed review details.
+- `05-live-answer-after.jpg`: successful filtered OC242 answer and selected S10 source.
+- `06-monitor-after.jpg`: latest completed monitor status and OC242 library result.
+- `monitor-status.json`, `response-probe.json`, `monitor-repeat.json`: failed and successful monitoring evidence.
+- `python-tests.txt`, `javascript-tests.txt`: final regression logs.
+
+Screenshots were inspected at the browser's current desktop viewport. Earlier phone/wide-desktop checks remain historical evidence; this follow-up is not a new exhaustive responsive/accessibility audit. No new full-corpus model benchmark or independent human review was performed. No GitHub publication occurred.

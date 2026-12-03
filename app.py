@@ -620,7 +620,7 @@ class Handler(BaseHTTPRequestHandler):
             if path == '/api/monitor':
                 self.engine.refresh_lifecycle()
                 from source_lifecycle import pending_identity_review
-                return self.send(200,dict(self.monitor.status(),excluded_library_documents=len(self.engine.withdrawn_sources),
+                return self.send(200,dict(self.monitor.status(self.engine.docs,set(self.engine.parts_by_doc),self.engine.withdrawn_sources),excluded_library_documents=len(self.engine.withdrawn_sources),
                     withdrawal_identity_review=pending_identity_review(self.engine.docs,self.engine.withdrawn_sources)))
             if path == "/api/work-items":
                 return self.send(200,self.work.list(self.engine))

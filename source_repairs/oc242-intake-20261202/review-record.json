@@ -1,0 +1,123 @@
+{
+  "review": "AI visual comparison against all 22 rendered PDF pages; independent review pending",
+  "original_pdf_sha256": "90f9f9e63526692fa299931ba8bce6269678bea7e122fb3d89c72644d718ef3c",
+  "reviewed_markdown_sha256": "c3b43b511198f4fc7f2725c7494a85140ec67cd5db5ae0297ae42525d2e2bf5f",
+  "pages": [
+    {
+      "page": 1,
+      "raw_ocr_sha256": "a6f8332bd8ee7b77fa3c65a8aefcce222ccec5aecfeb8cd1c60f16f38677f5f5",
+      "reviewed_text_sha256": "c950efefa9ff43b889209c39eaf47f5cf15ed816534ce3e8eef5aeeeb72e351f"
+    },
+    {
+      "page": 2,
+      "raw_ocr_sha256": "7664f9b98679aab745f5e0a922106f3d4c867837c732fad535e5ce91308d58bf",
+      "reviewed_text_sha256": "b1f76ac4a281ea187bf3e1f85a453f5c753e20d189f9c8d979995d7299c3cd8c"
+    },
+    {
+      "page": 3,
+      "raw_ocr_sha256": "b8d038baa67692d6a468e23190a0690b7bd4189d978f74f0ecc5438732ee6ca4",
+      "reviewed_text_sha256": "c480782e94ff4c47d2bb8231a7c9864d0ae8af58d83be5a1cf32df5207ffdc2a"
+    },
+    {
+      "page": 4,
+      "raw_ocr_sha256": "6aa4e7ee3f2fd8edba4df9e08fb56b8b3915dc6e14d002dad56a0e662dfd0090",
+      "reviewed_text_sha256": "1c54fcca1248a5d70cbb9b3277041eebb0d449924493dd1840e7e832bb768d5e"
+    },
+    {
+      "page": 5,
+      "raw_ocr_sha256": "46f5423680265fa750ad4b134559c884e81e2f9a3f2ba9b51ebd462ac7d399c8",
+      "reviewed_text_sha256": "781440b3b44dd266ba5a2401b27eca517c4e789878529ff4827cb7cd1e9ecbd2"
+    },
+    {
+      "page": 6,
+      "raw_ocr_sha256": "8757497a28943f661d046ee38b503874270b5fed30b5b2158571a67d96ee6e19",
+      "reviewed_text_sha256": "1eca9454880f25bf270aff41c6dfe6baaacc6a1d24317c2de86da4aee3407157"
+    },
+    {
+      "page": 7,
+      "raw_ocr_sha256": "be4d79d8dcf520dfc780b1bf71c0064fb7dc39124a0e575ff32d9440bfb8ddae",
+      "reviewed_text_sha256": "47b73220c085113515e5509ac5eb348b251e2e02f52654380c864e946c2728c7"
+    },
+    {
+      "page": 8,
+      "raw_ocr_sha256": "5acdc30af5f585ff56cc42475030fb074a47e02844bfc7051bb55dbecb14c2fe",
+      "reviewed_text_sha256": "a88567dc24d3a492864884a46b923cd3f1a8d137d8876e782b0eae2327a91533"
+    },
+    {
+      "page": 9,
+      "raw_ocr_sha256": "afa2f1fc34eeb588d61bad6b440923db4bdfe0c332830e1446ed1981ee6c5eb7",
+      "reviewed_text_sha256": "f1c44e5e8b1e720c0d778f15f5628233db3a8a7f8338856f079aa4ecdc25f88e"
+    },
+    {
+      "page": 10,
+      "raw_ocr_sha256": "1b2aacfd40120670bd08134fe93a5e942246af20c968d6bc77dfbb1828506325",
+      "reviewed_text_sha256": "ba5d18fb462122dd7e3cd2e645a428e6cdcd954dca0e2c920bc161ceda6e0761"
+    },
+    {
+      "page": 11,
+      "raw_ocr_sha256": "048fb53e3d70c1de0990fb65acaf657194673905b6eb1d0e89d17ac46e3ed956",
+      "reviewed_text_sha256": "a2e4cc3c6beae771f2d0f323bc52baac26d4cfb8bdfe8e934c862f383b5a070e"
+    },
+    {
+      "page": 12,
+      "raw_ocr_sha256": "7400bba10f7880f941bc552c877193d4feea48369ef324ce3ed4ec2a777b45b3",
+      "reviewed_text_sha256": "1df868f6e43f74f8e34bdc5fa971ca2e9af6185ab1868505e10dcbbc1ee4f487"
+    },
+    {
+      "page": 13,
+      "raw_ocr_sha256": "401d55daf326be7e34007db669fec2dfd816ce73746d1962fdbb3b5b31eab078",
+      "reviewed_text_sha256": "b9ad92c6037e0e524479bf550a2eed8c1bf585099a46acca234bf2ec73b7031e"
+    },
+    {
+      "page": 14,
+      "raw_ocr_sha256": "aa1788c44ddc5e76d7e148995a1a36e0b22da1b7a625133e30dafb7ae8bf1c03",
+      "reviewed_text_sha256": "3bcb7b2739a97e8270c8f67ef955e2109528f9509fc16996c694aa84053f966b"
+    },
+    {
+      "page": 15,
+      "raw_ocr_sha256": "54ad4338b8ec68415b575367031a5d4b48dad7b27a3c7962a65f246df224700e",
+      "reviewed_text_sha256": "3879345ea692e68213a9cc718522665b5407ecb6a8cafce60b67710c5a731064"
+    },
+    {
+      "page": 16,
+      "raw_ocr_sha256": "c5c5e80767c9fc8633dc2926dd579adcaca53dfb606a029e55be56c096187763",
+      "reviewed_text_sha256": "e7fa285718e545ad85f7f4aa2ee95a55e7637ae27b44b1a067cbba3de43edb7c"
+    },
+    {
+      "page": 17,
+      "raw_ocr_sha256": "c8caf0bd430b67492915dd78daf650b28ed2ccca102d78829566b155ef68c6b4",
+      "reviewed_text_sha256": "b42e24fb747c77b5934d56079990412adfe2b92f74ea3ef8f5cb5ddc74b93551"
+    },
+    {
+      "page": 18,
+      "raw_ocr_sha256": "01c3f9717e0fcecc75fd124fd1643fe74d8c14630382cbed5120817ae58bf990",
+      "reviewed_text_sha256": "7ae77942dccc98308e5a02af7051252d9a5fd794984c4ecb208719c40116e622"
+    },
+    {
+      "page": 19,
+      "raw_ocr_sha256": "4ef80e127a1acb38c6fb96312a8ca0eb4038482d71e481b1ed41c7626ce75911",
+      "reviewed_text_sha256": "08e172402daa524e96ecbe552a6244450ac5042eae29d1bf43631a8bd6dee208"
+    },
+    {
+      "page": 20,
+      "raw_ocr_sha256": "32b8b35d3de976d1aa0c1ff4b00f34d77a15315e0e62fe5518a80ee667ca4e1c",
+      "reviewed_text_sha256": "3a508788651cb69e9e5a8e73b0cd1ad7920d18fc8f52cccc5a8599edee0ea7c1"
+    },
+    {
+      "page": 21,
+      "raw_ocr_sha256": "7291676728783c2640ff860e6236f764b66b5021e45a434ee9d43803817681d3",
+      "reviewed_text_sha256": "555b828df639880abc362830c1984bec3648d660b671fd030b88e2986c155067"
+    },
+    {
+      "page": 22,
+      "raw_ocr_sha256": "e5069b5b17fc728507f35599e6eba61d07aecb1b743dbc22a5be9ac131f7b85b",
+      "reviewed_text_sha256": "45cd1282cacd4dff9952286a0f8f14c6d0cfd518bbaff341bdfe0d277f3e7b8b"
+    }
+  ],
+  "source_discrepancies_preserved": [
+    "Section 11(b) says monthly contributions; Annexure V says quarterly.",
+    "Section 11(e) says settlement within 30 days of claim submission; Annexure V says claim validation.",
+    "File 1 numbering jumps from 14 to 17 as printed."
+  ],
+  "omitted": "Repeating logos, decorative slogans and running page numbers; physical PDF page markers retained."
+}

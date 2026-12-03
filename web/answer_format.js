@@ -22,8 +22,7 @@
       }
       return '<p class="answer-paragraph">'+block.claims.map(claimHTML).join(" ")+'</p>';
     }).join("");
-    const checked = result.claims?.length && result.claims.every(c=>c.support_status === "automated_supported");
-    return rendered+(checked ? '<p class="support-label">Automated support checks passed for the displayed claims. Evidence check details are available below.</p>' : "");
+    return rendered;
   }
   function toMarkdown(result) {
     const claim = c => md(c.text)+" ["+c.sources.map(md).join(", ")+"]";

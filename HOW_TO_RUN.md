@@ -1,6 +1,6 @@
 # How to run the current project on Windows
 
-Use this guide with the NPCI-only November source package and matching code. Use the December release or later; record the exact commit for reproducibility. Run each command separately in **PowerShell** and stop if it reports an error. Do not paste the whole guide into a terminal.
+Use this guide with the NPCI-only final source package dated 3 December 2026 and matching code. Use the December release or later; record the exact commit for reproducibility. Run each command separately in **PowerShell** and stop if it reports an error. Do not paste the whole guide into a terminal.
 
 ## 1. Prerequisites
 
@@ -44,7 +44,7 @@ We use `.cmd` launchers and the environment's Python executable directly. You do
 .\.venv\Scripts\python.exe tools\handoff.py restore --npci
 ```
 
-This checks the source archive, restores the corrected library and verifies the matching maintained graph. Expect JSON containing `"status": "passed"`. The packaged library reconstructs 1,921 NPCI register records, 4,826 page records and 14,060 chunks; not every register record has searchable text. Restoration does not create embeddings or certify the contents as legally current.
+This checks the source archive, restores the corrected library and verifies the matching maintained graph. Expect JSON containing `"status": "passed"`. The packaged library reconstructs 1,922 NPCI register records, 4,848 page records and 14,167 chunks; not every register record has searchable text. Restoration does not create embeddings or certify the contents as legally current.
 
 The command leaves personal configuration untouched. It refuses to overwrite changed restored source files. If it reports a mismatch, keep your changes and investigate; do not delete the folder to make the warning disappear.
 
@@ -140,3 +140,9 @@ Keep source files, saved work and error messages when asking for help. Do not sh
 ## Source updates reports HTTP 403
 
 NPCI is rejecting the automated request. This does not mean there are no new circulars, and it does not require an embedding rebuild. Check the last successful timestamp, open the official listing, and use **Add documents** for an official PDF obtained manually. Do not repeatedly click Check now or reset the baseline. Scheduled retries retain the configured interval while the app runs. See [browser monitor setup and limitations](docs/NPCI_BROWSER_MONITOR.md).
+
+## Existing local installations
+
+`run.cmd` keeps an existing personal `config.json`. Pulling Git alone does not replace an active source release. To try this final source snapshot explicitly, restore with `tools/handoff.py restore --npci`, build embeddings with `app.py embed --config config.npci.json`, then run `app.py serve --config config.npci.json --port 8765` using the environment Python shown above. Stop the old server first. Keep your old config and data for rollback. Do not copy the preview's conversations or databases over your own.
+
+The isolated development preview, if retained, uses port 8766 and `run-preview.cmd`. Colleagues cloning the final main branch should use the normal port-8765 instructions above.

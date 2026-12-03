@@ -142,7 +142,7 @@ def main():
     args = parser.parse_args()
     package=ROOT/'handoff/workbench-20261027' if args.workbench else PACKAGE
     config_path=ROOT/'config.workbench.json' if args.workbench else ROOT/'config.handoff.json'
-    if args.npci:package=ROOT/'handoff/npci-20261127';config_path=ROOT/'config.npci.json'
+    if args.npci:package=ROOT/'handoff/npci-20261203';config_path=ROOT/'config.npci.json'
     destination = ROOT / (read(config_path)['data_dir'] if args.workbench or args.npci else DESTINATION)
     manifest = restore(destination,package) if args.command == 'restore' else verify_package(package)
     result = verify_models(manifest,config_path) if args.command == 'models' else verify_runtime(destination, manifest,config_path)

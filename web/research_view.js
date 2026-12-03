@@ -16,10 +16,30 @@
   }
   function answerNotice(result) {
     if (result.response_status === 'incomplete' && result.claims?.length)
-      return 'This answer may be incomplete. Evidence checks found a possible gap in support, scope or qualifications; inspect the sources and the details below.';
+      return 'This answer may be incomplete.';
     if (result.response_status === 'draft' && result.claims?.length)
-      return 'AI-generated answer with source citations. Check the evidence before relying on it for a decision.';
+      return '';
     return result.answer || '';
+  }
+  function notices(warnings=[], sources=[]) {
+    if (!warnings.length) return '';
+    return '<details class="evidence-notes"><summary>Evidence details · '+warnings.length+' notes</summary><ul>'+[...new Set(warnings)].map(w=>'<li>'+esc(warningText(w,sources))+'</li>').join('')+'</ul></details>';
+  }
+  function details(content) {
+    return content ? '<details class="answer-details"><summary>Answer details</summary>'+content+'</details>' : '';
+  }
+  function groupDetails(container) {
+    const nodes=Array.from(container.children).filter(n=>n.matches('details.trace-box, details.evidence-notes, details.notice'));
+    if(!nodes.length)return;
+    const wrapper=document.createElement('details'),summary=document.createElement('summary');
+    wrapper.className='answer-details';summary.textContent='Answer details';
+    nodes[0].before(wrapper);wrapper.append(summary,...nodes);
+  }
+  function sourceDetails(doc, pages=[]) {
+    return '<details class="source-details"><summary>Source details</summary>'+
+      (doc.metadata_quality?'<p>'+esc(doc.metadata_quality.replaceAll('_',' '))+'</p>':'')+
+      (doc.notes || doc.source_notes || []).map(note=>'<p>'+esc(note)+'</p>').join('')+
+      '<ul>'+pages.map(p=>'<li>Page '+esc(p.source_page)+' · '+esc((p.method || 'Extraction method not recorded').replaceAll('_',' '))+' · '+esc((p.review_status || 'Not independently reviewed').replaceAll('_',' '))+(p.needs_priority_review?' · Priority review':'')+'</li>').join('')+'</ul></details>';
   }
   function checkLabel(status) {
     return {
@@ -50,10 +70,12 @@
     }
     html += '<ul>'+Array.from(documents.values()).map(s=>'<li>'+esc(s.title)+' · '+esc(s.source_group)+(s.document_type && s.document_type!=='Unrecorded' ? ' · '+esc(s.document_type) : '')+'<br>'+s.citations.map(cite).join(' ')+'</li>').join('')+'</ul></details>';
     if (review?.status === 'issues_flagged') {
-      html += '<details class="notice"><summary>Evidence limitations — inspect flagged points</summary><p>Automated checks flagged these possible gaps or conflicting qualifications. Verify them against the cited sources.</p>'+(review.findings || []).map(f=>'<p><b>'+esc(f.kind.replaceAll('_',' '))+':</b> '+esc(f.reason)+'</p>'+f.quotes.map(q=>'<blockquote>'+cite(q.citation)+' '+esc(q.quote)+'</blockquote>').join('')).join('')+'</details>';
+      html += '<details class="evidence-notes"><summary>Evidence limitations · '+(review.findings || []).length+' flagged points</summary><p>Automated checks flagged these possible gaps or conflicting qualifications. Verify them against the cited sources.</p>'+(review.findings || []).map(f=>'<p><b>'+esc(f.kind.replaceAll('_',' '))+':</b> '+esc(f.reason)+'</p>'+f.quotes.map(q=>'<blockquote>'+cite(q.citation)+' '+esc(q.quote)+'</blockquote>').join('')).join('')+'</details>';
     } else if (review) {
-      html += '<p class="micro">'+esc(checkLabel(review.status))+'</p>';
-      if (review.failure_reason) html += '<details class="trace-box"><summary>Why the check could not complete</summary><p>'+esc(review.failure_reason)+'</p><p>An unsuccessful check does not establish completeness.</p></details>';
+      const unavailable=['unavailable','invalid_output','not_run','disabled'].includes(review.status);
+      html += '<details class="evidence-notes"><summary>'+(unavailable?'Evidence check · '+esc(review.status.replaceAll('_',' ')):'Evidence check details')+'</summary><p>'+esc(checkLabel(review.status))+'</p>';
+      if (review.failure_reason) html += '<p><b>Why the check could not complete</b></p><p>'+esc(review.failure_reason)+'</p>';
+      html += '</details>';
     }
     return html;
   }
@@ -70,7 +92,7 @@
     }
     return text;
   }
-  const api = {render, markdown, answerNotice, checkLabel, progressLabel, warningText};
+  const api = {render, markdown, answerNotice, checkLabel, progressLabel, warningText, notices, details, groupDetails, sourceDetails};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.ResearchView = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

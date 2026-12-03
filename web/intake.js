@@ -7,7 +7,7 @@ const Intake = (() => {
     const pages=(quality.pages || []).filter(p=>(p.findings || []).length);
     if(!pages.length)return '';
     const blocked=quality.blocked_pages || [];
-    return '<details class="notice" open><summary>Source review: '+pages.length+' flagged page(s)</summary>'+
+    return '<details class="evidence-notes"'+(blocked.length?' open':'')+'><summary>Source review: '+pages.length+' flagged page(s)</summary>'+
       (blocked.length?'<p>Quarantined pages: '+blocked.map(esc).join(', ')+'. Correct the source or use a documented page review before indexing.</p>':'<p>Review these details against the original; flags do not necessarily indicate errors.</p>')+
       pages.map(p=>'<p>Page '+esc(p.page)+': '+p.findings.map(f=>esc(f.detail)).join(' ')+'</p>').join('')+'</details>';
   }
@@ -25,7 +25,7 @@ const Intake = (() => {
   }
   function candidate(p){
     const graph=p.validation?.graph_assistance;
-    const graphNotice=graph?'<p class="notice">Graph-assisted retrieval: '+esc(graph.status)+'. '+esc(graph.warning || 'Maintained source anchors validated; independent relationship review remains separate.')+'</p>':'';
+    const graphNotice=graph?'<details class="evidence-notes"><summary>Graph-assisted retrieval: '+esc(graph.status)+'</summary><p>'+esc(graph.warning || 'Maintained source anchors validated; independent relationship review remains separate.')+'</p></details>':'';
     $('#intake-candidate').innerHTML='<article class="intake-item"><h2>Candidate library</h2><p>'+esc(p.release)+' · '+esc(p.status)+'</p>'+p.documents.map(d=>'<p>'+esc(d.subject)+' — '+esc(d.availability.replaceAll('_',' '))+'</p>'+qualityNotice(d.intake_quality)).join('')+(p.validation?'<p>Validated '+p.validation.chunks+' chunks. New embeddings: '+p.validation.embeddings.computed+'; reused: '+p.validation.embeddings.cache_hits+'. Structural checks are not answer-accuracy checks.</p>':'')+(['prepared','validated'].includes(p.status)?'<button data-build-release="'+esc(p.release)+'">'+(p.status==='validated'?'Rebuild candidate':'Build index')+'</button> ':'')+(p.status==='validated'?'<button class="primary" data-activate-release="'+esc(p.release)+'">Activate reviewed version</button>':'')+graphNotice+'</article>';
   }
   async function refresh(){

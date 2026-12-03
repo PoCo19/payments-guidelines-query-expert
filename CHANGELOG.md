@@ -1,3 +1,7 @@
+# 3 December 2026 — Final capstone package
+
+Payments Research Desk interface polish, exact printed-reference lookup, source-monitor status fixes, OC242 source intake and a reproducible NPCI-only source archive. Updated setup, product flow and guardrail documentation. Added fresh four-way retrieval, graph on/off repeat, real-answer RAGAS and workflow challenge records, including failures. Final slide/report package and speaker notes use the same evidence. Regression: 562 Python tests and seven JavaScript suites passed. Independent human acceptance remains open.
+
 # 10 October 2026 — Bounded answers, evaluation and browser intake
 
 ## 10 October 2026 - colleague handoff

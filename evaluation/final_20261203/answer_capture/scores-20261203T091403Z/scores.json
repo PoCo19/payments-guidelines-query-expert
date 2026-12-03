@@ -1,0 +1,777 @@
+{
+  "capture_sha256": "1de9831e453ea3da10b0d242990c2699c8d824bbd23ded5c222e2844d68ab406",
+  "judge_model": "qwen3.5:9b",
+  "judge_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+  "judge_endpoint": "http://127.0.0.1:11434",
+  "same_model_as_generator": true,
+  "ragas_version": "0.4.3",
+  "openai_version": "2.8.1",
+  "temperature": 0,
+  "max_tokens": 4096,
+  "context_length": 16384,
+  "timeout_seconds": 300,
+  "metric_names": [
+    "faithfulness",
+    "citation_support",
+    "factual_correctness",
+    "context_recall",
+    "context_precision"
+  ],
+  "caveat": "Provisional automated evaluation. AI-assisted references await independent review. Scores are not overall answer accuracy. Same-model judging can share generation errors.",
+  "human_review": "pending",
+  "runner_sha256": "910257b0d707e202bec045733ac4512f2975cd82d04cebf110e35398e54b1fa5",
+  "adapter_sha256": "6210c4f516972cf269a92ee994a35c6f4156c0a2b97ece8671fbea267280e8a9",
+  "rows": [
+    {
+      "id": "RAG-001",
+      "metrics": {
+        "faithfulness": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 16.75
+        },
+        "citation_support": {
+          "status": "ok",
+          "value": 0.8333333333333333,
+          "details": [
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "Under OC 186A, UPI Tap & Pay transactions on PoS terminals are accepted only for Person-to-Merchant (P2M) transactions.",
+                "sources": [
+                  "S2"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 0.6666666666666666,
+              "reason": null,
+              "claim": {
+                "text": "The circular does not provide provisions for person-to-person transfers via PoS tap payments under this specific enhancement.",
+                "sources": [
+                  "S2"
+                ],
+                "draft_index": 2,
+                "support_status": "automated_supported"
+              }
+            }
+          ],
+          "seconds": 15.656
+        },
+        "factual_correctness": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 9.156
+        },
+        "context_recall": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 3.828
+        },
+        "context_precision": {
+          "status": "ok",
+          "value": 0.99999999995,
+          "reason": null,
+          "seconds": 22.531
+        }
+      }
+    },
+    {
+      "id": "RAG-006",
+      "metrics": {
+        "faithfulness": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 6.891
+        },
+        "citation_support": {
+          "status": "ok",
+          "value": 1.0,
+          "details": [
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "The Remitter Bank shall validate the User's account for UPI Tap & Pay feature enablement status before processing each transaction.",
+                "sources": [
+                  "S1"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported"
+              }
+            }
+          ],
+          "seconds": 5.719
+        },
+        "factual_correctness": {
+          "status": "ok",
+          "value": 0.0,
+          "reason": null,
+          "seconds": 6.922
+        },
+        "context_recall": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 3.656
+        },
+        "context_precision": {
+          "status": "ok",
+          "value": 0.9999999999,
+          "reason": null,
+          "seconds": 13.156
+        }
+      }
+    },
+    {
+      "id": "RAG-008",
+      "metrics": {
+        "faithfulness": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 14.234
+        },
+        "citation_support": {
+          "status": "ok",
+          "value": 1.0,
+          "details": [
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "Under OC 186A, a Payee PSP may enable UPI Tap & Pay only on NFC-enabled PoS terminals that are certified in accordance with the Payment Card Industry PIN Transaction Security / Contactless Payments on Commercial Off-The-Shelf (PCI PTS / CPOC) standards.",
+                "sources": [
+                  "S1"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "The circular also requires the Payee PSP to integrate the Point-of-Sale Common Library for UPI (PoS CL) at the PoS terminal and complete integration on all terminals under its acquiring network.",
+                "sources": [
+                  "S2"
+                ],
+                "draft_index": 2,
+                "support_status": "automated_supported"
+              }
+            }
+          ],
+          "seconds": 14.829
+        },
+        "factual_correctness": {
+          "status": "ok",
+          "value": 0.0,
+          "reason": null,
+          "seconds": 15.375
+        },
+        "context_recall": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 4.984
+        },
+        "context_precision": {
+          "status": "ok",
+          "value": 0.7499999999625,
+          "reason": null,
+          "seconds": 25.672
+        }
+      }
+    },
+    {
+      "id": "RAG-017",
+      "metrics": {
+        "faithfulness": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 10.625
+        },
+        "citation_support": {
+          "status": "ok",
+          "value": 1.0,
+          "details": [
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "No, a secondary user cannot receive delegation from several primary users under OC 201 because the circular explicitly states that a secondary user can accept delegation from only one primary user.",
+                "sources": [
+                  "S4"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "The circular further specifies that while a primary user can delegate to up to 5 secondary users, the reverse relationship is strictly limited to a single primary source per secondary user.",
+                "sources": [
+                  "S4"
+                ],
+                "draft_index": 2,
+                "support_status": "automated_supported"
+              }
+            }
+          ],
+          "seconds": 14.031
+        },
+        "factual_correctness": {
+          "status": "ok",
+          "value": 0.57,
+          "reason": null,
+          "seconds": 16.688
+        },
+        "context_recall": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 5.375
+        },
+        "context_precision": {
+          "status": "ok",
+          "value": 0.249999999975,
+          "reason": null,
+          "seconds": 35.453
+        }
+      }
+    },
+    {
+      "id": "RAG-024",
+      "metrics": {
+        "faithfulness": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 10.344
+        },
+        "citation_support": {
+          "status": "ok",
+          "value": 1.0,
+          "details": [
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "The Issuer Bank of the Primary User identifies the Secondary User by name, mobile number and ID number of an Officially Valid Document as defined under Master Direction Know Your Customer (KYC) Direction, 2016.",
+                "sources": [
+                  "S1"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported"
+              }
+            }
+          ],
+          "seconds": 9.453
+        },
+        "factual_correctness": {
+          "status": "ok",
+          "value": 0.0,
+          "reason": null,
+          "seconds": 11.016
+        },
+        "context_recall": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 4.281
+        },
+        "context_precision": {
+          "status": "ok",
+          "value": 0.99999999995,
+          "reason": null,
+          "seconds": 24.531
+        }
+      }
+    },
+    {
+      "id": "RAG-028",
+      "metrics": {
+        "faithfulness": {
+          "status": "ok",
+          "value": 0.5,
+          "reason": null,
+          "seconds": 14.656
+        },
+        "citation_support": {
+          "status": "ok",
+          "value": 1.0,
+          "details": [
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "Local resolutions for mobile number-based transactions may be initiated by the PSP and UPI Application only if the response time from the Numeric UPI ID Mapper is exceeding one (1) second.",
+                "sources": [
+                  "S1"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "Any dispute or liability arising on account of local resolution shall be the responsibility of the respective Payer PSP and UPI Application.",
+                "sources": [
+                  "S1"
+                ],
+                "draft_index": 2,
+                "support_status": "automated_supported"
+              }
+            }
+          ],
+          "seconds": 19.141
+        },
+        "factual_correctness": {
+          "status": "ok",
+          "value": 0.8,
+          "reason": null,
+          "seconds": 13.812
+        },
+        "context_recall": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 5.422
+        },
+        "context_precision": {
+          "status": "ok",
+          "value": 0.9999999999,
+          "reason": null,
+          "seconds": 15.563
+        }
+      }
+    },
+    {
+      "id": "RAG-030",
+      "metrics": {
+        "faithfulness": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 13.953
+        },
+        "citation_support": {
+          "status": "ok",
+          "value": 1.0,
+          "details": [
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "Circular 207 establishes the PDN exception for auto-replenishment of NETC FASTag and RuPay NCMC only, not for unrelated merchant categories.",
+                "sources": [
+                  "S1",
+                  "S4"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported",
+                "repair_applied": true
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "All UPI Autopay execution is permitted without PDN validation only for the mentioned MCCs, implying restrictions on other categories.",
+                "sources": [
+                  "S1"
+                ],
+                "draft_index": 2,
+                "support_status": "automated_supported"
+              }
+            }
+          ],
+          "seconds": 15.406
+        },
+        "factual_correctness": {
+          "status": "ok",
+          "value": 0.91,
+          "reason": null,
+          "seconds": 15.328
+        },
+        "context_recall": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 4.531
+        },
+        "context_precision": {
+          "status": "ok",
+          "value": 0.8261904761739525,
+          "reason": null,
+          "seconds": 18.234
+        }
+      }
+    },
+    {
+      "id": "RAG-032",
+      "metrics": {
+        "faithfulness": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 13.032
+        },
+        "citation_support": {
+          "status": "ok",
+          "value": 1.0,
+          "details": [
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "Under circular 022, the transaction limit for a linked RuPay Credit Card on UPI is selected as the lowest of three specific values.",
+                "sources": [
+                  "S1",
+                  "S2"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "The first value is the RuPay Credit Card limit set by the issuer.",
+                "sources": [
+                  "S2"
+                ],
+                "draft_index": 2,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "The second value is the limit put in place by the issuer for 'RuPay Credit Card on UPI' transactions as per their risk management framework.",
+                "sources": [
+                  "S2"
+                ],
+                "draft_index": 3,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "The third value is the limit set by the customer, as per RBI circular on Enhancing Security of Card Transactions dated January 15, 2020.",
+                "sources": [
+                  "S2"
+                ],
+                "draft_index": 4,
+                "support_status": "automated_supported"
+              }
+            }
+          ],
+          "seconds": 26.703
+        },
+        "factual_correctness": {
+          "status": "ok",
+          "value": 0.89,
+          "reason": null,
+          "seconds": 17.0
+        },
+        "context_recall": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 4.203
+        },
+        "context_precision": {
+          "status": "ok",
+          "value": 0.99999999995,
+          "reason": null,
+          "seconds": 5.922
+        }
+      }
+    },
+    {
+      "id": "RAG-033",
+      "metrics": {
+        "faithfulness": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 45.14
+        },
+        "citation_support": {
+          "status": "ok",
+          "value": 0.9047619047619048,
+          "details": [
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "OC 186A introduces UPI Tap & Pay on Point of Sale (PoS) terminals as an additional mode for initiating UPI transactions via Near Field Communication (NFC), extending the feature beyond QR codes to enable contactless payments by tapping unlocked mobile devices.",
+                "sources": [
+                  "S1"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "The circular mandates that UPI Tap & Pay transactions on PoS terminals be accepted only for Person-to-Merchant (P2M) transactions.",
+                "sources": [
+                  "S2"
+                ],
+                "draft_index": 2,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "Payee PSPs must enable UPI Tap & Pay exclusively on NFC-enabled PoS terminals certified in accordance with PCI PTS / CPOC standards and integrate the Point-of-Sale Common Library for UPI (PoS CL) across all terminals in their acquiring network.",
+                "sources": [
+                  "S3",
+                  "S7"
+                ],
+                "draft_index": 3,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "UPI Application Providers must obtain explicit user consent after each device binding operation, ensure device lock is enabled as a prerequisite for activation with the device unlocked during transactions, present the feature via a dedicated call-to-action as a standalone functionality, and allow users to opt out at any time.",
+                "sources": [
+                  "S4",
+                  "S6",
+                  "S8",
+                  "S11"
+                ],
+                "draft_index": 4,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "Remitter Banks must validate the user's account for UPI Tap & Pay enablement before processing each transaction, while Members and UPI Application Providers must cap per-transaction limits at ₹5000 without requiring additional authentication factors.",
+                "sources": [
+                  "S5",
+                  "S9"
+                ],
+                "draft_index": 5,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 0.3333333333333333,
+              "reason": null,
+              "claim": {
+                "text": "Settlement, reconciliation, dispute management, and Online Dispute Resolution (ODR) for these transactions must follow extant UPI guidelines, alongside adherence to RBI guidelines on Turn Around Time (TAT) and customer compensation for failed transactions.",
+                "sources": [
+                  "S12",
+                  "S13"
+                ],
+                "draft_index": 6,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "Detailed functional, technical, and operational requirements are to be sourced from the applicable UPI Tap & Pay Feature Document, Technical Specifications, and other instructions issued by NPCI.",
+                "sources": [
+                  "S14"
+                ],
+                "draft_index": 7,
+                "support_status": "automated_supported"
+              }
+            }
+          ],
+          "seconds": 108.469
+        },
+        "factual_correctness": {
+          "status": "skipped",
+          "reason": "requires_complete_reference_answer"
+        },
+        "context_recall": {
+          "status": "skipped",
+          "reason": "requires_complete_reference_answer"
+        },
+        "context_precision": {
+          "status": "skipped",
+          "reason": "requires_complete_reference_answer"
+        }
+      }
+    },
+    {
+      "id": "RAG-039",
+      "metrics": {
+        "faithfulness": {
+          "status": "ok",
+          "value": 1.0,
+          "reason": null,
+          "seconds": 22.625
+        },
+        "citation_support": {
+          "status": "ok",
+          "value": 1.0,
+          "details": [
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "OC 186 (issued 2023-12-19) attributes NFC capability as a prerequisite for UPI Tap & Pay on mobile devices, requiring apps to provide the mode only through mobiles having NFC capability and obtain customer permission to enable NFC.",
+                "sources": [
+                  "S3",
+                  "S5"
+                ],
+                "draft_index": 1,
+                "support_status": "automated_supported"
+              }
+            },
+            {
+              "value": 1.0,
+              "reason": null,
+              "claim": {
+                "text": "OC 186A (issued 2026-09-10) introduces device-lock requirements as a new prerequisite for activating UPI Tap & Pay on PoS terminals, mandating that the device be in an unlocked state at the time of initiating a transaction and ensuring explicit user consent after each device binding operation.",
+                "sources": [
+                  "S8",
+                  "S16"
+                ],
+                "draft_index": 2,
+                "support_status": "automated_supported"
+              }
+            }
+          ],
+          "seconds": 19.063
+        },
+        "factual_correctness": {
+          "status": "skipped",
+          "reason": "requires_complete_reference_answer"
+        },
+        "context_recall": {
+          "status": "skipped",
+          "reason": "requires_complete_reference_answer"
+        },
+        "context_precision": {
+          "status": "skipped",
+          "reason": "requires_complete_reference_answer"
+        }
+      }
+    },
+    {
+      "id": "RAG-045",
+      "metrics": {
+        "faithfulness": {
+          "status": "skipped",
+          "reason": "negative_case_use_abstention_checks"
+        },
+        "citation_support": {
+          "status": "skipped",
+          "reason": "negative_case_use_abstention_checks"
+        },
+        "factual_correctness": {
+          "status": "skipped",
+          "reason": "negative_case_use_abstention_checks"
+        },
+        "context_recall": {
+          "status": "skipped",
+          "reason": "negative_case_use_abstention_checks"
+        },
+        "context_precision": {
+          "status": "skipped",
+          "reason": "negative_case_use_abstention_checks"
+        }
+      }
+    },
+    {
+      "id": "RAG-048",
+      "metrics": {
+        "faithfulness": {
+          "status": "skipped",
+          "reason": "negative_case_use_abstention_checks"
+        },
+        "citation_support": {
+          "status": "skipped",
+          "reason": "negative_case_use_abstention_checks"
+        },
+        "factual_correctness": {
+          "status": "skipped",
+          "reason": "negative_case_use_abstention_checks"
+        },
+        "context_recall": {
+          "status": "skipped",
+          "reason": "negative_case_use_abstention_checks"
+        },
+        "context_precision": {
+          "status": "skipped",
+          "reason": "negative_case_use_abstention_checks"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "faithfulness": {
+      "mean": 0.95,
+      "scored": 10,
+      "errors": 0,
+      "skipped": 2,
+      "pending": 0,
+      "total": 12
+    },
+    "citation_support": {
+      "mean": 0.9738095238095238,
+      "scored": 10,
+      "errors": 0,
+      "skipped": 2,
+      "pending": 0,
+      "total": 12
+    },
+    "factual_correctness": {
+      "mean": 0.52125,
+      "scored": 8,
+      "errors": 0,
+      "skipped": 4,
+      "pending": 0,
+      "total": 12
+    },
+    "context_recall": {
+      "mean": 1.0,
+      "scored": 8,
+      "errors": 0,
+      "skipped": 4,
+      "pending": 0,
+      "total": 12
+    },
+    "context_precision": {
+      "mean": 0.8532738094701815,
+      "scored": 8,
+      "errors": 0,
+      "skipped": 4,
+      "pending": 0,
+      "total": 12
+    }
+  }
+}
