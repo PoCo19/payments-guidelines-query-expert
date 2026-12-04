@@ -95,6 +95,8 @@ class WorkbenchProductTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'Audience'):self.store.create(dict(query='Question',audience=audience),self.engine)
 
     def test_impact_labels_are_analyst_annotations_and_clear_on_text_edit(self):
+        self.result['sources'].append(dict(self.result['sources'][0], citation='S2', document_id='b'))
+        self.result['claims'][0]['sources'].append('S2')
         item=self.store.create(dict(kind='impact',query='What changed?',document_ids=['a','b']),self.engine)
         item=self.generate(item)
         item=self.store.edit(item['id'],dict(revision=item['revision'],finding_labels={'0':'retained'}),self.engine)

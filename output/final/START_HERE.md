@@ -22,6 +22,14 @@ Scope: NPCI circulars · Updated 3 December 2026
 - [Guardrails](../../docs/FINAL_GUARDRAILS.md)
 - [Setup instructions](../../HOW_TO_RUN.md)
 
+## LangGraph workflow addendum
+
+[Scope, architecture, verification and demonstration](../../docs/LANGGRAPH_CAPSTONE_SCOPE.md)
+
+The addendum covers the local change-brief update. The bundled deck, report
+and 3 December development results describe the baseline recorded before
+this update.
+
 ## Final preparation
 
 The checklist tracks independent review, user trials, contribution entries, rehearsal, recording and submission. Coordinate edits to the presentation and update its PDF when the content changes.

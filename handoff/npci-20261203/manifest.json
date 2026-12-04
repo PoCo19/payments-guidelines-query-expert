@@ -6611,7 +6611,7 @@
   },
   "reproducibility_files": {
     "config.npci.json": "ac6063293bbf49ef0f99cabd7eab87a6668b696049ebd66dfa9cf2d6f64afe95",
-    "requirements-lock.txt": "09f84fb11f80d45388052b2ad11a3516b27c6888858805ed2ac908b8b314ed70",
+    "requirements-lock.txt": "a44e634eee7607de494020b49e0eb83210740a565630243b419ae5a4ce758320",
     "requirements-acquisition.txt": "21b0e078659ab016de53c5f84fbe155e91a8325daf27dd75d361fe7a807dc9e3",
     "models/reranker/manifest.json": "3c985ccdbc071d119b45dc1e57303685ec9d9149fe699d8846338f93882215e6",
     "source_quality_flags.json": "3f4ce9bcd73f5d7383c39cf3208058f76c80470e5c98206425c5db8eda1a4607",

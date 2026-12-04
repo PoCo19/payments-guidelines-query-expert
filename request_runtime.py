@@ -2,6 +2,7 @@
 import contextvars
 import functools
 import time
+from openai_model import model_name, validate_provider
 
 CURRENT = contextvars.ContextVar('answer_run', default=None)
 PROGRESS = contextvars.ContextVar('answer_progress', default=None)
@@ -12,7 +13,7 @@ LABELS = {'retrieval':'Finding and ranking evidence', 'generation':'Drafting the
 
 class Run:
     def __init__(self, config):
-        self.started=time.monotonic(); self.config=config; self.calls=[]; self.stages=[]
+        self.started=time.monotonic(); self.config=config; self.provider='local'; self.calls=[]; self.stages=[]
         self.limit=float(config.get('answer_timeout_seconds',120)); self.stage='retrieval'
         self.stage_started=self.started; self.claim_started=None
         self.progress=PROGRESS.get()
@@ -59,7 +60,12 @@ def call_stage(endpoint,payload):
 def tracked_answer(fn):
     @functools.wraps(fn)
     def wrapped(self,payload):
-        run=Run(self.config); token=CURRENT.set(run);run.set_stage('retrieval')
+        provider=validate_provider(payload.get('model_provider','local'))
+        run=Run(self.config)
+        run.provider=provider if payload.get('mode')=='generate' else 'local'
+        if run.provider=='openai' and not model_name():
+            raise ValueError('Configure OPENAI_API_KEY and OPENAI_CHAT_MODEL on the server, then restart.')
+        token=CURRENT.set(run);run.set_stage('retrieval')
         try:
             try:
                 result=fn(self,payload)
@@ -67,11 +73,19 @@ def tracked_answer(fn):
                 # Recover source access without another neural/model request.
                 run.set_stage('retrieval')
                 result=fn(self,dict(payload,mode='evidence',method='bm25',rerank=False))
+                label='A required model' if run.provider=='openai' else 'The local model'
                 result.update(mode=payload.get('mode','evidence'),abstained=True,
                               response_status='model_unavailable',
-                              answer='The local model was unavailable or exceeded its time budget. Keyword source excerpts are shown; no AI answer is asserted.',
+                              answer=label+' was unavailable or exceeded its time budget. Keyword source excerpts are shown; no AI answer is asserted.',
                               model_failure=type(exc).__name__)
                 result['warnings'].append('Model processing stopped. Retry a narrower question or inspect the source excerpts.')
+            if run.provider=='openai':
+                result['model_provider']='openai'
+                result['generation_model']=next((c['model'] for c in run.calls
+                    if c.get('provider')=='openai' and c['stage']=='generation' and c['status']=='completed'),model_name())
+            elif 'model_provider' in payload and payload.get('mode')=='generate':
+                result['model_provider']='local'
+                result['generation_model']=self.config.get('generation_model')
             result['timing']=run.report();result['elapsed_ms']=round(result['timing']['total_seconds']*1000)
             return result
         finally:CURRENT.reset(token)

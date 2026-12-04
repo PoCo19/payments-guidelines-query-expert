@@ -8,9 +8,10 @@ import time
 import uuid
 from pathlib import Path
 from model_transport import local_json
+import openai_model
 from conversation_context import resolver_messages, validate_point_amounts, OUTPUT_TOKENS
 
-FIELDS = ('query','entity','answer_style','fiscal_year','document_ids','method','series','cutoff','mode','scope','feature','route','rerank')
+FIELDS = ('query','entity','answer_style','fiscal_year','document_ids','method','series','cutoff','mode','scope','feature','route','rerank','model_provider')
 
 
 def stamp(): return dt.datetime.now(dt.timezone.utc).isoformat()
@@ -108,7 +109,10 @@ def resolve_question(engine, request, turns, context_info=None):
         from urllib.parse import urlsplit
         u=urlsplit(base)
         if u.scheme!='http' or u.hostname not in ('localhost','127.0.0.1','::1'): raise ValueError('Local model required')
-        raw=local_json(base+'/api/chat',payload,timeout=12)
+        if request.get('mode')=='generate' and request.get('model_provider')=='openai':
+            raw=openai_model.complete(payload,timeout=12)
+        else:
+            raw=local_json(base+'/api/chat',payload,timeout=12)
         context_info.update(prompt_tokens=raw.get('prompt_eval_count'),output_tokens=raw.get('eval_count'))
         data=json.loads(raw['message']['content'])
         if data.get('decision')=='standalone': return query,'','standalone'
@@ -130,7 +134,7 @@ def resolve_question(engine, request, turns, context_info=None):
             if len(resolved)>2000:raise ValueError('Resolved follow-up exceeds the query budget')
         return resolved,'','followup'
     except (OSError,ValueError,KeyError,TypeError):
-        return '', 'I could not safely resolve this follow-up. Start a new conversation with the complete question, or retry when the local model is available.', 'resolution_unavailable'
+        return '', 'I could not safely resolve this follow-up. Start a new conversation with the complete question, or retry when the selected model is available.', 'resolution_unavailable'
 
 
 class ConversationStore:
@@ -165,6 +169,36 @@ class ConversationStore:
     def list(self):
         with self.db() as db:return [dict(r) for r in db.execute('SELECT * FROM conversations ORDER BY updated DESC LIMIT 100')]
 
+    def runtime_stats(self):
+        with self.db() as db:
+            db.execute('BEGIN')
+            totals = dict(db.execute('''
+                SELECT COUNT(*) AS started,
+                       COUNT(CASE WHEN status='running' THEN 1 END) AS running,
+                       COUNT(CASE WHEN status='failed' OR json_extract(body,'$.result.response_status')='model_unavailable' THEN 1 END) AS failed,
+                       COUNT(CASE WHEN status='completed' AND COALESCE(json_extract(body,'$.result.response_status'),'')!='model_unavailable' THEN 1 END) AS completed
+                FROM conversation_turns
+            ''').fetchone())
+            recent = [dict(row) for row in db.execute('''
+                WITH attempts AS (
+                    SELECT t.rowid AS sequence, t.thread, t.id, t.ordinal, t.status, t.body,
+                           ROW_NUMBER() OVER (
+                               PARTITION BY t.thread, lower(trim(json_extract(t.body,'$.request.query')))
+                               ORDER BY t.ordinal
+                           ) AS attempt
+                    FROM conversation_turns AS t
+                )
+                SELECT a.thread, a.id, c.title, a.ordinal, a.status, a.attempt,
+                       json_extract(a.body,'$.created') AS started,
+                       json_extract(a.body,'$.result.response_status') AS outcome,
+                       json_extract(a.body,'$.total_seconds') AS seconds,
+                       COALESCE(json_extract(a.body,'$.result.model_provider'),
+                                json_extract(a.body,'$.request.model_provider')) AS provider
+                FROM attempts AS a JOIN conversations AS c ON c.id=a.thread
+                ORDER BY a.sequence DESC LIMIT 20
+            ''')]
+        return dict(totals=totals,recent=recent)
+
     def get(self,key):
         with self.db() as db:
             row=db.execute('SELECT * FROM conversations WHERE id=?',(key,)).fetchone()
@@ -184,12 +218,16 @@ class ConversationStore:
     def answer(self,engine,payload):
         key=payload.get('conversation_id','');item=self.get(key)
         request={k:payload[k] for k in FIELDS if k in payload}
+        provider=openai_model.validate_provider(request.get('model_provider','local'))
+        cloud=request.get('mode')=='generate' and provider=='openai'
+        if cloud and not openai_model.model_name():
+            raise ValueError('Configure OPENAI_API_KEY and OPENAI_CHAT_MODEL on the server, then restart.')
         query=request.get('query','')
         if not isinstance(query,str) or not 1<=len(query.strip())<=2000:raise ValueError('Enter a question of 1–2,000 characters.')
         request['query']=query.strip()
         turn_id=uuid.uuid4().hex
         body=dict(request=request,created=stamp(),resolved_query='',corpus_fingerprint=engine.fingerprint,
-            model=engine.config.get('generation_model'),graph_fingerprint=getattr(getattr(engine,'evidence_graph',None),'fingerprint',None))
+            model=openai_model.model_name() if cloud else engine.config.get('generation_model'),graph_fingerprint=getattr(getattr(engine,'evidence_graph',None),'fingerprint',None))
         with self.db() as db:
             db.execute('BEGIN IMMEDIATE')
             current=db.execute('SELECT revision FROM conversations WHERE id=?',(key,)).fetchone()
@@ -206,12 +244,14 @@ class ConversationStore:
             result=clarification(question) if question else engine.answer(dict(request,query=resolved))
             if item['turns'] and item['turns'][-1].get('corpus_fingerprint')!=engine.fingerprint:
                 result['warnings'].append('The library changed since the previous turn. This answer uses the current library; earlier source snapshots remain saved.')
-            body.update(result=result,total_seconds=round(time.monotonic()-started,3))
+            body['model']=result.get('generation_model',body['model'])
+            body.update(result=result)
             status='completed'
         except Exception as exc:
             body['error']='Answer failed: '+type(exc).__name__+'. Retry the question; earlier turns are preserved.';status='failed'
             raise
         finally:
+            body['total_seconds']=round(time.monotonic()-started,3)
             with self.db() as db:
                 db.execute('UPDATE conversation_turns SET status=?,body=? WHERE id=?',(status,json.dumps(body,ensure_ascii=False),turn_id))
         result['conversation']=dict(id=key,revision=item['revision']+1,turn_id=turn_id,resolved_query=resolved,resolution=decision,context=context_info)

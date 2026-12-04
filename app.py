@@ -9,6 +9,7 @@ from context import assemble
 from quality import apply_reviews, load_reviews, enrich, scan, ReviewStore
 from request_runtime import CURRENT, tracked_answer, stage, call_stage
 from model_transport import local_json
+import openai_model
 from claim_check import check_claims
 from answer_format import answer_schema, FORMAT_INSTRUCTIONS, requested_style, format_answer
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -232,7 +233,12 @@ class Engine:
         try:
             timeout=run.timeout(name) if run else self.config.get("model_timeout_seconds",300)
             record['timeout_seconds']=round(timeout,3)
-            result=local_json(base+endpoint,payload,timeout=timeout)
+            if run and run.provider=='openai' and endpoint=='/api/generate':
+                record.update(provider='openai',model=openai_model.model_name())
+                result=openai_model.complete(payload,timeout)
+                record['model']=result['provider_model']
+            else:
+                result=local_json(base+endpoint,payload,timeout=timeout)
             # A socket timeout is an inactivity timeout, not a wall-clock
             # deadline. Do not accept a late completion as a timely success.
             if time.monotonic()-started>timeout:raise TimeoutError('Model response arrived after its time budget')
@@ -301,6 +307,7 @@ class Engine:
             priority_pages=sum(bool(p.get("needs_priority_review")) for p in self.pages),
             snapshot=self.corpus.get("snapshot","2026-09-22 / 2026-09-23"), window=self.corpus.get("window","2023-01-01 to 2026-09-22, plus one older reference"),
             generation_configured=bool(self.config.get("generation_model")), generation_model=self.config.get("generation_model") or None,
+            openai_configured=bool(openai_model.model_name()),
             vector_ready=self.vector_ready, vector_status=self.vector_status,
             vector_backend=self.vector_backend, chunker_version=self.chunker_version,
             features=self.registry.rules, reference_edges=len(self.registry.edges), registry_fingerprint=self.registry.fingerprint,
@@ -437,8 +444,28 @@ class Engine:
         start = time.perf_counter()
         query = str(payload.get("query", ""))
         answer_style = requested_style(payload.get("answer_style", "auto"), query)
-        evidence, trace = assemble(self, query, payload.get("method", "bm25"), payload.get("series", ""),
+        method = payload.get("method", "bm25")
+        run = CURRENT.get()
+        cloud = run.provider == 'openai' and payload.get('mode') == 'generate'
+        keyword_fallback = cloud and method in ('vector', 'hybrid') and not self.vector_ready
+        if keyword_fallback:
+            method = 'bm25'
+
+        def find_evidence():
+            return assemble(self, query, method, payload.get("series", ""),
             payload.get("cutoff", ""), payload.get("feature", ""), payload.get("scope", self.config.get("context_scope", "strict")), payload.get("route","auto"),payload.get("rerank"),payload.get("fiscal_year",""),payload.get("document_ids"),payload.get("entity",""))
+        try:
+            evidence, trace = find_evidence()
+        except OSError:
+            if not (cloud and method in ('vector', 'hybrid') and run.calls
+                    and run.calls[-1]['stage'] in ('embedding', 'model_metadata')
+                    and run.calls[-1]['status'] == 'failed'):
+                raise
+            method = 'bm25'
+            keyword_fallback = True
+            evidence, trace = find_evidence()
+        if keyword_fallback:
+            trace['notes'].append('Local embeddings were unavailable. This OpenAI answer uses keyword retrieval.')
         self.refresh_lifecycle()
         withdrawn=[s for s in evidence if s.get('document_id') in self.withdrawn_sources]
         if withdrawn:
@@ -456,10 +483,12 @@ class Engine:
             warnings.append("The date filter excludes later issues and known later public revisions. It does not reconstruct all requirements effective on that date.")
         warnings.extend(trace["notes"])
         result = dict(answer_blocks=[],answer_style=answer_style,formatting_source="none",flagged_claims=[],claim_checks=[],mode=mode, retrieval_trace=trace, sources=evidence, claims=[], warnings=warnings, answer="", abstained=not evidence)
+        if cloud:
+            result['retrieval_mode']=method
         if mode == "evidence":
             result["answer"] = "Relevant source excerpts are shown below. No AI answer has been generated." if evidence else "No matching evidence was retrieved. Try a specific topic or circular number; the collection may not contain the answer."
         elif mode == "generate":
-            if not self.config.get("generation_model"):
+            if not self.config.get("generation_model") and CURRENT.get().provider!='openai':
                 raise ValueError("No generation model configured. Evidence search is available now.")
             if model_evidence:
                 schema = answer_schema()
@@ -497,7 +526,7 @@ class Engine:
                     evidence_records = build_records(query, model_evidence)
                     trace['structured_evidence'] = evidence_records
                     system += SYNTHESIS_GUIDANCE
-                data = self.ollama("/api/generate", {"model": self.config["generation_model"], "system": system,
+                data = self.ollama("/api/generate", {"model": self.config.get("generation_model"), "system": system,
                     "prompt": json.dumps({"question": query, "evidence_records": evidence_records, "answer_style": answer_style, "coverage": trace.get("document_coverage",{}), "query_plan":trace.get("query_plan"), "evidence_map":[{k:row.get(k) for k in ("citation","aspects","retrieval_reason")} for row in trace.get("evidence_map",[]) if row.get("citation") in {s["citation"] for s in model_evidence}], "retrieval_notes": trace["notes"], "route": trace.get("route"), "evidence": [{k:s.get(k) for k in ("citation", "document_id", "title", "circular_number", "page", "issue_date", "text", "needs_priority_review", "section_heading", "retrieval_reason", "roles", "graph_scope", "citation_companions", "source_corrections", "product_memberships", "metadata_quality", "source_coverage", "issuer", "document_type", "listed_update_date", "revision_of", "applicability")} for s in model_evidence]}),
                     "stream": False, "think": False, "format": schema,
                     "options": {"temperature": 0, "num_ctx": self.config.get("context_length", 8192),
@@ -622,6 +651,10 @@ class Handler(BaseHTTPRequestHandler):
                 from source_lifecycle import pending_identity_review
                 return self.send(200,dict(self.monitor.status(self.engine.docs,set(self.engine.parts_by_doc),self.engine.withdrawn_sources),excluded_library_documents=len(self.engine.withdrawn_sources),
                     withdrawal_identity_review=pending_identity_review(self.engine.docs,self.engine.withdrawn_sources)))
+            if path == "/api/change-brief-runtime":
+                return self.send(200,self.work.runtime_stats())
+            if path == '/api/question-runtime':
+                return self.send(200,self.conversations.runtime_stats())
             if path == "/api/work-items":
                 return self.send(200,self.work.list(self.engine))
             if path == "/api/work-related":
@@ -655,6 +688,7 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send(404, {"error": "Local PDF unavailable. Use the official source link."})
                 return self.send(200, pdf.read_bytes(), "application/pdf")
             static = {"/navigation.js": ("navigation.js", "text/javascript; charset=utf-8"), "/work.css": ("work.css", "text/css; charset=utf-8"), "/work": ("work.html", "text/html; charset=utf-8"), "/work.js": ("work.js", "text/javascript; charset=utf-8"), "/": ("index.html", "text/html; charset=utf-8"), "/jobs.js": ("jobs.js", "text/javascript; charset=utf-8"), "/intake.js": ("intake.js", "text/javascript; charset=utf-8"), "/app.js": ("app.js", "text/javascript; charset=utf-8"), "/research_view.js": ("research_view.js", "text/javascript; charset=utf-8"), "/answer_format.js": ("answer_format.js", "text/javascript; charset=utf-8"), "/style.css": ("style.css", "text/css; charset=utf-8")}
+            static.update({'/runtime':('runtime.html','text/html; charset=utf-8'), '/runtime.js':('runtime.js','text/javascript; charset=utf-8')})
             static.update({'/conversations.js':('conversations.js','text/javascript; charset=utf-8'),'/monitor.js':('monitor.js','text/javascript; charset=utf-8')})
             static.update({'/desk.css':('desk.css','text/css; charset=utf-8'),'/desk.js':('desk.js','text/javascript; charset=utf-8'),'/desk-icons.js':('desk-icons.js','text/javascript; charset=utf-8'),'/inter.woff2':('inter.woff2','font/woff2'),'/source-serif-4.woff2':('source-serif-4.woff2','font/woff2')})
             if path in static:
@@ -714,7 +748,7 @@ class Handler(BaseHTTPRequestHandler):
             if self.path=="/api/work-edit":return self.send(200,self.work.edit(payload.get('id',''),payload,self.engine))
             if self.path=="/api/work-review":return self.send(200,self.work.review(payload.get('id',''),payload,self.engine))
             if self.path=="/api/work-generate":
-                return self.send(202,self.jobs.start('Preparing cited draft',lambda update:self.work.generate(payload.get('id',''),payload.get('revision'),self.jobs.get_engine())))
+                return self.send(202,self.jobs.start('Preparing cited draft',lambda update:self.work.generate(payload.get('id',''),payload.get('revision'),self.jobs.get_engine(),payload.get('model_provider'))))
             if self.path=="/api/answers":return self.send(202,self.jobs.answer(payload))
             if self.path=="/api/intake/upload":return self.send(200,self.jobs.upload(payload))
             if self.path=="/api/intake/prepare":return self.send(202,self.jobs.start('Preparing candidate',lambda update:self.jobs.prepare(payload.get('tokens'))))

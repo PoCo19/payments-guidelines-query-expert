@@ -7,6 +7,7 @@ function productNavigation(workbench=false) {
  ${view('explore','Ask a question','message-square')}
  <a class="nav" data-area="impact" href="/work?kind=impact">${deskIcon('columns')}<span>Understand a change</span></a>
  <a class="nav" data-area="saved" href="/work">${deskIcon('bookmark')}<span>Saved work</span></a>
+ <a class="nav" data-area="runtime" href="/runtime">${deskIcon('columns')}<span>Runtime monitoring</span></a>
  ${view('library','Document library','book-open')}${view('monitor','Source updates','refresh-cw')}
  <details class="tools-menu"><summary>${deskIcon('settings')}Manage library &amp; tools</summary>${view('intake','Add documents','plus')}${view('review','Source review','book-open')}${view('experiments','Retrieval checks','columns')}</details>
  ${view('about','About','info')}</nav>

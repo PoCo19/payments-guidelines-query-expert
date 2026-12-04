@@ -20,7 +20,7 @@ const Conversations=(()=>{
     $('#conversation-export').href=current?'/api/conversation/export?id='+encodeURIComponent(current.id):'#';
     $('#conversation-history').innerHTML=turns.slice(0,skipLatest?-1:undefined).map(t=>{
       const r=t.result || {},sources=r.sources || [];
-      return '<article class="conversation-turn" data-turn="'+esc(t.id)+'"><h3>'+esc(t.request.query)+'</h3><p class="micro">Turn '+t.ordinal+' · '+esc(t.status)+'</p>'+
+      return '<article class="conversation-turn" id="turn-'+esc(t.id)+'" data-turn="'+esc(t.id)+'"><h3>'+esc(t.request.query)+'</h3><p class="micro">Turn '+t.ordinal+' · '+esc(t.status)+'</p>'+
         (t.resolved_query && t.resolved_query!==t.request.query?'<details><summary>Question used for retrieval</summary><p>'+esc(t.resolved_query)+'</p></details>':'')+
         (t.conversation_context?.history_truncated?'<p class="micro">Recent conversation context was shortened to fit the model. Name an earlier document or point explicitly if needed.</p>':'')+
         (t.error?'<p class="notice">'+esc(t.error)+'</p>':'<p class="micro">'+esc(ResearchView.answerNotice(r))+'</p>'+AnswerFormat.renderHTML(r))+
@@ -71,5 +71,9 @@ const Conversations=(()=>{
     document.getElementById('turn-'+turn.dataset.turn+'-'+button.dataset.citation)?.scrollIntoView({block:'center'});
   });
   list().catch(e=>showError(e.message));render();
+  const linkedConversation=new URLSearchParams(location.search).get('conversation');
+  if(linkedConversation)open(linkedConversation).then(()=>{
+    document.getElementById(location.hash.slice(1))?.scrollIntoView({block:'start'});
+  }).catch(e=>showError(e.message));
   return {before,completed,reset,active:()=>!!current,busy(value){running=value;if(typeof Desk!=='undefined')Desk.threadState(current,value);for(const id of ['conversation-new','conversation-list','conversation-delete','conversation-continue'])$('#'+id).disabled=value || (id==='conversation-delete' && !current);},async failed(){if(current)await open(current.id);}};
 })();

@@ -44,7 +44,7 @@ $("#search-form").addEventListener("submit", async event => {
   updateProgress();
   const progressTimer = null;
   const query = $("#question").value.trim();
-  const request = {query,entity:$("#entity").value.trim(),answer_style:$("#answer-style").value,fiscal_year:$("#fiscal-year").value,document_ids:selectedDocuments.map(d=>d.id),method:$("#method").value,series:$("#series").value,cutoff:$("#cutoff").value,mode:$("#mode").value,scope:$("#scope").value,feature:$("#feature").value,route:$("#route").value,rerank:$("#rerank").value === "true"};
+  const request = {query,model_provider:$("#model-provider").value,entity:$("#entity").value.trim(),answer_style:$("#answer-style").value,fiscal_year:$("#fiscal-year").value,document_ids:selectedDocuments.map(d=>d.id),method:$("#method").value,series:$("#series").value,cutoff:$("#cutoff").value,mode:$("#mode").value,scope:$("#scope").value,feature:$("#feature").value,route:$("#route").value,rerank:$("#rerank").value === "true"};
   $("#results").innerHTML = ""; lastResult = null; lastResearchJob = null;
   if(typeof Desk!=="undefined")Desk.sources(null);
   $("#empty-state").hidden = true;
@@ -189,7 +189,14 @@ async function init() {
     $("#availability").replaceChildren(new Option("All entries", ""));
     for(const value of Object.keys(stats.availability).sort()) $("#availability").add(new Option(availabilityName(value),value));
     if(stats.vector_ready) {for(const method of ["vector","hybrid"]) {const option = $('#method option[value="'+method+'"]');option.disabled = false;option.textContent = method === "vector" ? "Semantic search (embeddings)" : "Combined search (hybrid)";}}
-    if(stats.generation_configured) {const option = $('#mode option[value="generate"]');option.disabled = false;option.textContent = "Cited AI answer";}
+    const cloud = $('#model-provider option[value="openai"]');
+    cloud.disabled = !stats.openai_configured;
+    if(stats.openai_configured) cloud.textContent = "OpenAI API";
+    $('#model-provider').addEventListener('change',()=>{
+      if(stats.openai_configured && $('#model-provider').value==='openai') $('#mode').value='generate';
+      $('#mode').dispatchEvent(new Event('change'));
+    });
+    if(stats.generation_configured || stats.openai_configured) {const option = $('#mode option[value="generate"]');option.disabled = false;option.textContent = "Cited AI answer";}
     if(stats.vector_ready) {
       $("#method").value = "hybrid";
       for(const option of $("#evaluation-method").options) option.disabled = false;

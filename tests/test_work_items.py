@@ -99,6 +99,44 @@ class WorkTests(unittest.TestCase):
         with self.assertRaises(ValueError):self.review(item,'approve',reviewer='Reader',note='ok',sources_verified=True,qualifications_verified=True)
         self.assertEqual(self.store.edit(item['id'],dict(revision=item['revision'],text='Corrected [S1]'),self.engine)['state'],'Draft')
 
+    def test_impact_withholds_one_sided_draft_then_regenerates_for_review(self):
+        item = self.store.create(dict(kind='impact', query='What changed?', document_ids=['a','b']), self.engine)
+        self.result['timing'] = {'model_calls':[{'status':'completed'}, {'status':'failed'}]}
+        def answer(request):
+            stats = self.store.runtime_stats()
+            self.assertEqual(stats['totals']['running'],1)
+            self.assertEqual(stats['recent'][0]['item_id'],item['id'])
+            return copy.deepcopy(self.result)
+        self.engine.answer.side_effect = answer
+        held = self.generate(item)
+        result = held['draft']['result']
+        trace = result['change_brief_workflow']
+        self.assertEqual(trace['outcome'], 'missing_comparison_evidence')
+        self.assertEqual(trace['missing_documents'], ['b'])
+        self.assertEqual([s['node'] for s in trace['stages']], ['draft_comparison', 'check_evidence', 'hold_brief'])
+        self.assertEqual(result['claims'], [])
+        self.assertEqual(len(result['sources']), 1)
+        with self.assertRaisesRegex(ValueError, 'Resolve the evidence gap'):
+            self.review(held, 'submit')
+        with self.assertRaisesRegex(ValueError, 'Resolve the evidence gap'):
+            self.store.edit(held['id'], dict(revision=held['revision'], text='Unsupported edit [S1]'), self.engine)
+        held = self.store.edit(held['id'], dict(revision=held['revision'], reviewer_questions='Find the baseline.'), self.engine)
+        self.result['sources'].append(dict(self.result['sources'][0], citation='S2', document_id='b'))
+        self.result['claims'][0]['sources'].append('S2')
+        draft = self.generate(held)
+        self.assertEqual(draft['draft']['reviewer_questions'], 'Find the baseline.')
+        self.assertEqual(draft['draft']['result']['change_brief_workflow']['outcome'], 'ready_for_human_review')
+        self.assertEqual(self.review(draft, 'submit')['state'], 'Needs review')
+        self.engine.answer.side_effect = RuntimeError('Controlled failure')
+        with self.assertRaises(RuntimeError):
+            self.generate(self.store.get(item['id'],self.engine))
+        stats = self.store.runtime_stats()
+        self.assertEqual(stats['totals'],dict(started=3,running=0,completed=1,held=1,failed=1,
+                                             model_attempts=4,model_completed=2))
+        self.assertEqual(stats['latency']['samples'],3)
+        self.assertGreaterEqual(stats['latency']['p95_ms'],stats['latency']['p50_ms'])
+        self.assertEqual(stats['recent'][0]['reason'],'generation_failed')
+
     def test_impact_requires_sources_and_separates_actions(self):
         with self.assertRaises(ValueError):self.store.create(dict(kind='impact',query='What changed?'),self.engine)
         item=self.store.create(dict(kind='impact',query='What changed?',document_ids=['b','a']),self.engine)

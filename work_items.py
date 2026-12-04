@@ -2,6 +2,7 @@
 import datetime as dt
 import hashlib
 import json
+import math
 from pathlib import Path
 import re
 import sqlite3
@@ -11,6 +12,7 @@ import urllib.parse
 import urllib.request
 from contextlib import contextmanager
 from answer_format import answer_markdown
+import openai_model
 
 
 def stamp():
@@ -47,11 +49,22 @@ def runtime_models(engine, force=False):
 def snapshot(engine, result):
     ids = sorted({s['document_id'] for s in result.get('sources', [])})
     if hasattr(engine,'refresh_lifecycle'):engine.refresh_lifecycle()
+    model_state = runtime_models(engine)
+    cloud = result.get('model_provider') == 'openai'
+    provider = {}
+    if cloud:
+        embedding = engine.config.get('embedding_model') if result.get('retrieval_mode') != 'bm25' else None
+        digest_value = model_state['digests'].get(embedding)
+        configured_model = openai_model.model_name()
+        model_state = dict(status='available' if configured_model and (not embedding or digest_value) else 'unavailable',
+                           digests={embedding:digest_value} if digest_value else {})
+        provider = dict(model_provider='openai', generation_model=result.get('generation_model'),
+                        configured_model=configured_model)
     return dict(corpus=engine.fingerprint,
         sources={key: digest(dict(document=dict(engine.by_id.get(key) or {},**({'withdrawal':engine.withdrawn_sources[key]} if key in getattr(engine,'withdrawn_sources',{}) else {})),
             pages=[p for p in engine.pages if p['document_id'] == key])) for key in ids},
         models={k: engine.config.get(k) for k in ('generation_model', 'embedding_model', 'context_length', 'max_output_tokens')},
-        installed_models=runtime_models(engine),
+        installed_models=model_state, **provider,
         graph=getattr(getattr(engine, 'evidence_graph', None), 'fingerprint', None))
 
 
@@ -150,9 +163,15 @@ class WorkStore:
             CREATE TABLE IF NOT EXISTS work_events(
               id INTEGER PRIMARY KEY, item_id TEXT NOT NULL, version INTEGER NOT NULL,
               at TEXT NOT NULL, action TEXT NOT NULL, reviewer TEXT NOT NULL, note TEXT NOT NULL);
+            CREATE TABLE IF NOT EXISTS change_brief_runs(
+              id TEXT PRIMARY KEY, item_id TEXT NOT NULL, started TEXT NOT NULL,
+              status TEXT NOT NULL, reason TEXT, latency_ms INTEGER,
+              model_attempts INTEGER NOT NULL DEFAULT 0, model_completed INTEGER NOT NULL DEFAULT 0);
+            CREATE INDEX IF NOT EXISTS change_brief_runs_started ON change_brief_runs(started);
             CREATE TABLE IF NOT EXISTS work_visibility(
               item_id TEXT PRIMARY KEY, disposition TEXT NOT NULL);
             """)
+            db.execute("UPDATE change_brief_runs SET status='failed', reason='server_restarted' WHERE status='running'")
             for row in db.execute('SELECT * FROM work_items WHERE busy=1').fetchall():
                 db.execute("UPDATE work_items SET busy=0,state='Draft',revision=revision+1,updated=? WHERE id=?", (stamp(),row['id']))
                 self.event(db, row, 'interrupted', '', 'Generation interrupted by server restart; retry. Previous versions preserved.')
@@ -270,7 +289,41 @@ class WorkStore:
                    (version,state,stamp(),body['request']['query'][:140],item['id']))
         self.event(db,self.row(db,item['id']),action)
 
-    def generate(self, key, revision, engine):
+    def runtime_stats(self):
+        with self.connect() as db:
+            db.execute('BEGIN')
+            totals = dict(db.execute('''
+                SELECT COUNT(*) AS started,
+                       COUNT(CASE WHEN status='running' THEN 1 END) AS running,
+                       COUNT(CASE WHEN status='completed' THEN 1 END) AS completed,
+                       COUNT(CASE WHEN status='held' THEN 1 END) AS held,
+                       COUNT(CASE WHEN status='failed' THEN 1 END) AS failed,
+                       COALESCE(SUM(model_attempts),0) AS model_attempts,
+                       COALESCE(SUM(model_completed),0) AS model_completed
+                FROM change_brief_runs
+            ''').fetchone())
+            recent = [dict(row) for row in db.execute('''
+                SELECT * FROM change_brief_runs ORDER BY started DESC LIMIT 20
+            ''')]
+            latencies = sorted(row[0] for row in db.execute('''
+                SELECT latency_ms FROM change_brief_runs WHERE latency_ms IS NOT NULL
+                ORDER BY started DESC LIMIT 100
+            '''))
+        now = dt.datetime.now(dt.timezone.utc)
+        for run in recent:
+            if run['status'] == 'running':
+                run['latency_ms'] = max(0, round((now - dt.datetime.fromisoformat(run['started'])).total_seconds()*1000))
+        def percentile(p):
+            return latencies[math.ceil(p * len(latencies)) - 1] if latencies else None
+        return dict(totals=totals, recent=recent, updated=now.isoformat(),
+                    latency=dict(samples=len(latencies), p50_ms=percentile(.5), p95_ms=percentile(.95)))
+
+    def generate(self, key, revision, engine, model_provider=None):
+        if model_provider is not None:
+            openai_model.validate_provider(model_provider)
+        run_id = None
+        started = time.perf_counter()
+        model_calls = []
         with self.connect() as db:
             db.execute('BEGIN IMMEDIATE')
             item = self.row(db,key); self.expected(item,revision)
@@ -278,6 +331,10 @@ class WorkStore:
             request = request_payload(item['kind'],body['request'],engine)
             db.execute("UPDATE work_items SET busy=1,state='Draft',revision=revision+1 WHERE id=?",(key,))
             self.event(db,item,'generation_started')
+            if item['kind'] == 'impact':
+                run_id = uuid.uuid4().hex
+                db.execute("INSERT INTO change_brief_runs (id,item_id,started,status) VALUES (?,?,?,'running')",
+                           (run_id,key,stamp()))
         try:
             query = request['query']
             if item['kind'] == 'impact':
@@ -297,7 +354,19 @@ class WorkStore:
             if body.get('origin_request'):
                 answer_request.update(body['origin_request'])
                 answer_request.update(query=query,document_ids=request['document_ids'],series=request['series'],cutoff=request['cutoff'],mode='generate')
-            response = engine.answer(answer_request)
+            if model_provider is not None:
+                answer_request['model_provider'] = model_provider
+            if item['kind'] == 'impact':
+                try:
+                    from impact_workflow import run_change_brief
+                except ModuleNotFoundError as exc:
+                    if exc.name != 'langgraph':
+                        raise
+                    raise ValueError('LangGraph is missing. Run setup.cmd and restart the application.') from exc
+                response = run_change_brief(engine.answer, answer_request)
+            else:
+                response = engine.answer(answer_request)
+            model_calls = (response.get('timing') or {}).get('model_calls', [])
             text = '\n\n'.join(c['text']+' ['+', '.join(c['sources'])+']' for c in response.get('claims',[]))
             if not text: text = response.get('answer','')
             # Internal actions are optional analyst input, never generic AI obligations.
@@ -313,12 +382,25 @@ class WorkStore:
                 if not current['busy'] or current['revision'] != revision+1:
                     raise ValueError('Work changed during generation; result not saved.')
                 self.append(db,current,updated,'Draft','generated')
+                if run_id:
+                    reason = response['change_brief_workflow']['outcome']
+                    status = {'ready_for_human_review':'completed', 'model_unavailable':'failed'}.get(reason,'held')
+                    self.finish_run(db,run_id,status,reason,started,model_calls)
         except Exception:
             with self.connect() as db:
                 db.execute("UPDATE work_items SET busy=0,revision=revision+1,updated=? WHERE id=?",(stamp(),key))
                 self.event(db,self.row(db,key),'generation_failed',note='No generated result saved; retry or inspect earlier versions.')
+                if run_id:
+                    self.finish_run(db,run_id,'failed','generation_failed',started,model_calls)
             raise
         return self.get(key,engine)
+
+    def finish_run(self,db,run_id,status,reason,started,model_calls):
+        db.execute('''
+            UPDATE change_brief_runs SET status=?,reason=?,latency_ms=?,model_attempts=?,model_completed=?
+            WHERE id=? AND status='running'
+        ''', (status,reason,round((time.perf_counter()-started)*1000),len(model_calls),
+              sum(call.get('status')=='completed' for call in model_calls),run_id))
 
     def edit(self, key, payload, engine):
         with self.connect() as db:
@@ -332,8 +414,14 @@ class WorkStore:
             else:
                 if item['state']=='Needs revalidation': raise ValueError('Regenerate with the current sources before editing.')
                 text = payload.get('text',old['text'])
-                check_text(text,old.get('result',{}).get('sources',[]))
-                body = dict(old,text=text,edited_by_human=True)
+                workflow = old.get('result', {}).get('change_brief_workflow')
+                if workflow and workflow['outcome'] != 'ready_for_human_review':
+                    if text != old['text']:
+                        raise ValueError('Resolve the evidence gap and regenerate before editing the brief.')
+                    body = dict(old)
+                else:
+                    check_text(text,old.get('result',{}).get('sources',[]))
+                    body = dict(old,text=text,edited_by_human=True)
                 for field in ('actions','reviewer_questions'):
                     value = payload.get(field,old.get(field,''))
                     if not isinstance(value,str) or len(value)>8000:raise ValueError('Notes must be at most 8,000 characters.')
@@ -357,6 +445,9 @@ class WorkStore:
             db.execute('BEGIN IMMEDIATE')
             item=self.fresh(db,self.row(db,key),engine);self.expected(item,payload.get('revision'))
             body=self.body(db,item)
+            workflow=body.get('result',{}).get('change_brief_workflow')
+            if decision in ('submit','approve') and workflow and workflow['outcome']!='ready_for_human_review':
+                raise ValueError('Resolve the evidence gap and regenerate before submitting for sign-off.')
             if decision=='submit':
                 if item['state']!='Draft':raise ValueError('Only a draft can be submitted.')
                 check_text(body['text'],body.get('result',{}).get('sources',[]))
@@ -400,6 +491,8 @@ class WorkStore:
                 for index, label in body['finding_labels'].items():
                     claim = body['result']['claims'][int(index)]
                     lines += [names[label]+': '+claim['text']+' ['+', '.join(claim['sources'])+']']
+        if result.get('change_brief_workflow'):
+            lines+=['## Change-brief workflow',json.dumps(result['change_brief_workflow'],indent=2)]
         lines+=['## Review history',json.dumps(item['history'],indent=2,ensure_ascii=False),'## Snapshot',json.dumps(body.get('snapshot'),indent=2),'## Sources']
         for s in body.get('result',{}).get('sources',[]):
             lines += [f"### {s['citation']} — {s.get('title',s['document_id'])}, page {s.get('page')}",

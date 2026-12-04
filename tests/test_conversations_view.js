@@ -11,7 +11,7 @@ const thread={id:'thread-a',title:'Saved discussion',revision:1,turns:[{
     retrieval_trace:{query_plan:{},aspect_coverage:[],evidence_map:[]},
     coverage_check:{status:'issues_flagged',findings:[{kind:'possible_omission',reason:'Check the qualification.',quotes:[{citation:'S1',quote:'Only eligible members.'}]}]}}
 }]};
-const context=vm.createContext({$,ResearchView,AnswerFormat:{renderHTML:()=>'<p>Saved answer</p>'},
+const context=vm.createContext({$,ResearchView,URLSearchParams,location:{search:'',hash:''},AnswerFormat:{renderHTML:()=>'<p>Saved answer</p>'},
   esc:x=>String(x??''),sourceNotices:()=>'',sourceCard:s=>'<div id="citation-'+s.citation+'"></div>',
   api:async path=>path==='/api/conversations'?[thread]:thread,showError:e=>{throw Error(e);},
   renderSelection(){},updateAskButton(){},lastResult:null,lastResearchJob:null,selectedDocuments:[]});

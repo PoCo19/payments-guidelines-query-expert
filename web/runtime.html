@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Runtime monitoring · Payments Research Desk</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/work.css">
+  <link rel="stylesheet" href="/desk.css">
+  <script src="/desk-icons.js" defer></script>
+  <script src="/navigation.js" defer></script>
+  <script src="/desk.js" defer></script>
+  <script src="/runtime.js" defer></script>
+</head>
+<body class="workbench">
+  <aside class="sidebar" id="product-navigation"></aside>
+  <main id="main-content" tabindex="-1">
+    <header><span>WORKSPACE &nbsp; / &nbsp; <strong>Runtime monitoring</strong></span></header>
+    <section class="view">
+      <h1>Runtime monitoring</h1>
+      <nav class="toolbar" aria-label="Monitoring sections">
+        <a href="#question-monitoring">Ask a question</a>
+        <a href="#brief-monitoring">LangGraph change briefs</a>
+      </nav>
+      <p class="micro">Submission times use your browser’s time zone. Refresh times show when this page last fetched the data.</p>
+      <section class="panel" id="question-monitoring" aria-labelledby="question-runtime-title">
+        <h2 id="question-runtime-title">Ask a question</h2>
+        <p id="question-runtime-status" class="micro" role="status">Loading saved turns…</p>
+        <dl id="question-runtime-totals" class="form-grid runtime-metrics"></dl>
+        <h3>Recent turns</h3>
+        <p class="micro">Latest 20 saved turns. Repeat attempts are listed separately. Open a conversation for its full history.</p>
+        <ul id="question-runtime-runs"></ul>
+      </section>
+      <section class="panel" id="brief-monitoring" aria-labelledby="brief-runtime-title">
+        <h2 id="brief-runtime-title">LangGraph change briefs</h2>
+        <p id="brief-runtime-status" class="micro" role="status">Loading runs…</p>
+        <dl id="runtime-totals" class="form-grid runtime-metrics"></dl>
+        <h3>Recent runs</h3>
+        <ul id="runtime-runs"></ul>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

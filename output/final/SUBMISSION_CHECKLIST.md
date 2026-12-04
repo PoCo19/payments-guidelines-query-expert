@@ -9,13 +9,18 @@ The user confirmed no changed requirements from the supplied course guidance and
 | Working demonstration | Genuine screenshot slide 8; current app and source package; demo steps in notes | Prepared; live team rehearsal pending |
 | Baseline comparison and evaluation | Slides 9–10; report page 3; full evaluation records | Automated development evaluation complete; independent acceptance pending |
 | Guardrails and limitations | Slide 11; report page 4; FINAL_GUARDRAILS.md | Prepared |
-| Latency, errors and cost visibility | Evaluation dashboard and raw timings | Saved-run visibility; no continuous production dashboard or hardware-cost measurement |
+| Latency, errors and cost visibility | Evaluation dashboard, raw timings and per-brief Technical diagnostics | Saved-run and per-brief visibility; no continuous production dashboard or hardware-cost measurement |
 | Deployment/reproducibility | HOW_TO_RUN.md, package fingerprints and restore/index logs | Local handoff verified; teammate fresh dependency installation still to be exercised |
 | Outside-team user trial | Review originals, answer quality, task corrections and time | Pending team-arranged participants |
 | Actual contribution log | Table below | Pending team confirmation |
 | Presentation and individual viva | Native notes and plain-language guides | Prepared; team practice pending |
 | Backup demo recording | Record both workflows and source inspection | Pending |
 | Final upload / portal submission | Team submits final files and recording | Pending |
+
+The [LangGraph addendum](../../docs/LANGGRAPH_CAPSTONE_SCOPE.md) records the
+workflow scope, checks and demo path. The original published evaluation did
+not exercise this update. Confirm the live workflow and integrate the
+addendum if the team chooses the revised build for the presentation.
 
 ## Actual individual contributions
 

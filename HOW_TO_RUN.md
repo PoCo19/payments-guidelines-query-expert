@@ -85,6 +85,43 @@ Keep this terminal open. Visit:
 
 **Answer style → Automatic** selects prose, lists or tables to suit the question. Try a question and open a citation using the [application walkthrough](docs/team/USING_THE_APP.md). Press **Ctrl+C** in the server terminal to stop the app.
 
+## Inspect the change-brief workflow
+
+Open **Understand a change**, select the proposed change and earlier circulars,
+and generate. LangGraph runs the comparison and routes the result to an
+analyst draft or an evidence hold. On a hold, inspect the excerpts, save
+reviewer questions, and revise or start a better-scoped comparison before
+regenerating.
+
+Open **Technical diagnostics** on the saved brief for the outcome, node
+timings, missing document IDs when available, and model-call timings.
+See [workflow scope and evaluation](docs/LANGGRAPH_CAPSTONE_SCOPE.md).
+On an installation prepared before this change, rerun setup.cmd before
+restarting to install the pinned LangGraph dependencies.
+
+## Optional OpenAI API model
+
+Create a local file named .env in the project root with these two entries.
+Replace the placeholder privately and choose a Chat Completions model that
+supports JSON mode in your API project.
+
+```dotenv
+OPENAI_API_KEY=your_api_key_here
+OPENAI_CHAT_MODEL=gpt-5.4-mini
+```
+
+Restart Query Expert. Choose **OpenAI API** in **Answer model** on
+**Ask a question**, or before generating a brief in **Understand a change**.
+Local Ollama remains the default. OpenAI receives the question and selected
+evidence for generation and checks, plus relevant conversation context for
+follow-up resolution. Those calls can incur API charges. Embeddings, ranking,
+indexes and saved work remain local. Keep Ollama running for hybrid retrieval.
+
+The server reads .env from the project root or uses the two process environment
+variables. The browser receives only the availability flag and ordinary model
+metadata. .env is Git-ignored and outside the web server's static-file allowlist.
+Keep the key out of shared logs and use the local environment file for it.
+
 ## Everyday startup
 
 After the first setup, start Ollama and run only:
